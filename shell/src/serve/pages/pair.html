@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pair IPTVCraft</title>
+<style>
+:root { color-scheme: light dark; font: 1rem/1.5 system-ui, sans-serif; }
+body { margin: 0; padding: 2rem 1rem; }
+main { max-width: 28rem; margin: auto; }
+a { color: LinkText; }
+.action { padding: .65rem 1rem; border: 1px solid currentColor; border-radius: .5rem; font: inherit; }
+</style>
+<script src="/pair-device.js" defer></script>
+</head>
+<body><main>
+<h1>Pair this device</h1>
+<p id="pairing-help" role="status">Open a fresh pairing link from IPTVCraft on the host computer.</p>
+<p><strong id="confirmation-code"></strong></p>
+<button type="button" class="action" id="pair-browser" hidden>Pair this browser</button>
+<a class="action" id="open-iptvcraft" hidden>Open IPTVCraft</a>
+<noscript>Enable JavaScript to pair this browser.</noscript>
+</main></body></html>

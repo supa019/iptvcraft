@@ -1,0 +1,7 @@
+{
+  "productName":"IPTVCraft",
+  "identifier":"local.iptvcraft.portable",
+  "build":{"frontendDist":"../target/angular"},
+  "app":{"windows":[],"security":{"dangerousDisableAssetCspModification":["style-src"],"csp":"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; media-src 'self' http: https: data: blob:; img-src 'self' http: https: data: blob:; connect-src 'self' ipc: http: https: ws: wss: blob: data:; worker-src 'self' blob:; object-src 'none'; frame-src https://www.youtube-nocookie.com; base-uri 'self'; form-action 'self'"}},
+  "bundle":{"active":false}
+}

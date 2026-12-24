@@ -1,0 +1,56 @@
+/* Picture and sound, take over, continue, source health (shell/streams.js). */
+button.craft-tool{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:0;border-radius:10px;background:none;color:#fff;cursor:pointer;pointer-events:auto;touch-action:manipulation;flex:none}
+button.craft-tool:hover{background:#ffffff32}
+@media(max-width:650px){button.craft-tool{width:30px;height:34px}}
+button.craft-tool:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+button.craft-tool svg{width:22px;height:22px;fill:currentColor}
+button.craft-tool.craft-on{color:#b599ff}
+.craft-dialog p.craft-say{margin:4px 12px;overflow-wrap:anywhere}
+.craft-dialog .craft-label{padding:8px 12px 0}
+.craft-dialog .craft-seg button[aria-checked=true]{background:#ffffff26;color:#e7ecf3}
+.craft-dialog .craft-option.craft-main{justify-content:center;min-height:40px;background:#4f8eff;color:#fff;font-weight:600}
+.craft-dialog .craft-option.craft-main:hover:enabled{background:#6b9fff;color:#fff}
+.craft-dialog .craft-option.craft-main:disabled{background:#ffffff1a;color:#9aa3b2}
+.craft-dialog .craft-option small{padding:0}
+dialog.craft-dialog.craft-wide{width:min(640px,calc(100vw - 24px))}
+.craft-health{display:flex;flex-direction:column;gap:8px}
+.craft-health article{padding:12px;border-radius:12px;background:#ffffff0d}
+.craft-health-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.craft-health-head strong{overflow-wrap:anywhere;min-width:0}
+.craft-pill{padding:2px 10px;border-radius:20px;background:#ffffff1a;font-size:12px;font-weight:600}
+.craft-pill.good{background:#1d7a4a;color:#fff}.craft-pill.warn{background:#ffc857;color:#1b1500}.craft-pill.bad{background:#b3303f;color:#fff}
+.craft-health-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:6px}
+.craft-health-text{min-width:0}
+.craft-dialog .craft-health-text small{padding:1px 0}
+.craft-dialog .craft-health-row .craft-option{width:auto;flex:none;background:#ffffff14}
+.craft-health-open{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:0;border-radius:20px;background:#4f8eff29;color:inherit;font:500 14px system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.craft-health-open:hover{background:#4f8eff47}
+.craft-health-open svg{width:20px;height:20px;fill:currentColor;flex:none}
+@media(max-width:650px){.craft-health-open span{display:none}}
+.craft-held{position:absolute;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px;background:#05080d;color:#e7ecf3;text-align:center;font:15px/1.4 system-ui,sans-serif}
+.craft-held p{margin:0;max-width:44ch}
+.craft-held button,.craft-toast button{min-height:40px;padding:0 18px;border:0;border-radius:10px;background:#4f8eff;color:#fff;font:600 14px system-ui,sans-serif;cursor:pointer}
+.craft-toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:2147483645;display:flex;align-items:center;flex-wrap:wrap;gap:10px;box-sizing:border-box;width:max-content;max-width:min(620px,calc(100vw - 24px));padding:12px 14px;border:1px solid #ffffff24;border-radius:14px;background:#141a23f5;color:#e7ecf3;box-shadow:0 8px 30px #0009;font:14px/1.4 system-ui,sans-serif}
+.craft-toast span{flex:1 1 200px;overflow-wrap:anywhere}
+.craft-toast button+button{background:#ffffff1f}
+.craft-held button:focus-visible,.craft-toast button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+/* A narrow player on a phone: playback buttons on one line, volume and options below. In one line the options wrapped up into the info button. */
+@media(pointer:coarse){@container player-controls (max-width:560px){
+ app-player-controls .player-controls__bar .player-controls__row{grid-template-columns:auto minmax(0,1fr);row-gap:4px}
+ app-player-controls .player-controls__row .player-controls__transport{grid-column:1/-1;grid-row:1;justify-self:center}
+ app-player-controls .player-controls__row .player-controls__left{grid-row:2}
+ app-player-controls .player-controls__row .player-controls__actions{grid-row:2;grid-column:2}
+}}
+/* The player fills its box from edge to edge. The picture keeps its shape inside. The black is rounded a little more than the box, or it shows as a dark line around the corners of the control bar. */
+.player-shell__viewport.player-shell__viewport.player-shell__viewport{background:none}
+.player-shell__viewport.player-shell__viewport::before{content:"";position:absolute;inset:0;z-index:0;background:#000;border-radius:0 0 20px 20px}
+.player-shell__viewport.player-shell__viewport :is(app-web-player-view,.web-player-view,app-embedded-mpv-player,.embedded-mpv-player):not(:fullscreen,.embedded-mpv-player--fullscreen){background:none}
+.is-guide .video-player>.web-player-view.web-player-view.web-player-view.web-player-view:not(:fullscreen){position:relative;background:none}
+.is-guide .video-player>.web-player-view:not(:fullscreen)::before{content:"";position:absolute;inset:0;background:#000;border-radius:0 0 14px 14px}
+.is-guide .video-player .web-player-view.web-player-view.web-player-view .embedded-mpv-player:not(:fullscreen,.embedded-mpv-player--fullscreen){background:none}
+.player-shell__viewport.player-shell__viewport>app-web-player-view.web-player-view{flex:1 1 auto;width:100%;aspect-ratio:auto}
+.player-shell__viewport.player-shell__viewport--with-rail{padding:0;gap:14px}
+.player-shell__viewport.player-shell__viewport--with-rail>app-web-player-view.web-player-view{flex:0 0 auto;width:auto;aspect-ratio:16/9}
+.player-shell__viewport--with-rail>.player-shell__rail.player-shell__rail{padding:12px 12px 12px 0;box-sizing:border-box}
+/* Links without an address, and the two cards that held only such links. */
+a[target=_blank][href=""]{display:none!important}

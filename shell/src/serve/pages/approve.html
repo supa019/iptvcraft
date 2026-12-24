@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Approve TV in IPTVCraft</title>
+<style>
+:root { color-scheme: light dark; font: 1rem/1.5 system-ui, sans-serif; }
+body { margin: 0; padding: 2rem 1rem; }
+main { max-width: 28rem; margin: auto; }
+h1 { font-size: 1.65rem; line-height: 1.25; }
+label { display: block; }
+input, button { font: inherit; min-height: 2.75rem; box-sizing: border-box; }
+input { display: block; width: 100%; margin: .35rem 0 .85rem; padding: .5rem; }
+button { padding: .45rem 1rem; }
+code { font-size: 1.65rem; letter-spacing: .15em; }
+</style>
+<script src="/approve-device.js" defer></script>
+</head>
+<body><main>
+<h1>Approve TV in IPTVCraft</h1>
+<p id="status" role="status">Checking pairing request…</p>
+<form id="sign-in" hidden>
+    <label for="owner-password">Phone approval password</label>
+    <input id="owner-password" name="password" type="password" required maxlength="128" autocomplete="current-password">
+    <button type="submit">Sign in</button>
+</form>
+<section id="request" hidden aria-label="Pairing request">
+    <p id="device-name"></p>
+    <p>Check that this code matches the one on your TV.</p>
+    <p><code id="confirmation-code"></code></p>
+    <button id="approve" type="button">Codes match, approve TV</button>
+</section>
+<noscript>Turn on JavaScript and scan the QR code again.</noscript>
+</main></body>
+</html>

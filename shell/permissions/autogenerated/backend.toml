@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-backend"
+description = "Enables the backend command without any pre-configured scope."
+commands.allow = ["backend"]
+
+[[permission]]
+identifier = "deny-backend"
+description = "Denies the backend command without any pre-configured scope."
+commands.deny = ["backend"]

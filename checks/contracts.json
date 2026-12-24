@@ -1,0 +1,6930 @@
+{
+  "preload": [
+    {
+      "name": "onAppMenuAction",
+      "owner": "P13",
+      "type": "function",
+      "calls": []
+    },
+    {
+      "name": "sourceSyncConnection",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "sendSync",
+          "channel": "SOURCE_SYNC:CONNECTION"
+        }
+      ]
+    },
+    {
+      "name": "sourceSyncSavedConnection",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "sendSync",
+          "channel": "SOURCE_SYNC:SAVED_CONNECTION"
+        }
+      ]
+    },
+    {
+      "name": "historyLocalRequest",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_HISTORY_LOCAL"
+        }
+      ]
+    },
+    {
+      "name": "favoritesLocalRequest",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_FAVORITES_LOCAL"
+        }
+      ]
+    },
+    {
+      "name": "activityLocalRequest",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_ACTIVITY_LOCAL"
+        }
+      ]
+    },
+    {
+      "name": "sourceSyncRequest",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "SOURCE_SYNC:REQUEST"
+        }
+      ]
+    },
+    {
+      "name": "hostedCloudflareControl",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "hosted-cloudflare:control"
+        }
+      ]
+    },
+    {
+      "name": "hostedServerControl",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "hosted-server:control"
+        }
+      ]
+    },
+    {
+      "name": "hostedServerAccessCode",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "hosted-server:access-code"
+        }
+      ]
+    },
+    {
+      "name": "hostedDeviceControl",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "hosted-server:devices"
+        }
+      ]
+    },
+    {
+      "name": "sourceSyncConfigure",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "SOURCE_SYNC:CONFIGURE"
+        }
+      ]
+    },
+    {
+      "name": "sourceSyncDisconnect",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "SOURCE_SYNC:DISCONNECT"
+        }
+      ]
+    },
+    {
+      "name": "sourceSyncForget",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "SOURCE_SYNC:FORGET"
+        }
+      ]
+    },
+    {
+      "name": "sourceSyncLocalSources",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_STANDALONE_SOURCES"
+        }
+      ]
+    },
+    {
+      "name": "onSourceSyncResume",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "SOURCE_SYNC:RESUME"
+        },
+        {
+          "port": "ipcRenderer",
+          "op": "removeListener",
+          "channel": "SOURCE_SYNC:RESUME"
+        }
+      ]
+    },
+    {
+      "name": "onChannelChange",
+      "owner": "P04",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "CHANNEL_CHANGE"
+        }
+      ]
+    },
+    {
+      "name": "onRemoteControlCommand",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "REMOTE_CONTROL_COMMAND"
+        }
+      ]
+    },
+    {
+      "name": "updateRemoteControlStatus",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "send",
+          "channel": "REMOTE_CONTROL_STATUS_UPDATE"
+        }
+      ]
+    },
+    {
+      "name": "onPlayerError",
+      "owner": "P04",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "player-error"
+        }
+      ]
+    },
+    {
+      "name": "onPortalDebugEvent",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "PORTAL_DEBUG_EVENT"
+        }
+      ]
+    },
+    {
+      "name": "onEpgProgress",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "EPG_PROGRESS_UPDATE"
+        }
+      ]
+    },
+    {
+      "name": "onPlaybackPositionUpdate",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "playback-position-update"
+        }
+      ]
+    },
+    {
+      "name": "onExternalPlayerSessionUpdate",
+      "owner": "P08",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "EXTERNAL_PLAYER_SESSION_UPDATE"
+        }
+      ]
+    },
+    {
+      "name": "onEmbeddedMpvSessionUpdate",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "EMBEDDED_MPV_SESSION_UPDATE"
+        }
+      ]
+    },
+    {
+      "name": "onDbOperationEvent",
+      "owner": "P04",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "DB_OPERATION_EVENT"
+        }
+      ]
+    },
+    {
+      "name": "onPlaylistRefreshEvent",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "PLAYLIST:REFRESH_EVENT"
+        }
+      ]
+    },
+    {
+      "name": "onDbSaveContentProgress",
+      "owner": "P04",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "DB_OPERATION_EVENT"
+        }
+      ]
+    },
+    {
+      "name": "removeDbSaveContentProgress",
+      "owner": "P04",
+      "type": "function",
+      "calls": []
+    },
+    {
+      "name": "craftMedia",
+      "owner": "P10",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "craft:media"
+        }
+      ]
+    },
+    {
+      "name": "getAppVersion",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "get-app-version"
+        }
+      ]
+    },
+    {
+      "name": "platform",
+      "owner": "P13",
+      "type": "string",
+      "calls": []
+    },
+    {
+      "name": "xtreamStartupRefreshVersion",
+      "owner": "P06",
+      "type": "number",
+      "calls": []
+    },
+    {
+      "name": "showApplicationMenu",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "APP:MENU_OPEN"
+        }
+      ]
+    },
+    {
+      "name": "minimizeWindow",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "WINDOW:MINIMIZE"
+        }
+      ]
+    },
+    {
+      "name": "toggleMaximizeWindow",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "WINDOW:TOGGLE_MAXIMIZE"
+        }
+      ]
+    },
+    {
+      "name": "toggleFullScreenWindow",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "WINDOW:TOGGLE_FULLSCREEN"
+        }
+      ]
+    },
+    {
+      "name": "closeWindow",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "WINDOW:CLOSE"
+        }
+      ]
+    },
+    {
+      "name": "adjustZoomLevel",
+      "owner": "P13",
+      "type": "function",
+      "calls": []
+    },
+    {
+      "name": "getWindowState",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "WINDOW:GET_STATE"
+        }
+      ]
+    },
+    {
+      "name": "onWindowStateChange",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "WINDOW:STATE_CHANGED"
+        }
+      ]
+    },
+    {
+      "name": "onWindowBackRequested",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "WINDOW:BACK_REQUESTED"
+        }
+      ]
+    },
+    {
+      "name": "setWindowCloseGuard",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "WINDOW:SET_CLOSE_GUARD"
+        }
+      ]
+    },
+    {
+      "name": "confirmWindowClose",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "WINDOW:CONFIRM_CLOSE"
+        }
+      ]
+    },
+    {
+      "name": "cancelWindowClose",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "WINDOW:CANCEL_CLOSE"
+        }
+      ]
+    },
+    {
+      "name": "onWindowCloseRequested",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "WINDOW:CLOSE_REQUESTED"
+        }
+      ]
+    },
+    {
+      "name": "setPlaybackKeepAwake",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "PLAYBACK:SET_KEEP_AWAKE"
+        }
+      ]
+    },
+    {
+      "name": "setParentalLockState",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "PARENTAL_LOCK:SET_STATE"
+        }
+      ]
+    },
+    {
+      "name": "fetchPlaylistByUrl",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "fetch-playlist-by-url"
+        }
+      ]
+    },
+    {
+      "name": "updatePlaylistFromFilePath",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "update-playlist-from-file-path"
+        }
+      ]
+    },
+    {
+      "name": "openPlaylistFromFile",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "open-playlist-from-file"
+        }
+      ]
+    },
+    {
+      "name": "onPlaylistOpenRequest",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "OPEN_FILE"
+        }
+      ]
+    },
+    {
+      "name": "announcePlaylistOpenListener",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "announce-playlist-open-listener"
+        }
+      ]
+    },
+    {
+      "name": "acknowledgePlaylistOpenRequest",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "acknowledge-playlist-open-request"
+        }
+      ]
+    },
+    {
+      "name": "getPathForFile",
+      "owner": "P13",
+      "type": "function",
+      "calls": []
+    },
+    {
+      "name": "saveFileDialog",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "save-file-dialog"
+        }
+      ]
+    },
+    {
+      "name": "writeFile",
+      "owner": "P13",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "write-file"
+        }
+      ]
+    },
+    {
+      "name": "setUserAgent",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "set-user-agent"
+        }
+      ]
+    },
+    {
+      "name": "openInMpv",
+      "owner": "P08",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "OPEN_MPV_PLAYER"
+        }
+      ]
+    },
+    {
+      "name": "openInVlc",
+      "owner": "P08",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "OPEN_VLC_PLAYER"
+        }
+      ]
+    },
+    {
+      "name": "closeExternalPlayerSession",
+      "owner": "P08",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "CLOSE_EXTERNAL_PLAYER_SESSION"
+        }
+      ]
+    },
+    {
+      "name": "listExternalPlayerSessions",
+      "owner": "P08",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "LIST_EXTERNAL_PLAYER_SESSIONS"
+        }
+      ]
+    },
+    {
+      "name": "getEmbeddedMpvSupport",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SUPPORT"
+        }
+      ]
+    },
+    {
+      "name": "prepareEmbeddedMpv",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_PREPARE"
+        }
+      ]
+    },
+    {
+      "name": "createEmbeddedMpvSession",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_CREATE_SESSION"
+        }
+      ]
+    },
+    {
+      "name": "loadEmbeddedMpvPlayback",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_LOAD_PLAYBACK"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvBounds",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_BOUNDS"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvPaused",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_PAUSED"
+        }
+      ]
+    },
+    {
+      "name": "seekEmbeddedMpv",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SEEK"
+        }
+      ]
+    },
+    {
+      "name": "seekEmbeddedMpvBy",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SEEK_BY"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvVolume",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_VOLUME"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvAudioTrack",
+      "owner": "P10",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_AUDIO_TRACK"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvSubtitleTrack",
+      "owner": "P10",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_SUBTITLE_TRACK"
+        }
+      ]
+    },
+    {
+      "name": "addEmbeddedMpvSubtitle",
+      "owner": "P10",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_ADD_SUBTITLE"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvSubtitleDelay",
+      "owner": "P10",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_SUBTITLE_DELAY"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvSubtitleStyle",
+      "owner": "P10",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_SUBTITLE_STYLE"
+        }
+      ]
+    },
+    {
+      "name": "selectEmbeddedMpvSubtitleFile",
+      "owner": "P10",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SELECT_SUBTITLE_FILE"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvSpeed",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_SPEED"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvVideoFit",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_VIDEO_FIT"
+        }
+      ]
+    },
+    {
+      "name": "setEmbeddedMpvAspect",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SET_ASPECT"
+        }
+      ]
+    },
+    {
+      "name": "startEmbeddedMpvRecording",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_START_RECORDING"
+        }
+      ]
+    },
+    {
+      "name": "stopEmbeddedMpvRecording",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_STOP_RECORDING"
+        }
+      ]
+    },
+    {
+      "name": "getEmbeddedMpvDefaultRecordingFolder",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_GET_DEFAULT_RECORDING_FOLDER"
+        }
+      ]
+    },
+    {
+      "name": "selectEmbeddedMpvRecordingFolder",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_SELECT_RECORDING_FOLDER"
+        }
+      ]
+    },
+    {
+      "name": "disposeEmbeddedMpvSession",
+      "owner": "P09",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EMBEDDED_MPV_DISPOSE_SESSION"
+        }
+      ]
+    },
+    {
+      "name": "attachEmbeddedMpvFrameView",
+      "owner": "P09",
+      "type": "function",
+      "calls": []
+    },
+    {
+      "name": "detachEmbeddedMpvFrameView",
+      "owner": "P09",
+      "type": "function",
+      "calls": []
+    },
+    {
+      "name": "autoUpdatePlaylists",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "AUTO_UPDATE"
+        }
+      ]
+    },
+    {
+      "name": "setEpgEnabled",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_SET_ENABLED"
+        }
+      ]
+    },
+    {
+      "name": "fetchEpg",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "FETCH_EPG"
+        }
+      ]
+    },
+    {
+      "name": "getChannelPrograms",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "GET_CHANNEL_PROGRAMS"
+        }
+      ]
+    },
+    {
+      "name": "getCurrentProgramsBatch",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "GET_CURRENT_PROGRAMS_BATCH"
+        }
+      ]
+    },
+    {
+      "name": "getEpgChannelMetadata",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_GET_CHANNEL_METADATA"
+        }
+      ]
+    },
+    {
+      "name": "getEpgChannels",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_GET_CHANNELS"
+        }
+      ]
+    },
+    {
+      "name": "getEpgProgramsForChannels",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_GET_PROGRAMS_FOR_CHANNELS"
+        }
+      ]
+    },
+    {
+      "name": "getEpgProgramCoverage",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_GET_PROGRAM_COVERAGE"
+        }
+      ]
+    },
+    {
+      "name": "forceFetchEpg",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_FORCE_FETCH"
+        }
+      ]
+    },
+    {
+      "name": "cancelEpgFetch",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_CANCEL_FETCH"
+        }
+      ]
+    },
+    {
+      "name": "openEpgFileDialog",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_OPEN_FILE_DIALOG"
+        }
+      ]
+    },
+    {
+      "name": "clearEpgData",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_CLEAR_ALL"
+        }
+      ]
+    },
+    {
+      "name": "reconcileEpgSources",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_RECONCILE_SOURCES"
+        }
+      ]
+    },
+    {
+      "name": "clearEpgDataForSource",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_CLEAR_SOURCE"
+        }
+      ]
+    },
+    {
+      "name": "checkEpgFreshness",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_CHECK_FRESHNESS"
+        }
+      ]
+    },
+    {
+      "name": "searchEpgPrograms",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SEARCH_EPG_PROGRAMS"
+        }
+      ]
+    },
+    {
+      "name": "getEpgMapping",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_MAPPING_GET"
+        }
+      ]
+    },
+    {
+      "name": "getEpgMappingsBatch",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_MAPPING_GET_BATCH"
+        }
+      ]
+    },
+    {
+      "name": "setEpgMapping",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_MAPPING_SET"
+        }
+      ]
+    },
+    {
+      "name": "deleteEpgMapping",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_MAPPING_DELETE"
+        }
+      ]
+    },
+    {
+      "name": "searchEpgChannels",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "EPG_CHANNEL_SEARCH"
+        }
+      ]
+    },
+    {
+      "name": "setMpvPlayerPath",
+      "owner": "P08",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "SET_MPV_PLAYER_PATH"
+        }
+      ]
+    },
+    {
+      "name": "getExternalPlayerAvailability",
+      "owner": "P08",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "GET_EXTERNAL_PLAYER_AVAILABILITY"
+        }
+      ]
+    },
+    {
+      "name": "setVlcPlayerPath",
+      "owner": "P08",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "SET_VLC_PLAYER_PATH"
+        }
+      ]
+    },
+    {
+      "name": "updateSettings",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "SETTINGS_UPDATE"
+        }
+      ]
+    },
+    {
+      "name": "getAiSettings",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "GET_AI_SETTINGS"
+        }
+      ]
+    },
+    {
+      "name": "cancelSourceProbe",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "SOURCE_HEALTH_CANCEL"
+        }
+      ]
+    },
+    {
+      "name": "probeM3uSource",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "M3U_SOURCE_PROBE"
+        }
+      ]
+    },
+    {
+      "name": "stalkerRequest",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "STALKER_REQUEST"
+        }
+      ]
+    },
+    {
+      "name": "resetHostConnectivityGuard",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "CONNECTIVITY_GUARD_RESET"
+        }
+      ]
+    },
+    {
+      "name": "xtreamRequest",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "XTREAM_REQUEST"
+        }
+      ]
+    },
+    {
+      "name": "xtreamCancelSession",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "XTREAM_CANCEL_SESSION"
+        }
+      ]
+    },
+    {
+      "name": "xtreamProbeUrl",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "XTREAM_PROBE_URL"
+        }
+      ]
+    },
+    {
+      "name": "probeStreamUrl",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "STREAM_PROBE_URL"
+        }
+      ]
+    },
+    {
+      "name": "refreshPlaylist",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "PLAYLIST:REFRESH"
+        }
+      ]
+    },
+    {
+      "name": "cancelPlaylistRefresh",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "PLAYLIST:CANCEL_REFRESH"
+        }
+      ]
+    },
+    {
+      "name": "dbCreatePlaylist",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CREATE_PLAYLIST"
+        }
+      ]
+    },
+    {
+      "name": "dbGetPlaylist",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_PLAYLIST"
+        }
+      ]
+    },
+    {
+      "name": "dbSetPlaylistServerTimezone",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SET_PLAYLIST_SERVER_TIMEZONE"
+        }
+      ]
+    },
+    {
+      "name": "compactM3uFavoritesEnabled",
+      "owner": "P07",
+      "type": "boolean",
+      "calls": []
+    },
+    {
+      "name": "dbMutateM3uFavorites",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_MUTATE_M3U_FAVORITES"
+        }
+      ]
+    },
+    {
+      "name": "compactM3uHistoryEnabled",
+      "owner": "P07",
+      "type": "boolean",
+      "calls": []
+    },
+    {
+      "name": "dbTouchM3uHistory",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_TOUCH_M3U_HISTORY"
+        }
+      ]
+    },
+    {
+      "name": "dbUpsertAppPlaylist",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_UPSERT_APP_PLAYLIST"
+        }
+      ]
+    },
+    {
+      "name": "dbMigrateAppPlaylists",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_MIGRATE_APP_PLAYLISTS"
+        }
+      ]
+    },
+    {
+      "name": "dbRecoverLegacyPlaylists",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_RECOVER_LEGACY_PLAYLISTS"
+        }
+      ]
+    },
+    {
+      "name": "dbUpsertAppPlaylists",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_UPSERT_APP_PLAYLISTS"
+        }
+      ]
+    },
+    {
+      "name": "dbGetAppPlaylists",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_APP_PLAYLISTS"
+        }
+      ]
+    },
+    {
+      "name": "dbGetAppPlaylistMetas",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_APP_PLAYLIST_METAS"
+        }
+      ]
+    },
+    {
+      "name": "dbGetAppPlaylist",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_APP_PLAYLIST"
+        }
+      ]
+    },
+    {
+      "name": "dbGetAppPlaylistFavoriteChannels",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_APP_PLAYLIST_FAVORITE_CHANNELS"
+        }
+      ]
+    },
+    {
+      "name": "dbUpdatePlaylist",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_UPDATE_PLAYLIST"
+        }
+      ]
+    },
+    {
+      "name": "dbDeletePlaylist",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_DELETE_PLAYLIST"
+        }
+      ]
+    },
+    {
+      "name": "dbDeleteXtreamContent",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_DELETE_XTREAM_CONTENT"
+        }
+      ]
+    },
+    {
+      "name": "dbRestoreXtreamFavorites",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_RESTORE_XTREAM_FAVORITES"
+        }
+      ]
+    },
+    {
+      "name": "dbRestoreXtreamUserData",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_RESTORE_XTREAM_USER_DATA"
+        }
+      ]
+    },
+    {
+      "name": "dbHasCategories",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_HAS_CATEGORIES"
+        }
+      ]
+    },
+    {
+      "name": "dbGetCategories",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_CATEGORIES"
+        }
+      ]
+    },
+    {
+      "name": "dbSaveCategories",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SAVE_CATEGORIES"
+        }
+      ]
+    },
+    {
+      "name": "dbGetAllCategories",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_ALL_CATEGORIES"
+        }
+      ]
+    },
+    {
+      "name": "dbUpdateCategoryVisibility",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_UPDATE_CATEGORY_VISIBILITY"
+        }
+      ]
+    },
+    {
+      "name": "dbSetCategoryLocks",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SET_CATEGORY_LOCKS"
+        }
+      ]
+    },
+    {
+      "name": "dbHasContent",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_HAS_CONTENT"
+        }
+      ]
+    },
+    {
+      "name": "dbGetContent",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_CONTENT"
+        }
+      ]
+    },
+    {
+      "name": "dbSaveContent",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SAVE_CONTENT"
+        }
+      ]
+    },
+    {
+      "name": "dbClearXtreamImportCache",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_XTREAM_IMPORT_CACHE"
+        }
+      ]
+    },
+    {
+      "name": "dbSearchContent",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SEARCH_CONTENT"
+        }
+      ]
+    },
+    {
+      "name": "dbGlobalSearch",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GLOBAL_SEARCH"
+        },
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GLOBAL_SEARCH"
+        }
+      ]
+    },
+    {
+      "name": "dbGetGlobalRecentlyAdded",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_GLOBAL_RECENTLY_ADDED"
+        }
+      ]
+    },
+    {
+      "name": "dbGetRecentlyViewed",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_RECENTLY_VIEWED"
+        }
+      ]
+    },
+    {
+      "name": "dbClearRecentlyViewed",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_RECENTLY_VIEWED"
+        }
+      ]
+    },
+    {
+      "name": "dbAddFavorite",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_ADD_FAVORITE"
+        }
+      ]
+    },
+    {
+      "name": "dbRemoveFavorite",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_REMOVE_FAVORITE"
+        }
+      ]
+    },
+    {
+      "name": "dbIsFavorite",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_IS_FAVORITE"
+        }
+      ]
+    },
+    {
+      "name": "dbGetFavoritesForBackup",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_FAVORITES_FOR_BACKUP"
+        }
+      ]
+    },
+    {
+      "name": "dbGetFavorites",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_FAVORITES"
+        }
+      ]
+    },
+    {
+      "name": "dbGetGlobalFavorites",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_GLOBAL_FAVORITES"
+        }
+      ]
+    },
+    {
+      "name": "dbGetAllGlobalFavorites",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_ALL_GLOBAL_FAVORITES"
+        }
+      ]
+    },
+    {
+      "name": "dbReorderGlobalFavorites",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_REORDER_GLOBAL_FAVORITES"
+        }
+      ]
+    },
+    {
+      "name": "dbGetRecentItems",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_RECENT_ITEMS"
+        }
+      ]
+    },
+    {
+      "name": "dbAddRecentItem",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_ADD_RECENT_ITEM"
+        }
+      ]
+    },
+    {
+      "name": "dbDeferXtreamLiveHistory",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_ADD_RECENT_ITEM"
+        }
+      ]
+    },
+    {
+      "name": "dbClearPlaylistRecentItems",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_PLAYLIST_RECENT_ITEMS"
+        }
+      ]
+    },
+    {
+      "name": "dbRemoveRecentItem",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_REMOVE_RECENT_ITEM"
+        }
+      ]
+    },
+    {
+      "name": "dbRemoveRecentItemsBatch",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_REMOVE_RECENT_ITEMS_BATCH"
+        }
+      ]
+    },
+    {
+      "name": "dbGetContentByXtreamId",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_CONTENT_BY_XTREAM_ID"
+        }
+      ]
+    },
+    {
+      "name": "dbSetContentMetadataIfMissing",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SET_CONTENT_METADATA_IF_MISSING"
+        }
+      ]
+    },
+    {
+      "name": "dbDeleteAllPlaylists",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_DELETE_ALL_PLAYLISTS"
+        }
+      ]
+    },
+    {
+      "name": "dbCancelOperation",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CANCEL_OPERATION"
+        }
+      ]
+    },
+    {
+      "name": "dbGetAppState",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_APP_STATE"
+        }
+      ]
+    },
+    {
+      "name": "dbCheckXtreamCatalogConnection",
+      "owner": "P06",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CHECK_XTREAM_CATALOG_CONNECTION"
+        }
+      ]
+    },
+    {
+      "name": "dbSetAppState",
+      "owner": "P05",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SET_APP_STATE"
+        }
+      ]
+    },
+    {
+      "name": "dbGetTmdbMetadata",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_TMDB_METADATA"
+        }
+      ]
+    },
+    {
+      "name": "dbSetTmdbMetadata",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SET_TMDB_METADATA"
+        }
+      ]
+    },
+    {
+      "name": "dbGetTmdbCacheStats",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_TMDB_CACHE_STATS"
+        }
+      ]
+    },
+    {
+      "name": "dbClearTmdbMetadata",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_TMDB_METADATA"
+        }
+      ]
+    },
+    {
+      "name": "dbMatchTitles",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_MATCH_TITLES"
+        }
+      ]
+    },
+    {
+      "name": "dbFindTitleSources",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_FIND_TITLE_SOURCES"
+        }
+      ]
+    },
+    {
+      "name": "dbGetVodSourcePin",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_VOD_SOURCE_PIN"
+        }
+      ]
+    },
+    {
+      "name": "dbListVodSourcePins",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_LIST_VOD_SOURCE_PINS"
+        }
+      ]
+    },
+    {
+      "name": "dbClearVodSourcePinsForPlaylist",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_VOD_SOURCE_PINS_FOR_PLAYLIST"
+        }
+      ]
+    },
+    {
+      "name": "dbSetVodSourcePin",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SET_VOD_SOURCE_PIN"
+        }
+      ]
+    },
+    {
+      "name": "dbReplaceVodSourcePins",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_REPLACE_VOD_SOURCE_PINS"
+        }
+      ]
+    },
+    {
+      "name": "dbClearVodSourcePin",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_VOD_SOURCE_PIN"
+        }
+      ]
+    },
+    {
+      "name": "dbSavePlaybackPosition",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SAVE_PLAYBACK_POSITION"
+        }
+      ]
+    },
+    {
+      "name": "dbGetPlaybackPosition",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_PLAYBACK_POSITION"
+        }
+      ]
+    },
+    {
+      "name": "dbGetSeriesPlaybackPositions",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_SERIES_PLAYBACK_POSITIONS"
+        }
+      ]
+    },
+    {
+      "name": "dbGetRecentPlaybackPositions",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_RECENT_PLAYBACK_POSITIONS"
+        }
+      ]
+    },
+    {
+      "name": "dbGetAllPlaybackPositions",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_GET_ALL_PLAYBACK_POSITIONS"
+        }
+      ]
+    },
+    {
+      "name": "dbReplaceAllPlaybackPositions",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_REPLACE_ALL_PLAYBACK_POSITIONS"
+        }
+      ]
+    },
+    {
+      "name": "dbClearAllPlaybackPositions",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_ALL_PLAYBACK_POSITIONS"
+        }
+      ]
+    },
+    {
+      "name": "dbClearPlaybackPosition",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_PLAYBACK_POSITION"
+        }
+      ]
+    },
+    {
+      "name": "dbSavePlaybackPositionsBatch",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_SAVE_PLAYBACK_POSITIONS_BATCH"
+        }
+      ]
+    },
+    {
+      "name": "dbClearPlaybackPositionsBatch",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DB_CLEAR_PLAYBACK_POSITIONS_BATCH"
+        }
+      ]
+    },
+    {
+      "name": "getLocalIpAddresses",
+      "owner": "P11",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "get-local-ip-addresses"
+        }
+      ]
+    },
+    {
+      "name": "downloadsStart",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_START"
+        }
+      ]
+    },
+    {
+      "name": "downloadsCancel",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_CANCEL"
+        }
+      ]
+    },
+    {
+      "name": "downloadsPause",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_PAUSE"
+        }
+      ]
+    },
+    {
+      "name": "downloadsResume",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_RESUME"
+        }
+      ]
+    },
+    {
+      "name": "downloadsRetry",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_RETRY"
+        }
+      ]
+    },
+    {
+      "name": "downloadsRedownloadMissing",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_REDOWNLOAD_MISSING"
+        }
+      ]
+    },
+    {
+      "name": "downloadsRemove",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_REMOVE"
+        }
+      ]
+    },
+    {
+      "name": "downloadsGetList",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_GET_LIST"
+        }
+      ]
+    },
+    {
+      "name": "downloadsGet",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_GET"
+        }
+      ]
+    },
+    {
+      "name": "downloadsUpdateMetadata",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_UPDATE_METADATA"
+        }
+      ]
+    },
+    {
+      "name": "downloadsGetDefaultFolder",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_GET_DEFAULT_FOLDER"
+        }
+      ]
+    },
+    {
+      "name": "downloadsSelectFolder",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_SELECT_FOLDER"
+        }
+      ]
+    },
+    {
+      "name": "downloadsRevealFile",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_REVEAL_FILE"
+        }
+      ]
+    },
+    {
+      "name": "downloadsPlayFile",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_PLAY_FILE"
+        }
+      ]
+    },
+    {
+      "name": "downloadsClearCompleted",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "DOWNLOADS_CLEAR_COMPLETED"
+        }
+      ]
+    },
+    {
+      "name": "onDownloadsUpdate",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "DOWNLOADS_UPDATE_EVENT"
+        }
+      ]
+    },
+    {
+      "name": "recordingsGetList",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "RECORDINGS_GET_LIST"
+        }
+      ]
+    },
+    {
+      "name": "recordingsGet",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "RECORDINGS_GET"
+        }
+      ]
+    },
+    {
+      "name": "recordingsStop",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "RECORDINGS_STOP"
+        }
+      ]
+    },
+    {
+      "name": "recordingsRemove",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "RECORDINGS_REMOVE"
+        }
+      ]
+    },
+    {
+      "name": "recordingsUpdatePrograms",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "RECORDINGS_UPDATE_PROGRAMS"
+        }
+      ]
+    },
+    {
+      "name": "recordingsRevealFile",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "RECORDINGS_REVEAL_FILE"
+        }
+      ]
+    },
+    {
+      "name": "recordingsPlayFile",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "invoke",
+          "channel": "RECORDINGS_PLAY_FILE"
+        }
+      ]
+    },
+    {
+      "name": "onRecordingsUpdate",
+      "owner": "P07",
+      "type": "function",
+      "calls": [
+        {
+          "port": "ipcRenderer",
+          "op": "on",
+          "channel": "RECORDINGS_UPDATE_EVENT"
+        }
+      ]
+    }
+  ],
+  "unmatched": [
+    "GET_AI_SETTINGS"
+  ],
+  "allCalls": [
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "CONNECTIVITY_GUARD_RESET"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_HAS_CATEGORIES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_CATEGORIES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SAVE_CATEGORIES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SET_CATEGORY_LOCKS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_UPDATE_CATEGORY_VISIBILITY"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_ALL_CATEGORIES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_HAS_CONTENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_CONTENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_GLOBAL_RECENTLY_ADDED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SAVE_CONTENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_XTREAM_IMPORT_CACHE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_CONTENT_BY_XTREAM_ID"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SET_CONTENT_METADATA_IF_MISSING"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SEARCH_CONTENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GLOBAL_SEARCH"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "DOWNLOADS_UPDATE_EVENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_START"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_CANCEL"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_PAUSE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_RESUME"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_RETRY"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_REDOWNLOAD_MISSING"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_REMOVE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_GET_LIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_GET"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_UPDATE_METADATA"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_GET_DEFAULT_FOLDER"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_SELECT_FOLDER"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_REVEAL_FILE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_PLAY_FILE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DOWNLOADS_CLEAR_COMPLETED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SEARCH_EPG_PROGRAMS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_ADD_FAVORITE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_REMOVE_FAVORITE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_IS_FAVORITE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_FAVORITES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_GLOBAL_FAVORITES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_ALL_GLOBAL_FAVORITES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_REORDER_GLOBAL_FAVORITES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_RESTORE_XTREAM_FAVORITES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_FAVORITES_FOR_BACKUP"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_FAVORITES_LOCAL"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_HISTORY_LOCAL"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_ACTIVITY_LOCAL"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SAVE_PLAYBACK_POSITION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_PLAYBACK_POSITION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_SERIES_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_RECENT_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_ALL_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_ALL_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_PLAYBACK_POSITION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SAVE_PLAYBACK_POSITIONS_BATCH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_PLAYBACK_POSITIONS_BATCH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_REPLACE_ALL_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_RECOVER_LEGACY_PLAYLISTS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_MIGRATE_APP_PLAYLISTS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CREATE_PLAYLIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_UPSERT_APP_PLAYLIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_UPSERT_APP_PLAYLISTS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_MUTATE_M3U_FAVORITES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_TOUCH_M3U_HISTORY"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_APP_PLAYLISTS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_STANDALONE_SOURCES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_APP_PLAYLIST_METAS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_APP_PLAYLIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_APP_PLAYLIST_FAVORITE_CHANNELS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_PLAYLIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SET_PLAYLIST_SERVER_TIMEZONE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_UPDATE_PLAYLIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_APP_STATE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CHECK_XTREAM_CATALOG_CONNECTION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SET_APP_STATE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_DELETE_PLAYLIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_DELETE_ALL_PLAYLISTS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CANCEL_OPERATION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_RECENTLY_VIEWED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_RECENTLY_VIEWED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_RECENT_ITEMS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_ADD_RECENT_ITEM"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_PLAYLIST_RECENT_ITEMS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_REMOVE_RECENT_ITEM"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_REMOVE_RECENT_ITEMS_BATCH"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "RECORDINGS_UPDATE_EVENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "RECORDINGS_GET_LIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "RECORDINGS_GET"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "RECORDINGS_STOP"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "RECORDINGS_REMOVE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "RECORDINGS_UPDATE_PROGRAMS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "RECORDINGS_REVEAL_FILE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "RECORDINGS_PLAY_FILE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_TMDB_METADATA"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SET_TMDB_METADATA"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_TMDB_CACHE_STATS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_TMDB_METADATA"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_MATCH_TITLES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_FIND_TITLE_SOURCES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_GET_VOD_SOURCE_PIN"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_LIST_VOD_SOURCE_PINS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_VOD_SOURCE_PINS_FOR_PLAYLIST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_SET_VOD_SOURCE_PIN"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_CLEAR_VOD_SOURCE_PIN"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_REPLACE_VOD_SOURCE_PINS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "channel"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_DELETE_XTREAM_CONTENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "DB_RESTORE_XTREAM_USER_DATA"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "get-app-version"
+    },
+    {
+      "port": "ipcMain",
+      "op": "on",
+      "channel": "quit"
+    },
+    {
+      "port": "ipcMain",
+      "op": "on",
+      "channel": "IPTVNATOR_DEBUG_TRACE_EVENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "get-local-ip-addresses"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "channel"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "channel"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SUPPORT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_PREPARE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_CREATE_SESSION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_LOAD_PLAYBACK"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_BOUNDS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_PAUSED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SEEK"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SEEK_BY"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_VOLUME"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "craft:media"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_AUDIO_TRACK"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_SUBTITLE_TRACK"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_ADD_SUBTITLE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_SUBTITLE_DELAY"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_SUBTITLE_STYLE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SELECT_SUBTITLE_FILE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_SPEED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_VIDEO_FIT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SET_ASPECT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_START_RECORDING"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_STOP_RECORDING"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_GET_DEFAULT_RECORDING_FOLDER"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_SELECT_RECORDING_FOLDER"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_DISPOSE_SESSION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EMBEDDED_MPV_GET_FRAME_SOURCE"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "EPG_PROGRESS_UPDATE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_SET_ENABLED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_RECONCILE_SOURCES"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "FETCH_EPG"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "GET_CHANNEL_PROGRAMS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "GET_CURRENT_PROGRAMS_BATCH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_GET_CHANNELS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_GET_CHANNEL_METADATA"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_GET_PROGRAMS_FOR_CHANNELS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_GET_PROGRAM_COVERAGE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_FORCE_FETCH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_CANCEL_FETCH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_OPEN_FILE_DIALOG"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_CLEAR_ALL"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_CLEAR_SOURCE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_CHECK_FRESHNESS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_MAPPING_GET"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_MAPPING_SET"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_MAPPING_GET_BATCH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_MAPPING_DELETE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "EPG_CHANNEL_SEARCH"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "EXTERNAL_PLAYER_SESSION_UPDATE"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "player-error"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "playback-position-update"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "playback-position-update"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "M3U_SOURCE_PROBE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "PARENTAL_LOCK:SET_STATE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "GET_EXTERNAL_PLAYER_AVAILABILITY"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "OPEN_MPV_PLAYER"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SET_MPV_PLAYER_PATH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SET_MPV_REUSE_INSTANCE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "OPEN_VLC_PLAYER"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SET_VLC_PLAYER_PATH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SET_VLC_REUSE_INSTANCE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "CLOSE_EXTERNAL_PLAYER_SESSION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "LIST_EXTERNAL_PLAYER_SESSIONS"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "PLAYBACK:SET_KEEP_AWAKE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "fetch-playlist-by-url"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "update-playlist-from-file-path"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "open-playlist-from-file"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "AUTO_UPDATE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "PLAYLIST:REFRESH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "PLAYLIST:CANCEL_REFRESH"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "save-file-dialog"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "write-file"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "PORTAL_DEBUG_EVENT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "REMOTE_CONTROL_CHANNEL_UP"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "REMOTE_CONTROL_CHANNEL_DOWN"
+    },
+    {
+      "port": "ipcMain",
+      "op": "on",
+      "channel": "REMOTE_CONTROL_STATUS_UPDATE"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "CHANNEL_CHANGE"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "REMOTE_CONTROL_COMMAND"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SETTINGS_UPDATE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "set-user-agent"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SOURCE_HEALTH_CANCEL"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "SOURCE_SYNC:RESUME"
+    },
+    {
+      "port": "ipcMain",
+      "op": "on",
+      "channel": "SOURCE_SYNC:CONNECTION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "on",
+      "channel": "SOURCE_SYNC:SAVED_CONNECTION"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SOURCE_SYNC:REQUEST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SOURCE_SYNC:CONFIGURE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SOURCE_SYNC:DISCONNECT"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "SOURCE_SYNC:FORGET"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "STALKER_REQUEST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "STREAM_PROBE_URL"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "XTREAM_PROBE_URL"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "XTREAM_REQUEST"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "XTREAM_CANCEL_SESSION"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "EMBEDDED_MPV_FRAME_SOURCE_CHANGED"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "render-process-gone"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-navigate"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "EMBEDDED_MPV_SESSION_UPDATE"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-start-loading"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "dom-ready"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-finish-load"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-fail-load"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-navigate"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "render-process-gone"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "console-message"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "WINDOW:STATE_CHANGED"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "will-navigate"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "will-redirect"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "context-menu"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "acknowledge-playlist-open-request"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "announce-playlist-open-listener"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "WINDOW:MINIMIZE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "WINDOW:TOGGLE_MAXIMIZE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "WINDOW:TOGGLE_FULLSCREEN"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "WINDOW:CLOSE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "WINDOW:GET_STATE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "on",
+      "channel": "WINDOW:GET_ZOOM_LEVEL"
+    },
+    {
+      "port": "ipcMain",
+      "op": "on",
+      "channel": "WINDOW:ZOOM_LEVEL_APPLIED"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "APP:MENU_ACTION"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-finish-load"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "APP:MENU_OPEN"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "hosted-cloudflare:control"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "hosted-server:devices"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "hosted-server:control"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "hosted-server:access-code"
+    },
+    {
+      "port": "webContents",
+      "op": "removeListener",
+      "channel": "did-finish-load"
+    },
+    {
+      "port": "webContents",
+      "op": "once",
+      "channel": "did-finish-load"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "performance:read-counters"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-start-navigation"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-fail-load"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "dom-ready"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "WINDOW:BACK_REQUESTED"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "before-input-event"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "did-navigate"
+    },
+    {
+      "port": "webContents",
+      "op": "on",
+      "channel": "render-process-gone"
+    },
+    {
+      "port": "webContents",
+      "op": "send",
+      "channel": "WINDOW:CLOSE_REQUESTED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "WINDOW:SET_CLOSE_GUARD"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "WINDOW:CONFIRM_CLOSE"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "WINDOW:CANCEL_CLOSE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_GET_FRAME_SOURCE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "EMBEDDED_MPV_FRAME_SOURCE_CHANGED"
+    },
+    {
+      "port": "ipcMain",
+      "op": "handle",
+      "channel": "performance:read-counters"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "send",
+      "channel": "channel"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "send",
+      "channel": "channel"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "send",
+      "channel": "IPTVNATOR_DEBUG_TRACE_EVENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "sendSync",
+      "channel": "SOURCE_SYNC:CONNECTION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "sendSync",
+      "channel": "SOURCE_SYNC:SAVED_CONNECTION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_HISTORY_LOCAL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_FAVORITES_LOCAL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_ACTIVITY_LOCAL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "SOURCE_SYNC:REQUEST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "hosted-cloudflare:control"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "hosted-server:control"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "hosted-server:access-code"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "hosted-server:devices"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "SOURCE_SYNC:CONFIGURE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "SOURCE_SYNC:DISCONNECT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "SOURCE_SYNC:FORGET"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_STANDALONE_SOURCES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "SOURCE_SYNC:RESUME"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "removeListener",
+      "channel": "SOURCE_SYNC:RESUME"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "CHANNEL_CHANGE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "REMOTE_CONTROL_COMMAND"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "send",
+      "channel": "REMOTE_CONTROL_STATUS_UPDATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "player-error"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "PORTAL_DEBUG_EVENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "EPG_PROGRESS_UPDATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "playback-position-update"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "EXTERNAL_PLAYER_SESSION_UPDATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "EMBEDDED_MPV_SESSION_UPDATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "DB_OPERATION_EVENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "PLAYLIST:REFRESH_EVENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "DB_OPERATION_EVENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "craft:media"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "get-app-version"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "APP:MENU_OPEN"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "WINDOW:MINIMIZE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "WINDOW:TOGGLE_MAXIMIZE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "WINDOW:TOGGLE_FULLSCREEN"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "WINDOW:CLOSE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "WINDOW:GET_STATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "WINDOW:STATE_CHANGED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "WINDOW:BACK_REQUESTED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "WINDOW:SET_CLOSE_GUARD"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "WINDOW:CONFIRM_CLOSE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "WINDOW:CANCEL_CLOSE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "WINDOW:CLOSE_REQUESTED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "PLAYBACK:SET_KEEP_AWAKE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "PARENTAL_LOCK:SET_STATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "fetch-playlist-by-url"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "update-playlist-from-file-path"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "open-playlist-from-file"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "OPEN_FILE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "announce-playlist-open-listener"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "acknowledge-playlist-open-request"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "save-file-dialog"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "write-file"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "set-user-agent"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "OPEN_MPV_PLAYER"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "OPEN_VLC_PLAYER"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "CLOSE_EXTERNAL_PLAYER_SESSION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "LIST_EXTERNAL_PLAYER_SESSIONS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SUPPORT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_PREPARE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_CREATE_SESSION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_LOAD_PLAYBACK"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_BOUNDS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_PAUSED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SEEK"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SEEK_BY"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_VOLUME"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_AUDIO_TRACK"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_SUBTITLE_TRACK"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_ADD_SUBTITLE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_SUBTITLE_DELAY"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_SUBTITLE_STYLE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SELECT_SUBTITLE_FILE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_SPEED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_VIDEO_FIT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SET_ASPECT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_START_RECORDING"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_STOP_RECORDING"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_GET_DEFAULT_RECORDING_FOLDER"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_SELECT_RECORDING_FOLDER"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EMBEDDED_MPV_DISPOSE_SESSION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "AUTO_UPDATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_SET_ENABLED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "FETCH_EPG"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "GET_CHANNEL_PROGRAMS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "GET_CURRENT_PROGRAMS_BATCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_GET_CHANNEL_METADATA"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_GET_CHANNELS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_GET_PROGRAMS_FOR_CHANNELS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_GET_PROGRAM_COVERAGE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_FORCE_FETCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_CANCEL_FETCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_OPEN_FILE_DIALOG"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_CLEAR_ALL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_RECONCILE_SOURCES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_CLEAR_SOURCE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_CHECK_FRESHNESS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SEARCH_EPG_PROGRAMS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_MAPPING_GET"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_MAPPING_GET_BATCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_MAPPING_SET"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_MAPPING_DELETE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "EPG_CHANNEL_SEARCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "SET_MPV_PLAYER_PATH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "GET_EXTERNAL_PLAYER_AVAILABILITY"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "SET_VLC_PLAYER_PATH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "SETTINGS_UPDATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "GET_AI_SETTINGS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "SOURCE_HEALTH_CANCEL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "M3U_SOURCE_PROBE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "STALKER_REQUEST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "CONNECTIVITY_GUARD_RESET"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "XTREAM_REQUEST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "XTREAM_CANCEL_SESSION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "XTREAM_PROBE_URL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "STREAM_PROBE_URL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "PLAYLIST:REFRESH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "PLAYLIST:CANCEL_REFRESH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CREATE_PLAYLIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_PLAYLIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SET_PLAYLIST_SERVER_TIMEZONE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_MUTATE_M3U_FAVORITES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_TOUCH_M3U_HISTORY"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_UPSERT_APP_PLAYLIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_MIGRATE_APP_PLAYLISTS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_RECOVER_LEGACY_PLAYLISTS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_UPSERT_APP_PLAYLISTS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_APP_PLAYLISTS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_APP_PLAYLIST_METAS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_APP_PLAYLIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_APP_PLAYLIST_FAVORITE_CHANNELS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_UPDATE_PLAYLIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_DELETE_PLAYLIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_DELETE_XTREAM_CONTENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_RESTORE_XTREAM_FAVORITES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_RESTORE_XTREAM_USER_DATA"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_HAS_CATEGORIES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_CATEGORIES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SAVE_CATEGORIES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_ALL_CATEGORIES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_UPDATE_CATEGORY_VISIBILITY"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SET_CATEGORY_LOCKS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_HAS_CONTENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_CONTENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SAVE_CONTENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_XTREAM_IMPORT_CACHE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SEARCH_CONTENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GLOBAL_SEARCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GLOBAL_SEARCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_GLOBAL_RECENTLY_ADDED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_RECENTLY_VIEWED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_RECENTLY_VIEWED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_ADD_FAVORITE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_REMOVE_FAVORITE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_IS_FAVORITE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_FAVORITES_FOR_BACKUP"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_FAVORITES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_GLOBAL_FAVORITES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_ALL_GLOBAL_FAVORITES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_REORDER_GLOBAL_FAVORITES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_RECENT_ITEMS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_ADD_RECENT_ITEM"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_ADD_RECENT_ITEM"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_PLAYLIST_RECENT_ITEMS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_REMOVE_RECENT_ITEM"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_REMOVE_RECENT_ITEMS_BATCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_CONTENT_BY_XTREAM_ID"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SET_CONTENT_METADATA_IF_MISSING"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_DELETE_ALL_PLAYLISTS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CANCEL_OPERATION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_APP_STATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CHECK_XTREAM_CATALOG_CONNECTION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SET_APP_STATE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_TMDB_METADATA"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SET_TMDB_METADATA"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_TMDB_CACHE_STATS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_TMDB_METADATA"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_MATCH_TITLES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_FIND_TITLE_SOURCES"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_VOD_SOURCE_PIN"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_LIST_VOD_SOURCE_PINS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_VOD_SOURCE_PINS_FOR_PLAYLIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SET_VOD_SOURCE_PIN"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_REPLACE_VOD_SOURCE_PINS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_VOD_SOURCE_PIN"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SAVE_PLAYBACK_POSITION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_PLAYBACK_POSITION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_SERIES_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_RECENT_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_GET_ALL_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_REPLACE_ALL_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_ALL_PLAYBACK_POSITIONS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_PLAYBACK_POSITION"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_SAVE_PLAYBACK_POSITIONS_BATCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DB_CLEAR_PLAYBACK_POSITIONS_BATCH"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "get-local-ip-addresses"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_START"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_CANCEL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_PAUSE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_RESUME"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_RETRY"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_REDOWNLOAD_MISSING"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_REMOVE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_GET_LIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_GET"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_UPDATE_METADATA"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_GET_DEFAULT_FOLDER"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_SELECT_FOLDER"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_REVEAL_FILE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_PLAY_FILE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "DOWNLOADS_CLEAR_COMPLETED"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "DOWNLOADS_UPDATE_EVENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "RECORDINGS_GET_LIST"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "RECORDINGS_GET"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "RECORDINGS_STOP"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "RECORDINGS_REMOVE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "RECORDINGS_UPDATE_PROGRAMS"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "RECORDINGS_REVEAL_FILE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "invoke",
+      "channel": "RECORDINGS_PLAY_FILE"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "on",
+      "channel": "RECORDINGS_UPDATE_EVENT"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "sendSync",
+      "channel": "WINDOW:GET_ZOOM_LEVEL"
+    },
+    {
+      "port": "ipcRenderer",
+      "op": "send",
+      "channel": "WINDOW:ZOOM_LEVEL_APPLIED"
+    }
+  ],
+  "routes": {
+    "web": [
+      "**",
+      ":categoryId",
+      ":categoryId/:serialId",
+      ":categoryId/:vodId",
+      ":section",
+      ":view",
+      "actor/:personId",
+      "dashboard",
+      "discover",
+      "downloads",
+      "downloads/:downloadId",
+      "downloads/recording/:recordingId",
+      "favorites",
+      "global-favorites",
+      "global-recent",
+      "itv",
+      "playlists/:id",
+      "profile-picker",
+      "radio",
+      "recent",
+      "recently-added",
+      "search",
+      "series",
+      "server-sign-in",
+      "settings",
+      "sources",
+      "stalker/:id",
+      "vod",
+      "workspace",
+      "xtreams/:id"
+    ],
+    "hosted-pwa": [
+      "**",
+      ":categoryId",
+      ":categoryId/:serialId",
+      ":categoryId/:vodId",
+      ":section",
+      ":view",
+      "actor/:personId",
+      "dashboard",
+      "discover",
+      "downloads",
+      "downloads/:downloadId",
+      "downloads/recording/:recordingId",
+      "favorites",
+      "global-favorites",
+      "global-recent",
+      "itv",
+      "playlists/:id",
+      "profile-picker",
+      "radio",
+      "recent",
+      "recently-added",
+      "search",
+      "series",
+      "server-sign-in",
+      "settings",
+      "sources",
+      "stalker/:id",
+      "vod",
+      "workspace",
+      "xtreams/:id"
+    ]
+  },
+  "settings": [
+    "PORTAL_CONNECTIONS",
+    "PORTAL_CONNECTIVITY_GUARD",
+    "PORTAL_CONNECTIVITY_GUARD_DESCRIPTION",
+    "PORTAL_CONNECTIVITY_GUARD_DISABLED",
+    "TITLE",
+    "SEARCH_RESULTS_TITLE",
+    "SEARCH_RESULTS_COUNT",
+    "SEARCH_EMPTY_HINT",
+    "GENERAL",
+    "GENERAL_SUBTITLE",
+    "DEVICE_SETTINGS",
+    "ANDROID_DEVICE",
+    "ANDROID_DEVICE_ADVANCED",
+    "ANDROID_DEVICE_ADVANCED_DESCRIPTION",
+    "ANDROID_EXTERNAL_PLAYER",
+    "ANDROID_EXTERNAL_PLAYER_SETTINGS",
+    "ANDROID_LIBRARY_CONNECTION",
+    "ANDROID_SOURCE_SYNC_OPTIONS",
+    "DEVICE_SETTINGS_DESCRIPTION",
+    "OPEN_ANDROID_APP_SETTINGS",
+    "PLAYBACK",
+    "SAVE_EPG_SOURCES",
+    "EPG_SOURCES",
+    "EPG_SOURCES_DESCRIPTION",
+    "PLAYLIST_EPG_TITLE",
+    "PLAYLIST_EPG_ENABLED_DETECTED",
+    "PLAYLIST_EPG_FROM_PLAYLIST",
+    "PLAYLIST_EPG_ADDED_MANUALLY",
+    "PLAYLIST_EPG_SAVED_SOURCE",
+    "PLAYLIST_EPG_ADD_GLOBAL",
+    "PLAYLIST_EPG_IN_GLOBAL",
+    "PLAYLIST_EPG_ADDED_GLOBAL",
+    "PLAYLIST_EPG_REMOVE",
+    "PLAYLIST_EPG_REMOVE_DRAFT",
+    "PLAYLIST_EPG_ADD_ROW",
+    "PLAYLIST_EPG_AVAILABLE",
+    "PLAYLIST_EPG_ENABLE",
+    "PLAYLIST_EPG_TIMING",
+    "EPG_EMPTY_TITLE",
+    "EPG_EMPTY_HINT",
+    "PREFER_UPLOADED_EPG_TITLE",
+    "PREFER_UPLOADED_EPG_HINT",
+    "DATA",
+    "BACKUP",
+    "BACKUP_DESCRIPTION",
+    "RESET",
+    "RESET_DESCRIPTION",
+    "ABOUT",
+    "NAV_GENERAL",
+    "NAV_PLAYBACK",
+    "NAV_EPG",
+    "NAV_REMOTE",
+    "NAV_DATA",
+    "NAV_BACKUP",
+    "NAV_SERVER",
+    "SERVER_CONNECTION",
+    "SERVER_CONNECTION_DESCRIPTION",
+    "SERVER_CONNECTED",
+    "SERVER_OFFLINE",
+    "SERVER_STORAGE",
+    "SERVER_STORAGE_DESCRIPTION",
+    "SERVER_EXPORT_BACKUP",
+    "SERVER_ACCESS",
+    "SERVER_ACCESS_DESCRIPTION",
+    "SERVER_ACCESS_OPEN",
+    "SERVER_ACCESS_TOKEN",
+    "SERVER_SIGN_OUT",
+    "NAV_ABOUT",
+    "NAV_GROUP_APP",
+    "NAV_GROUP_LIBRARY",
+    "NAV_GROUP_DEVICES",
+    "CARD_APPEARANCE",
+    "APPEARANCE_SUBTITLE",
+    "COVERS",
+    "CARD_STARTUP",
+    "CARD_CHANNELS",
+    "CARD_COLLECTIONS",
+    "CARD_PLAYER",
+    "CARD_WATCHING",
+    "CARD_XTREAM",
+    "CARD_DESKTOP",
+    "CARD_GUIDE",
+    "CARD_SOURCES",
+    "CARD_XTREAM_PLAYLISTS",
+    "CARD_RAILS",
+    "CARD_CACHE",
+    "EPG_SUBTITLE",
+    "EPG_ENABLED",
+    "EPG_ENABLED_DESCRIPTION",
+    "EPG_DISABLED_HINT",
+    "PLAYBACK_SUBTITLE",
+    "CLEAR_EPG_DATA_DESCRIPTION",
+    "EPG_OFFSET_STEP_DOWN",
+    "EPG_OFFSET_STEP_UP",
+    "CHIP_RESTART",
+    "CHIP_EXPERIMENTAL",
+    "UPDATE_UP_TO_DATE",
+    "UPDATE_AVAILABLE_CHIP",
+    "UNSAVED_CHANGES_ONE",
+    "UNSAVED_CHANGES_COUNT",
+    "RESTART_NOTICE",
+    "RESTART_LATER",
+    "APP_UPDATE_CHANNEL_OPEN_BACKUP",
+    "NAV_TMDB",
+    "TMDB",
+    "TMDB_DESCRIPTION",
+    "TMDB_ENABLE",
+    "TMDB_ENABLE_DESCRIPTION",
+    "TMDB_API_KEY",
+    "TMDB_API_KEY_DESCRIPTION",
+    "TMDB_GET_KEY_HINT",
+    "TMDB_M3U_VOD_DETAILS",
+    "TMDB_M3U_VOD_DETAILS_DESCRIPTION",
+    "TMDB_TRANSFER",
+    "TMDB_TEST_BUTTON",
+    "TMDB_TEST_SUCCESS",
+    "TMDB_TEST_FAILED",
+    "TMDB_CACHE",
+    "TMDB_CACHE_DESCRIPTION",
+    "TMDB_CACHE_SIZE",
+    "TMDB_CACHE_CLEAR",
+    "TMDB_CACHE_ERROR",
+    "TMDB_CREDITS",
+    "TMDB_ATTRIBUTION",
+    "APP_PREFERENCES",
+    "HERO_EYEBROW",
+    "HERO_TITLE",
+    "HERO_DESCRIPTION",
+    "SUBTITLE",
+    "DESCRIPTION",
+    "EPG_SOURCE_LABEL",
+    "EPG_URL_LABEL",
+    "EPG_URL_PLACEHOLDER",
+    "REFRESH_EPG",
+    "REFRESH_ALL_EPG",
+    "REMOVE_EPG_SOURCE",
+    "BROWSE_EPG_FILE",
+    "EPG_STATUS_FRESH",
+    "EPG_STATUS_STALE",
+    "EPG_STATUS_ERROR",
+    "VIDEO_PLAYER_LABEL",
+    "PLAYER_HTML5",
+    "PLAYER_VIDEOJS",
+    "PLAYER_EMBEDDED_MPV",
+    "EXTERNAL_PLAYER_UNAVAILABLE",
+    "EXTERNAL_PLAYER_INSTALL_HINT",
+    "EXTERNAL_PLAYER_CHECKING",
+    "EXTERNAL_PLAYER_FOUND",
+    "EXTERNAL_PLAYER_UNKNOWN",
+    "EXTERNAL_PLAYER_CHECK_AGAIN",
+    "PLAYER_MPV",
+    "PLAYER_VLC",
+    "VIDEO_PLAYER_PLACEHOLDER",
+    "VERSION",
+    "SAVE_CHANGES",
+    "UNSAVED_CHANGES",
+    "DISCARD_CHANGES",
+    "UNSAVED_DIALOG_TITLE",
+    "UNSAVED_DIALOG_MESSAGE",
+    "UNSAVED_DIALOG_SAVE",
+    "UNSAVED_DIALOG_DISCARD",
+    "UNSAVED_DIALOG_INVALID_HINT",
+    "NEW_VERSION_AVAILABLE",
+    "LATEST_VERSION",
+    "STREAM_FORMAT",
+    "OPEN_EXTERNAL_PLAYER_ON_DOUBLE_CLICK",
+    "OPEN_EXTERNAL_PLAYER_ON_DOUBLE_CLICK_DESCRIPTION",
+    "LANGUAGE",
+    "SETTINGS_SAVED",
+    "SETTINGS_SAVE_FAILED",
+    "SETTINGS_RUNTIME_UPDATE_FAILED",
+    "SETTINGS_LOAD_FAILED",
+    "THEME",
+    "SHOW_CAPTIONS",
+    "SHOW_DASHBOARD",
+    "SHOW_DASHBOARD_DESCRIPTION",
+    "ADD_EPG_SOURCE",
+    "CLEAR_EPG_DATA",
+    "CLEAR_EPG_DIALOG",
+    "EPG_DATA_CLEARED",
+    "EPG_DATA_CLEAR_FAILED",
+    "CLEARING_EPG_DATA",
+    "EPG_URL_ERROR",
+    "EPG_SOURCE_LIST_TITLE",
+    "EPG_SOURCE_FORMATS_HINT",
+    "EPG_SOURCE_FORMATS_EXAMPLES",
+    "VIDEO_PLAYER_DESCRIPTION",
+    "WEB_PLAYER_SHARED_CONTROLS",
+    "WEB_PLAYER_SHARED_CONTROLS_DESCRIPTION",
+    "PLAYER_AMBIENT_MODE",
+    "PLAYER_AMBIENT_MODE_DESCRIPTION",
+    "PLAY_TRAILERS_IN_BACKGROUND",
+    "PLAY_TRAILERS_IN_BACKGROUND_DESCRIPTION",
+    "SERIES_AUTOPLAY",
+    "SERIES_AUTOPLAY_DESCRIPTION",
+    "PLAYER_UP_NEXT_RAIL",
+    "PLAYER_UP_NEXT_RAIL_DESCRIPTION",
+    "PLAYER_UP_NEXT_CARD",
+    "PLAYER_UP_NEXT_CARD_DESCRIPTION",
+    "FULLSCREEN_CHANNEL_PANEL",
+    "FULLSCREEN_CHANNEL_PANEL_DESCRIPTION",
+    "STREAM_FORMAT_DESCRIPTION",
+    "LANGUAGE_DESCRIPTION",
+    "THEME_DESCRIPTION",
+    "THEME_ACCENT",
+    "THEME_ACCENT_DESCRIPTION",
+    "COVER_SIZE",
+    "COVER_SIZE_DESCRIPTION",
+    "COVER_SIZE_SMALL",
+    "COVER_SIZE_MEDIUM",
+    "COVER_SIZE_LARGE",
+    "COVER_TITLES",
+    "COVER_TITLES_DESCRIPTION",
+    "EPG_VIEW_MODE",
+    "EPG_OFFSET_TITLE",
+    "EPG_OFFSET_HINT",
+    "EPG_OFFSET_LABEL",
+    "EPG_OFFSET_ERROR",
+    "EPG_OFFSET_UNIT",
+    "EPG_VIEW_MODE_DESCRIPTION",
+    "EPG_VIEW_MODE_TIMELINE",
+    "EPG_VIEW_MODE_LIST",
+    "STARTUP_BEHAVIOR",
+    "STARTUP_BEHAVIOR_DESCRIPTION",
+    "STARTUP_BEHAVIOR_FIRST_VIEW",
+    "STARTUP_BEHAVIOR_RESTORE_LAST_VIEW",
+    "STARTUP_WINDOW_MODE",
+    "STARTUP_WINDOW_MODE_DESCRIPTION",
+    "STARTUP_WINDOW_MODE_NORMAL",
+    "STARTUP_WINDOW_MODE_MAXIMIZED",
+    "STARTUP_WINDOW_MODE_FULLSCREEN",
+    "SHOW_CAPTIONS_DESCRIPTION",
+    "SHOW_EXTERNAL_PLAYBACK_BAR",
+    "SHOW_EXTERNAL_PLAYBACK_BAR_DESCRIPTION",
+    "STRIP_COUNTRY_PREFIX",
+    "STRIP_COUNTRY_PREFIX_DESCRIPTION",
+    "COLLECTION_SCOPE",
+    "COLLECTION_SCOPE_DESCRIPTION",
+    "COLLECTION_SCOPE_ALL",
+    "COLLECTION_SCOPE_SWITCH",
+    "VERSION_DESCRIPTION",
+    "ABOUT_SUBTITLE",
+    "EMBEDDED_MPV_NOTICE_TITLE",
+    "EMBEDDED_MPV_NOTICE_DESCRIPTION",
+    "COMMUNITY",
+    "COMMUNITY_DESCRIPTION",
+    "LINK_BLOG",
+    "LINK_GITHUB_DESCRIPTION",
+    "LINK_BLOG_DESCRIPTION",
+    "LINK_TELEGRAM_DESCRIPTION",
+    "SUPPORT_TITLE",
+    "SUPPORT_DESCRIPTION",
+    "SUPPORT_SPONSORS_HINT",
+    "SUPPORT_KOFI_HINT",
+    "EPG_NOTE",
+    "EPG_NOTE_URL_TEXT",
+    "IMPORT_EXPORT_DATA",
+    "IMPORT_EXPORT_DATA_DESCRIPTION",
+    "IMPORT_DATA",
+    "EXPORT_DATA",
+    "IMPORTING_DATA",
+    "BACKUP_IMPORT_FAILED",
+    "BACKUP_IMPORT_ISSUES",
+    "EXPORTING_DATA",
+    "BACKUP_EXPORTED",
+    "BACKUP_EXPORT_FAILED",
+    "REMOVE_ALL",
+    "REMOVE_ALL_BUTTON",
+    "REMOVE_ALL_DESCRIPTION",
+    "REMOVE_DIALOG",
+    "IMPORT_ERROR",
+    "BACKUP_IMPORT_SUMMARY",
+    "PLAYLISTS_REMOVED",
+    "MPV_PLAYER_PATH_LABEL",
+    "MPV_PLAYER_PATH_DESCRIPTION",
+    "MPV_COMPATIBLE_PLAYER_TIP",
+    "MPV_PLAYER_PATH",
+    "MPV_PLAYER_ARGUMENTS_LABEL",
+    "MPV_PLAYER_ARGUMENTS_DESCRIPTION",
+    "MPV_PLAYER_ARGUMENTS",
+    "MPV_REUSE_INSTANCE_LABEL",
+    "MPV_REUSE_INSTANCE_DESCRIPTION",
+    "RECORDING_FOLDER_LABEL",
+    "RECORDING_FOLDER_DESCRIPTION",
+    "RECORDING_FOLDER",
+    "RECORDING_FOLDER_SELECT",
+    "VLC_PLAYER_PATH_LABEL",
+    "VLC_PLAYER_PATH_DESCRIPTION",
+    "VLC_PLAYER_PATH",
+    "VLC_PLAYER_ARGUMENTS_LABEL",
+    "VLC_PLAYER_ARGUMENTS_DESCRIPTION",
+    "VLC_PLAYER_ARGUMENTS",
+    "EXTERNAL_PLAYER_ARGUMENTS_HINT",
+    "VLC_REUSE_INSTANCE_LABEL",
+    "VLC_REUSE_INSTANCE_DESCRIPTION",
+    "REMOTE_CONTROL",
+    "REMOTE_CONTROL_DESCRIPTION",
+    "REMOTE_CONTROL_PORT",
+    "REMOTE_CONTROL_PORT_DESCRIPTION",
+    "REMOTE_CONTROL_URL",
+    "REMOTE_CONTROL_URL_DESCRIPTION",
+    "SHOW_QR_CODE",
+    "STATUS_ENABLED",
+    "STATUS_DISABLED",
+    "SOURCE_SINGULAR",
+    "SOURCE_PLURAL",
+    "PORT_RANGE_LABEL",
+    "PORT_REQUIRED",
+    "PORT_MIN",
+    "PORT_MAX",
+    "PORT_PATTERN",
+    "REMOVE_ALL_IN_PROGRESS",
+    "REMOVE_ALL_PROGRESS",
+    "PLAYLISTS_REMOVE_FAILED",
+    "NAV_DASHBOARD",
+    "DASHBOARD",
+    "DASHBOARD_SUBTITLE",
+    "DASHBOARD_HERO",
+    "DASHBOARD_HERO_DESCRIPTION",
+    "DASHBOARD_RAIL_CONTINUE",
+    "DASHBOARD_RAIL_CONTINUE_DESCRIPTION",
+    "DASHBOARD_RAIL_LIVE_FAVORITES",
+    "DASHBOARD_RAIL_LIVE_FAVORITES_DESCRIPTION",
+    "DASHBOARD_RAIL_RECENT_LIVE",
+    "DASHBOARD_RAIL_RECENT_LIVE_DESCRIPTION",
+    "DASHBOARD_RAIL_FAVORITE_VOD",
+    "DASHBOARD_RAIL_FAVORITE_VOD_DESCRIPTION",
+    "DASHBOARD_RAIL_SOURCES",
+    "DASHBOARD_RAIL_SOURCES_DESCRIPTION",
+    "DASHBOARD_RAIL_TMDB_TRENDING",
+    "DASHBOARD_RAIL_TMDB_TRENDING_DESCRIPTION",
+    "DASHBOARD_RAIL_TMDB_RECOMMENDATIONS",
+    "DASHBOARD_RAIL_TMDB_RECOMMENDATIONS_DESCRIPTION",
+    "DASHBOARD_RAIL_XTREAM_ADDED",
+    "DASHBOARD_RAIL_XTREAM_ADDED_DESCRIPTION",
+    "APP_UPDATE_TITLE",
+    "APP_UPDATE_DESCRIPTION",
+    "APP_UPDATE_IDLE",
+    "APP_UPDATE_CHECKING",
+    "APP_UPDATE_AVAILABLE",
+    "APP_UPDATE_NOT_AVAILABLE",
+    "APP_UPDATE_DOWNLOADING",
+    "APP_UPDATE_DOWNLOADED",
+    "APP_UPDATE_MANUAL_AVAILABLE",
+    "APP_UPDATE_ERROR",
+    "APP_UPDATE_CHECK",
+    "APP_UPDATE_DOWNLOAD",
+    "APP_UPDATE_INSTALL",
+    "APP_UPDATE_OPEN_RELEASE",
+    "APP_UPDATE_RELEASE_NOTES",
+    "APP_UPDATE_RELEASE_NOTES_OLDER",
+    "APP_UPDATE_RELEASE_NOTES_NEWER",
+    "APP_UPDATE_RELEASE_NOTES_NOT_FOUND",
+    "APP_UPDATE_RELEASE_NOTES_LOAD_FAILED",
+    "APP_UPDATE_PANEL_UNAVAILABLE",
+    "APP_UPDATE_RELEASE_NOTES_UNAVAILABLE",
+    "APP_UPDATE_OPEN_RELEASES_PAGE",
+    "APP_UPDATE_CHANNEL",
+    "APP_UPDATE_CHANNEL_DESCRIPTION",
+    "APP_UPDATE_CHANNEL_STABLE",
+    "APP_UPDATE_CHANNEL_NIGHTLY",
+    "APP_UPDATE_SAVE_AND_CHECK",
+    "APP_UPDATE_CHANNEL_PENDING_HINT",
+    "APP_UPDATE_CHANNEL_RETAINED_HINT",
+    "APP_UPDATE_CHANNEL_NIGHTLY_WARNING",
+    "APP_UPDATE_NIGHTLY_ON_STABLE_HINT",
+    "EMBEDDED_MPV_FRAME_COPY",
+    "EMBEDDED_MPV_FRAME_COPY_DESCRIPTION",
+    "EMBEDDED_MPV_FRAME_COPY_RESTART",
+    "EMBEDDED_MPV_EXTRA_OPTIONS",
+    "EMBEDDED_MPV_EXTRA_OPTIONS_DESCRIPTION",
+    "EMBEDDED_MPV_EXTRA_OPTIONS_HINT",
+    "EMBEDDED_MPV_EXTRA_OPTIONS_INVALID_LINES",
+    "EMBEDDED_MPV_EXTRA_OPTIONS_FORBIDDEN_KEYS",
+    "EMBEDDED_MPV_AUTO_RECONNECT",
+    "EMBEDDED_MPV_AUTO_RECONNECT_DESCRIPTION",
+    "VOD_AUTO_FAILOVER",
+    "VOD_AUTO_FAILOVER_DESCRIPTION",
+    "NAV_PARENTAL",
+    "PARENTAL_LOCK",
+    "AGE_RATING_COUNTRY_LABEL",
+    "AGE_RATING_COUNTRY_DESCRIPTION",
+    "AGE_RATING_COUNTRY_AUTO",
+    "ANDROID_CONNECTION_OPTIONS",
+    "ANDROID_OPEN_HOSTED_PLAYER",
+    "ANDROID_ACCESS_INVITE_REQUIRED",
+    "ANDROID_SERVER_DESCRIPTION",
+    "ANDROID_APPROVAL_ADDRESS",
+    "ANDROID_REMOVE_PAIRING",
+    "ANDROID_LIBRARY_TITLE",
+    "ANDROID_SCAN_QR",
+    "ANDROID_LOCAL_LIBRARY",
+    "ANDROID_LIBRARY_ADDRESS",
+    "CARD_HELP",
+    "KEYBOARD_SHORTCUTS",
+    "KEYBOARD_SHORTCUTS_DESCRIPTION",
+    "KEYBOARD_SHORTCUTS_OPEN",
+    "NAV_PROFILES",
+    "PROFILES"
+  ],
+  "uiGroups": [
+    "PLAYER_VIDEO_FIT",
+    "TWO_STREAMS",
+    "TMDB_MATCH",
+    "CANCEL",
+    "CLEAR",
+    "CLEAR_SEARCH",
+    "CLOSE",
+    "CLOSE_DIALOG",
+    "REMOVE",
+    "BACK",
+    "SHOW_MORE",
+    "SHOW_LESS",
+    "PLAYLISTS",
+    "HOME",
+    "SETTINGS",
+    "SERVER_STORAGE",
+    "THEMES",
+    "AUDIO_PLAYER",
+    "EMBEDDED_MPV",
+    "PLAYBACK_DIAGNOSTICS",
+    "LAYOUT",
+    "CHANNELS",
+    "TOP_MENU",
+    "EPG",
+    "EPG_MAPPING_DIALOG",
+    "LANGUAGES",
+    "YES",
+    "NO",
+    "MENU",
+    "ABOUT",
+    "UPDATE_AVAILABLE",
+    "PWA_UPDATE_NONE",
+    "PWA_UPDATE_READY",
+    "PWA_UPDATE_FAILED",
+    "PWA_RELOAD_REQUIRED",
+    "REFRESH",
+    "XTREAM",
+    "PORTALS",
+    "INFORMATION",
+    "DOWNLOADS",
+    "REMOTE_CONTROL",
+    "WORKSPACE",
+    "LOADING",
+    "RETRY",
+    "STALKER",
+    "STARTUP",
+    "SOURCE_HEALTH",
+    "SOURCE_CLEANUP",
+    "PARENTAL_LOCK",
+    "EXTERNAL_PLAYER",
+    "HOSTED_SERVER",
+    "SOURCE_SYNC",
+    "ACTIVITY_SYNC",
+    "FAVORITES_SYNC",
+    "HISTORY_SYNC",
+    "DIALOGS",
+    "PROFILES"
+  ],
+  "services": [
+    "api/app-menu-listener.ts",
+    "api/embedded-mpv-frame-pump.ts",
+    "api/preload-performance-capture.ts",
+    "api/preload-performance-correlation.complete.ts",
+    "api/preload-performance-correlation.model.ts",
+    "api/preload-performance-correlation.start.ts",
+    "api/preload-performance-correlation.ts",
+    "api/preload-zoom-level.ts",
+    "api/xtream-preload-performance-capture.ts",
+    "api/xtream-preload-performance-metadata.ts",
+    "app.ts",
+    "constants.ts",
+    "database/connection.ts",
+    "database/operations/catalog-deletion.ts",
+    "database/operations/category-visibility.ts",
+    "database/operations/epg-mapping.operations.ts",
+    "database/operations/favorite-catalog.ts",
+    "database/operations/operation-control.ts",
+    "database/operations/playlist-delete.operations.ts",
+    "database/operations/playlist-migration.operations.ts",
+    "database/operations/playlist-payload.operations.ts",
+    "database/operations/playlist-server-timezone.operations.ts",
+    "database/operations/playlist.operations.ts",
+    "database/operations/xtream-catalog-state.ts",
+    "database/operations/xtream-history-chronology.ts",
+    "database/operations/xtream-history-recovery.ts",
+    "database/parental-lock-state.ts",
+    "database/schema.ts",
+    "events/connectivity-guard.events.ts",
+    "events/database.events.ts",
+    "events/database/category.events.ts",
+    "events/database/content.events.ts",
+    "events/database/download-artwork-cache.ts",
+    "events/database/download-artwork-fetch.ts",
+    "events/database/download-artwork-references.ts",
+    "events/database/download-artwork-runtime.ts",
+    "events/database/download-artwork-url.ts",
+    "events/database/download-broadcast.ts",
+    "events/database/download-catchup-capture.ts",
+    "events/database/download-catchup-cleanup.ts",
+    "events/database/download-catchup-completion.ts",
+    "events/database/download-catchup-finalize.ts",
+    "events/database/download-catchup-journal.ts",
+    "events/database/download-catchup-limits.ts",
+    "events/database/download-catchup-output.ts",
+    "events/database/download-catchup-recover-completion.ts",
+    "events/database/download-catchup-removal.ts",
+    "events/database/download-catchup-reservation.ts",
+    "events/database/download-catchup-stats.ts",
+    "events/database/download-catchup-transfer.ts",
+    "events/database/download-catchup.ts",
+    "events/database/download-directory-authorization.ts",
+    "events/database/download-file-availability.ts",
+    "events/database/download-file-finalize.ts",
+    "events/database/download-file-path.ts",
+    "events/database/download-finalize.ts",
+    "events/database/download-idle-timeout.ts",
+    "events/database/download-media-file.ts",
+    "events/database/download-metadata-input-safety.ts",
+    "events/database/download-metadata-snapshot.ts",
+    "events/database/download-metadata-update.ts",
+    "events/database/download-overlap.ts",
+    "events/database/download-partial-cleanup.ts",
+    "events/database/download-reconnect.ts",
+    "events/database/download-recovery.ts",
+    "events/database/download-redownload.ts",
+    "events/database/download-removal-requests.ts",
+    "events/database/download-request-headers.ts",
+    "events/database/download-request-identity.ts",
+    "events/database/download-request-options.ts",
+    "events/database/download-requests.ts",
+    "events/database/download-resume-requests.ts",
+    "events/database/download-resume-validation.ts",
+    "events/database/download-runtime-persistence.ts",
+    "events/database/download-runtime-reservation.ts",
+    "events/database/download-runtime.ts",
+    "events/database/download-task.ts",
+    "events/database/download-transfer-errors.ts",
+    "events/database/download-transfer-persistence.ts",
+    "events/database/download-transfer.ts",
+    "events/database/downloads.events.ts",
+    "events/database/epg-db.events.ts",
+    "events/database/favorites.events.ts",
+    "events/database/playback-position.events.ts",
+    "events/database/playlist.events.ts",
+    "events/database/recently-viewed.events.ts",
+    "events/database/recording-broadcast.ts",
+    "events/database/recording-programs.ts",
+    "events/database/recording-recovery.ts",
+    "events/database/recordings.events.ts",
+    "events/database/tmdb.events.ts",
+    "events/database/vod-sources.events.ts",
+    "events/database/worker-events.utils.ts",
+    "events/database/xtream.events.ts",
+    "events/electron.events.ts",
+    "events/embedded-mpv.events.ts",
+    "events/epg-cancel-coordinator.ts",
+    "events/epg-channel-candidate-index.util.ts",
+    "events/epg-clear-coordinator.ts",
+    "events/epg-current-programs-read.ts",
+    "events/epg-fetch-operation.ts",
+    "events/epg-fetch-queue.ts",
+    "events/epg-fetch.service.ts",
+    "events/epg-guide-query.service.ts",
+    "events/epg-guide-window.util.ts",
+    "events/epg-local-source-authorizer.ts",
+    "events/epg-mapping.service.ts",
+    "events/epg-program-row.util.ts",
+    "events/epg-query.main.ts",
+    "events/epg-query.service.ts",
+    "events/epg-source-generation.ts",
+    "events/epg-source-settings.service.ts",
+    "events/epg-worker-runtime.ts",
+    "events/epg-worker.service.ts",
+    "events/epg.events.ts",
+    "events/external-player-availability.ts",
+    "events/external-player-default-paths.ts",
+    "events/external-player-idle-monitor.ts",
+    "events/external-player-launch-context.ts",
+    "events/external-player-playback-request.ts",
+    "events/external-player-position-pollers.ts",
+    "events/external-player-process.ts",
+    "events/external-player-runtime.ts",
+    "events/external-player-session-registry.ts",
+    "events/m3u-source-probe.ts",
+    "events/mpv-http-options.ts",
+    "events/mpv-ipc-command.ts",
+    "events/mpv-ipc-endpoint.ts",
+    "events/mpv-ipc-playback.ts",
+    "events/mpv-launch-queue.ts",
+    "events/mpv-output-errors.ts",
+    "events/mpv-position-polling.ts",
+    "events/mpv-reusable-process.ts",
+    "events/mpv-session.service.ts",
+    "events/parental-lock.events.ts",
+    "events/player.events.ts",
+    "events/playlist-auto-update.ts",
+    "events/playlist-import-performance.ts",
+    "events/playlist-open.events.ts",
+    "events/playlist-source.ts",
+    "events/playlist-write-authorization.ts",
+    "events/playlist.events.ts",
+    "events/portal-debug.events.ts",
+    "events/portal-request-error.util.ts",
+    "events/portal-request-outcome.ts",
+    "events/remote-control.events.ts",
+    "events/settings.events.ts",
+    "events/shared.events.ts",
+    "events/source-probe-control.ts",
+    "events/source-server-transport.ts",
+    "events/source-sync-profile-route.ts",
+    "events/source-sync-request-route.ts",
+    "events/source-sync.events.ts",
+    "events/squirrel.events.ts",
+    "events/stalker.events.ts",
+    "events/stream-probe.ts",
+    "events/url-safety.ts",
+    "events/vlc-guide-playlist.ts",
+    "events/vlc-rc.ts",
+    "events/vlc-reusable-process.ts",
+    "events/vlc-session.service.ts",
+    "events/window.events.ts",
+    "events/xtream-performance.ts",
+    "events/xtream-session-cancellation.ts",
+    "events/xtream.events.ts",
+    "server/http-server.ts",
+    "services/application-menu.ts",
+    "services/compile-cache.ts",
+    "services/database-worker-client.ts",
+    "services/database-worker-drain.ts",
+    "services/debug-trace.ts",
+    "services/download-artwork-protocol.ts",
+    "services/download-artwork-store.ts",
+    "services/electron-profile-bootstrap.ts",
+    "services/embedded-mpv-bounds.util.ts",
+    "services/embedded-mpv-chapters.util.ts",
+    "services/embedded-mpv-command-ack.ts",
+    "services/embedded-mpv-frame-copy-platform.util.ts",
+    "services/embedded-mpv-frame-copy-protocol.ts",
+    "services/embedded-mpv-frame-copy-runtime.ts",
+    "services/embedded-mpv-frame-copy-runtime/contracts.ts",
+    "services/embedded-mpv-frame-copy-runtime/helper-environment.ts",
+    "services/embedded-mpv-frame-copy-runtime/helper-launch.ts",
+    "services/embedded-mpv-frame-copy-runtime/manifest-validator.ts",
+    "services/embedded-mpv-frame-copy-runtime/package-validator.ts",
+    "services/embedded-mpv-frame-copy-runtime/probe.ts",
+    "services/embedded-mpv-frame-copy-runtime/runtime-closure-validator.ts",
+    "services/embedded-mpv-frame-copy-runtime/source-runtime-validator.ts",
+    "services/embedded-mpv-frame-copy-runtime/trusted-snap-root.ts",
+    "services/embedded-mpv-frame-copy-runtime/types.ts",
+    "services/embedded-mpv-frame-copy-runtime/validation-primitives.ts",
+    "services/embedded-mpv-frame-copy-spawn.ts",
+    "services/embedded-mpv-frame-copy.adapter.ts",
+    "services/embedded-mpv-native.service.ts",
+    "services/embedded-mpv-reconnect.ts",
+    "services/embedded-mpv-recording-tracker.ts",
+    "services/embedded-mpv-runtime-diagnostic.ts",
+    "services/embedded-mpv-runtime-policy.util.ts",
+    "services/embedded-mpv-session-errors.ts",
+    "services/embedded-mpv-session-options-file.ts",
+    "services/embedded-mpv-session-options.ts",
+    "services/epg-read-worker-client.ts",
+    "services/hosted-cloudflare.service.ts",
+    "services/hosted-device-control.ts",
+    "services/hosted-https-control.ts",
+    "services/hosted-legacy-control.ts",
+    "services/hosted-mode-config.ts",
+    "services/hosted-server-files.ts",
+    "services/hosted-server-session.ts",
+    "services/hosted-server.service.ts",
+    "services/hosted-worker-client.ts",
+    "services/legacy-profile-recovery.ts",
+    "services/legacy-profile.ts",
+    "services/main-sql-statement-count.ts",
+    "services/main-window-first-show.ts",
+    "services/native-fullscreen-transitions.ts",
+    "services/parental-lock-state.ts",
+    "services/performance-counters.ts",
+    "services/playback-keep-awake.service.ts",
+    "services/playlist-open-request.ts",
+    "services/renderer-reload-fallback.ts",
+    "services/request-header-overrides.service.ts",
+    "services/single-instance.ts",
+    "services/source-server-config.ts",
+    "services/stalker-playback-context.service.ts",
+    "services/startup-window-mode.ts",
+    "services/store.service.ts",
+    "services/window-back-gestures.ts",
+    "services/window-bounds.ts",
+    "services/window-close-guard.service.ts",
+    "services/window-zoom-level.ts",
+    "startup/database-startup.ts",
+    "startup/deferred-bootstrap.ts",
+    "startup/deferred-events.ts",
+    "startup/finish-startup.ts",
+    "startup/login-shell-path.ts",
+    "startup/quit-teardown.ts",
+    "util/epg-local-source-path.ts",
+    "util/epg-logger.ts",
+    "util/host-connectivity-guard.ts",
+    "util/mpv-string-list.util.ts",
+    "util/network-defaults.ts",
+    "util/secure-https.ts",
+    "util/security-errors.ts",
+    "util/validated-axios.ts",
+    "workers/database-worker-sql-statement-count.ts",
+    "workers/epg-cancel-signal.ts",
+    "workers/worker-runtime-paths.ts"
+  ],
+  "endpoints": [
+    "delete /craft/:id",
+    "delete /devices/:id",
+    "delete /playlists",
+    "delete /playlists/:id",
+    "delete /profiles/:id",
+    "delete /sources",
+    "delete /sources/:id",
+    "delete /user-state/:namespace/:playlistId",
+    "get /",
+    "get /activity/sources/:id",
+    "get /activity/sources/:id/items",
+    "get /app-state/:key",
+    "get /approve-device.js",
+    "get /assets/app-config.js",
+    "get /config.js",
+    "get /connect-device.js",
+    "get /connection",
+    "get /connection/check",
+    "get /craft/:id/:file",
+    "get /device-pairing/browser-settings",
+    "get /devices",
+    "get /favorites/sources/:id",
+    "get /favorites/sources/:id/items",
+    "get /health",
+    "get /history/sources/:id",
+    "get /instance",
+    "get /instance/status",
+    "get /pair-device",
+    "get /pair-device.js",
+    "get /pairing/:id/phone",
+    "get /pairing/:id/tv",
+    "get /parse",
+    "get /parse-xml",
+    "get /playlists",
+    "get /playlists/:id",
+    "get /profiles",
+    "get /screen-report",
+    "get /setup",
+    "get /setup.css",
+    "get /setup.js",
+    "get /sources",
+    "get /sources/:id",
+    "get /stalker",
+    "get /user-state",
+    "get /xtream",
+    "get /{*path}",
+    "options /connection/check",
+    "options /connectivity-guard/reset",
+    "options /pairing",
+    "options /pairing/:id/tv",
+    "options /provider-targets",
+    "patch /profiles",
+    "patch /profiles/:id",
+    "patch /sources/:id",
+    "post /activity/operations",
+    "post /activity/read",
+    "post /connectivity-guard/reset",
+    "post /craft",
+    "post /craft/:id",
+    "post /device-pairing/approve",
+    "post /device-pairing/browser-approve",
+    "post /device-pairing/browser-request",
+    "post /device-pairing/browser-session",
+    "post /device-pairing/browser-settings",
+    "post /device-pairing/claim",
+    "post /device-pairing/cloudflare",
+    "post /device-pairing/cloudflare-invite",
+    "post /device-pairing/complete",
+    "post /device-pairing/device-approve",
+    "post /device-pairing/device-request",
+    "post /device-pairing/invite",
+    "post /device-pairing/start",
+    "post /favorites/operations",
+    "post /favorites/read",
+    "post /history/operations",
+    "post /pairing",
+    "post /pairing/:id/phone",
+    "post /pairing/:id/tv",
+    "post /profiles",
+    "post /profiles/:id/unlock",
+    "post /provider-targets",
+    "post /screen-report",
+    "post /tmdb-transfer",
+    "put /app-state/:key",
+    "put /devices/:id/approval",
+    "put /playlists/:id",
+    "put /profiles/order",
+    "put /sources/:id",
+    "put /user-state/:namespace/:playlistId",
+    "use /activity",
+    "use /api",
+    "use /favorites",
+    "use /history",
+    "use /pairing",
+    "use /profiles",
+    "use /sources",
+    "use /tv",
+    "use /v1"
+  ],
+  "nodeImports": [
+    "./main.app.js",
+    "@noble/hashes/legacy.js",
+    "@noble/hashes/sha2.js",
+    "assert",
+    "async_hooks",
+    "axios",
+    "better-sqlite3",
+    "buffer",
+    "child_process",
+    "crypto",
+    "date-fns",
+    "drizzle-orm",
+    "drizzle-orm/better-sqlite3",
+    "drizzle-orm/sqlite-core",
+    "electron",
+    "electron-conf/main",
+    "electron-updater",
+    "events",
+    "fs",
+    "fs/promises",
+    "http",
+    "http2",
+    "https",
+    "iptv-playlist-parser",
+    "module",
+    "net",
+    "node:buffer",
+    "node:child_process",
+    "node:crypto",
+    "node:diagnostics_channel",
+    "node:dns/promises",
+    "node:events",
+    "node:fs",
+    "node:fs/promises",
+    "node:http",
+    "node:https",
+    "node:module",
+    "node:net",
+    "node:os",
+    "node:path",
+    "node:perf_hooks",
+    "node:querystring",
+    "node:stream",
+    "node:stream/promises",
+    "node:timers/promises",
+    "node:tls",
+    "node:url",
+    "node:util",
+    "node:zlib",
+    "os",
+    "path",
+    "proxy-from-env",
+    "shell-path",
+    "stream",
+    "string_decoder",
+    "tls",
+    "tty",
+    "url",
+    "util",
+    "worker_threads",
+    "zlib"
+  ],
+  "packages": [
+    "@angular",
+    "@babel",
+    "@ngrx",
+    "@ngx-pwa",
+    "@noble",
+    "@standard-schema",
+    "@videojs",
+    "@xmldom",
+    "aes-decrypter",
+    "agent-base",
+    "ajv",
+    "angularx-qrcode",
+    "ansi-regex",
+    "ansi-styles",
+    "argparse",
+    "asynckit",
+    "axios",
+    "better-sqlite3",
+    "builder-util-runtime",
+    "call-bind-apply-helpers",
+    "camelcase",
+    "cliui",
+    "color-convert",
+    "color-name",
+    "combined-stream",
+    "cross-spawn",
+    "date-fns",
+    "dayjs",
+    "debug",
+    "decamelize",
+    "default-shell",
+    "delayed-stream",
+    "dijkstrajs",
+    "dom-walk",
+    "drizzle-orm",
+    "dunder-proto",
+    "electron-conf",
+    "electron-updater",
+    "emoji-regex",
+    "entities",
+    "epg-parser",
+    "es-define-property",
+    "es-errors",
+    "es-object-atoms",
+    "es-set-tostringtag",
+    "es6-promise",
+    "events",
+    "execa",
+    "fast-deep-equal",
+    "fast-uri",
+    "find-up",
+    "follow-redirects",
+    "form-data",
+    "fs-extra",
+    "function-bind",
+    "get-caller-file",
+    "get-intrinsic",
+    "get-proto",
+    "get-stream",
+    "global",
+    "gopd",
+    "graceful-fs",
+    "has-symbols",
+    "has-tostringtag",
+    "hasown",
+    "hls.js",
+    "https-proxy-agent",
+    "human-signals",
+    "iptv-playlist-parser",
+    "is-fullwidth-code-point",
+    "is-function",
+    "is-stream",
+    "isexe",
+    "js-yaml",
+    "json-schema-traverse",
+    "jsonfile",
+    "kind-of",
+    "lazy-val",
+    "locate-path",
+    "lodash.escaperegexp",
+    "lodash.groupby",
+    "lodash.isequal",
+    "m3u8-parser",
+    "marked",
+    "math-intrinsics",
+    "merge-stream",
+    "mime-db",
+    "mime-types",
+    "mimic-fn",
+    "min-document",
+    "mpd-parser",
+    "mpegts.js",
+    "ms",
+    "mux.js",
+    "ngx-indexed-db",
+    "ngx-skeleton-loader",
+    "node-addon-api",
+    "npm-run-path",
+    "onetime",
+    "option-validator",
+    "p-limit",
+    "p-locate",
+    "p-try",
+    "parse5",
+    "path-exists",
+    "path-key",
+    "pkcs7",
+    "pngjs",
+    "preact",
+    "process",
+    "proxy-from-env",
+    "qrcode",
+    "require-directory",
+    "require-from-string",
+    "require-main-filename",
+    "rxjs",
+    "sax",
+    "saxes",
+    "semver",
+    "set-blocking",
+    "shaka-player",
+    "shebang-command",
+    "shebang-regex",
+    "shell-env",
+    "shell-path",
+    "signal-exit",
+    "string-width",
+    "strip-ansi",
+    "strip-final-newline",
+    "tiny-typed-emitter",
+    "tslib",
+    "universalify",
+    "video.js",
+    "videojs-contrib-quality-levels",
+    "videojs-font",
+    "videojs-quality-selector-hls",
+    "videojs-vtt.js",
+    "which",
+    "which-module",
+    "wrap-ansi",
+    "xml-js",
+    "xmlchars",
+    "xz-decompress",
+    "y18n",
+    "yargs",
+    "yargs-parser",
+    "zod",
+    "zone.js"
+  ],
+  "nativeAndWorkers": [
+    "App/IPTVCraft.exe",
+    "App/resources/app.asar.unpacked/electron-backend/native/embedded_mpv.node",
+    "App/resources/app.asar.unpacked/electron-backend/native/embedded_mpv_frame_reader.node",
+    "App/resources/app.asar.unpacked/electron-backend/native/iptvnator_mpv_helper.exe",
+    "App/resources/app.asar.unpacked/electron-backend/native/libmpv-2.dll",
+    "App/resources/app.asar.unpacked/node_modules/better-sqlite3/prebuilds/win32-x64.node",
+    "App/resources/dist/apps/electron-backend/workers/database.worker.js",
+    "App/resources/dist/apps/electron-backend/workers/epg-parser.worker.js",
+    "App/resources/dist/apps/electron-backend/workers/playlist-refresh.worker.js",
+    "FFmpeg/ffmpeg.exe",
+    "FFmpeg/ffprobe.exe",
+    "MPV/mpv.exe",
+    "VLC/vlc.exe"
+  ],
+  "browserWorkers": [
+    "web/assets/hls.worker.js",
+    "web/ngsw-worker.js",
+    "web/safety-worker.js",
+    "web/worker-basic.min.js",
+    "hosted-pwa/assets/hls.worker.js",
+    "hosted-pwa/ngsw-worker.js",
+    "hosted-pwa/safety-worker.js",
+    "hosted-pwa/worker-basic.min.js"
+  ],
+  "assets": {
+    "web": {
+      "files": 348,
+      "paths": [
+        "3rdpartylicenses.txt",
+        "assets/app-config.js",
+        "assets/hls.worker.js",
+        "assets/i18n/ar.json",
+        "assets/i18n/ary.json",
+        "assets/i18n/by.json",
+        "assets/i18n/de.json",
+        "assets/i18n/el.json",
+        "assets/i18n/en.json",
+        "assets/i18n/es.json",
+        "assets/i18n/fr.json",
+        "assets/i18n/hu.json",
+        "assets/i18n/it.json",
+        "assets/i18n/ja.json",
+        "assets/i18n/ko.json",
+        "assets/i18n/nl.json",
+        "assets/i18n/pl.json",
+        "assets/i18n/pt-BR.json",
+        "assets/i18n/pt-PT.json",
+        "assets/i18n/ru.json",
+        "assets/i18n/tr.json",
+        "assets/i18n/uk.json",
+        "assets/i18n/zh.json",
+        "assets/i18n/zhtw.json",
+        "assets/icons/android-chrome-192x192.png",
+        "assets/icons/android-chrome-512x512.png",
+        "assets/icons/android-chrome-maskable-192x192.png",
+        "assets/icons/android-chrome-maskable-512x512.png",
+        "assets/icons/apple-touch-icon.png",
+        "assets/icons/favicon.256x256.png",
+        "assets/icons/favicon.512x512.png",
+        "assets/icons/favicon.icns",
+        "assets/icons/favicon.ico",
+        "assets/icons/favicon.png",
+        "assets/icons/github-light.png",
+        "assets/icons/icon-1024.png",
+        "assets/icons/icon-128.png",
+        "assets/icons/icon-16.png",
+        "assets/icons/icon-32.png",
+        "assets/icons/icon-48.png",
+        "assets/icons/icon-64.png",
+        "assets/icons/icon-tv-256.png",
+        "assets/icons/icon.png",
+        "assets/icons/twitter-light.png",
+        "assets/icons/wordmark.png",
+        "assets/images/default-poster.png",
+        "assets/images/iptvnator-1-mascot.png",
+        "assets/images/tmdb-logo.svg",
+        "chunk-0jr33Eqi.js",
+        "chunk-1bKO7lhG.js",
+        "chunk-2rtL3M58.js",
+        "chunk-557NRL8P.js",
+        "chunk-63dQHDZZ.js",
+        "chunk-874pWOoH.js",
+        "chunk-B-3k5ncU.js",
+        "chunk-B-MgZ2Pa.js",
+        "chunk-B2Vyru1N.js",
+        "chunk-B2XQxwXL.js",
+        "chunk-B3MveRu9.js",
+        "chunk-B45VVqoZ.js",
+        "chunk-B4C36mKu.js",
+        "chunk-B4eKcQdi.js",
+        "chunk-B7BO5w6a.js",
+        "chunk-B7bLvSFs.js",
+        "chunk-BC66gQuo.js",
+        "chunk-BDO-Ulw_.js",
+        "chunk-BDn4teG_.js",
+        "chunk-BEFNSOuW.js",
+        "chunk-BEZaWOQz.js",
+        "chunk-BHjSlZ-h.js",
+        "chunk-BIFobUuX.js",
+        "chunk-BK0hKlsu.js",
+        "chunk-BKHcAZAp.js",
+        "chunk-BKqAd20V.js",
+        "chunk-BLqL-9eX.js",
+        "chunk-BN8gtZWA.js",
+        "chunk-BPK-WKsC.js",
+        "chunk-BPpSl6Qq.js",
+        "chunk-BQ7VT355.js",
+        "chunk-BQdv_mx8.js",
+        "chunk-BQnGApjw.js",
+        "chunk-BTEAVu2x.js",
+        "chunk-BVIB2DHe.js",
+        "chunk-BWpEWtjK.js",
+        "chunk-BXaVHUuo.js",
+        "chunk-BXuMHyai.js",
+        "chunk-BYZsx25S.js",
+        "chunk-BYhFwRR6.js",
+        "chunk-BZJ8qrzL.js",
+        "chunk-BZXkgJm4.js",
+        "chunk-B_Md1uIK.js",
+        "chunk-BaToPGqx.js",
+        "chunk-BabVaO7g.js",
+        "chunk-BanYdQBB.js",
+        "chunk-BcXrYV0g.js",
+        "chunk-Bc_s7VHl.js",
+        "chunk-Bcd8oWp4.js",
+        "chunk-BcuYBzQk.js",
+        "chunk-BdMxyKK0.js",
+        "chunk-Be8xwjCA.js",
+        "chunk-BeSRFmtp.js",
+        "chunk-BiQ1d62g.js",
+        "chunk-BitkeeNA.js",
+        "chunk-Bj88dBFy.js",
+        "chunk-BkX2S6DH.js",
+        "chunk-BkfV7exv.js",
+        "chunk-BlJff3Wg.js",
+        "chunk-BmzzepM_.js",
+        "chunk-Bn8AlyMz.js",
+        "chunk-BnA84KaZ.js",
+        "chunk-BnW23sRp.js",
+        "chunk-BoBY8rVu.js",
+        "chunk-BoDAo24G.js",
+        "chunk-BoWnUhBM.js",
+        "chunk-Bq3y3Nc1.js",
+        "chunk-Bqcwlq0a.js",
+        "chunk-BqrQ7jp1.js",
+        "chunk-BrDG37E6.js",
+        "chunk-Brzb-Ra4.js",
+        "chunk-Bs22aGeh.js",
+        "chunk-BsCaLYt8.js",
+        "chunk-BtGWJVt0.js",
+        "chunk-BtHqHpyu.js",
+        "chunk-BtnyuoY8.js",
+        "chunk-Btw-S7Hi.js",
+        "chunk-BuQm_NTQ.js",
+        "chunk-Bunm88sO.js",
+        "chunk-Bv_J2DqN.js",
+        "chunk-BwPnKhCN.js",
+        "chunk-Bx6Q9QT0.js",
+        "chunk-C-ADj0kO.js",
+        "chunk-C0pQwhnH.js",
+        "chunk-C3HFubo_.js",
+        "chunk-C3K_2-0q.js",
+        "chunk-C7bhHdu-.js",
+        "chunk-C8dnM8oe.js",
+        "chunk-C8soAfAq.js",
+        "chunk-C90KSM2y.js",
+        "chunk-CB-TY1L6.js",
+        "chunk-CBHL4avL.js",
+        "chunk-CBZzNuvu.js",
+        "chunk-CBj-KWZJ.js",
+        "chunk-CEl7BiZu.js",
+        "chunk-CFzrrGzZ.js",
+        "chunk-CH_Pr19S.js",
+        "chunk-CHglMTGE.js",
+        "chunk-CIGs0sCy.js",
+        "chunk-CIOreEuS.js",
+        "chunk-CIqIM9NS.js",
+        "chunk-CK7PGqIO.js",
+        "chunk-CKKyHXuH.js",
+        "chunk-CMIjG2X_.js",
+        "chunk-CNHMeiPr.js",
+        "chunk-CR38FnAI.js",
+        "chunk-CRINUbbc.js",
+        "chunk-CTCCYcQx.js",
+        "chunk-CUP1bnDJ.js",
+        "chunk-CVbSyAKJ.js",
+        "chunk-CWPcZtWR.js",
+        "chunk-CX9t5WTP.js",
+        "chunk-CXEXnmwR.js",
+        "chunk-C_pex_3G.js",
+        "chunk-C_rtAX8q.js",
+        "chunk-CazLBtPx.js",
+        "chunk-Cc2Ys8UQ.js",
+        "chunk-Cd86CXtV.js",
+        "chunk-CfMyQ2ai.js",
+        "chunk-CfRYliO6.js",
+        "chunk-CfvvBGv1.js",
+        "chunk-CiPUZ9Kj.js",
+        "chunk-CiUnSBPV.js",
+        "chunk-CjqpjjtM.js",
+        "chunk-Ck192C4x.js",
+        "chunk-CkYlUSBt.js",
+        "chunk-ClIti15i.js",
+        "chunk-CmWOiqza.js",
+        "chunk-CntRY0vm.js",
+        "chunk-Co7EjWxK.js",
+        "chunk-CpNKzQ40.js",
+        "chunk-CqNA4EEw.js",
+        "chunk-CrgpT7yF.js",
+        "chunk-Csp-oiwM.js",
+        "chunk-CtTLBmDW.js",
+        "chunk-CuU-RnCK.js",
+        "chunk-Cv6IMjjo.js",
+        "chunk-Cv9cRWV5.js",
+        "chunk-Cw3yNd2s.js",
+        "chunk-Cw7Way-F.js",
+        "chunk-CwSwNV4v.js",
+        "chunk-CxTqzMf4.js",
+        "chunk-Cz5gyzxn.js",
+        "chunk-Czfz4Gpu.js",
+        "chunk-D16YBKoZ.js",
+        "chunk-D2pQHfvv.js",
+        "chunk-D2yrqhoF.js",
+        "chunk-D3DL0x58.js",
+        "chunk-D3NFlpGt.js",
+        "chunk-D42SfieH.js",
+        "chunk-D4p-kuHv.js",
+        "chunk-D92QmfsK.js",
+        "chunk-DA9Mpx5e.js",
+        "chunk-DAFlM8Mb.js",
+        "chunk-DBfAW_oC.js",
+        "chunk-DC72X4Om.js",
+        "chunk-DCmOn_Ul.js",
+        "chunk-DDGWvyXI.js",
+        "chunk-DDp9oH7u.js",
+        "chunk-DEIiOpIu.js",
+        "chunk-DGCCTnMT.js",
+        "chunk-DGXlx6jI.js",
+        "chunk-DHRNxIcz.js",
+        "chunk-DIj8gCNl.js",
+        "chunk-DJvXesLy.js",
+        "chunk-DKWKcoB3.js",
+        "chunk-DL2MGATM.js",
+        "chunk-DL70iF7d.js",
+        "chunk-DLQOtaob.js",
+        "chunk-DN_UO0QZ.js",
+        "chunk-DNtisWXi.js",
+        "chunk-DOwg8n67.js",
+        "chunk-DP3Sftj-.js",
+        "chunk-DR9X1zZK.js",
+        "chunk-DRAPq8ky.js",
+        "chunk-DRj7UDaq.js",
+        "chunk-DTl2pr24.js",
+        "chunk-DTo2LN3V.js",
+        "chunk-DVAphfLT.js",
+        "chunk-DW6_rP6j.js",
+        "chunk-DWQGFMpm.js",
+        "chunk-DWq1NUCK.js",
+        "chunk-DYuD2vjP.js",
+        "chunk-DZ1Vh7VZ.js",
+        "chunk-Db8VqBqq.js",
+        "chunk-DcNP1pWm.js",
+        "chunk-DcapI2Sl.js",
+        "chunk-DfIzmnJ9.js",
+        "chunk-DggHawmd.js",
+        "chunk-DhPZobN9.js",
+        "chunk-DhwWKc2a.js",
+        "chunk-Di6O7xqN.js",
+        "chunk-Di6SXLdT.js",
+        "chunk-DiEVdqlw.js",
+        "chunk-DiYEAkfo.js",
+        "chunk-Dlwq0y-Q.js",
+        "chunk-DnmyodeP.js",
+        "chunk-DoovD-HH.js",
+        "chunk-Dr292FC3.js",
+        "chunk-DsI_wSdo.js",
+        "chunk-DuU1xXmL.js",
+        "chunk-DwMLII_3.js",
+        "chunk-DyATgbaB.js",
+        "chunk-Dyy6dupP.js",
+        "chunk-Dz9NFZmT.js",
+        "chunk-DzMwUfTZ.js",
+        "chunk-IaGJyR5W.js",
+        "chunk-L0UyNfJX.js",
+        "chunk-L7wE3vvd.js",
+        "chunk-L_4lWPRo.js",
+        "chunk-LlWZmqWM.js",
+        "chunk-Lm1gLc3O.js",
+        "chunk-MtGsNAmP.js",
+        "chunk-O3bsik4r.js",
+        "chunk-O_i7B6pY.js",
+        "chunk-P9NX9kXk.js",
+        "chunk-PA6F-I5W.js",
+        "chunk-PPUd_Vf0.js",
+        "chunk-T5C69s9q.js",
+        "chunk-TBoz_DLE.js",
+        "chunk-TTjavtYK.js",
+        "chunk-TwB8zojg.js",
+        "chunk-UJUqcbyH.js",
+        "chunk-UejOtssL.js",
+        "chunk-VZ_Yfz4I.js",
+        "chunk-XQbkfx4A.js",
+        "chunk-YFUmHLfB.js",
+        "chunk-YqwPqk2f.js",
+        "chunk-YveyoF6w.js",
+        "chunk-ZGiQhcM9.js",
+        "chunk-Zo3ya6Sx.js",
+        "chunk-a2QO00VT.js",
+        "chunk-gCZ_HiXf.js",
+        "chunk-gVpCYcM8.js",
+        "chunk-kp_XsZZW.js",
+        "chunk-lUQFIxiz.js",
+        "chunk-l_Ki-OXd.js",
+        "chunk-loQqe_-B.js",
+        "chunk-maRuN63G.js",
+        "chunk-na0rMeHw.js",
+        "chunk-qIoz3pfQ.js",
+        "chunk-qPZ0ctyo.js",
+        "chunk-qPmL5sCa.js",
+        "chunk-t94VVaLP.js",
+        "chunk-tclWg75y.js",
+        "chunk-tgznBi6a.js",
+        "chunk-ut9HfAle.js",
+        "chunk-uuAVGuci.js",
+        "chunk-vDVqe4UA.js",
+        "chunk-vGIEkVXY.js",
+        "chunk-vR2CNK9f.js",
+        "chunk-w9s4wKzW.js",
+        "chunk-y7XxXeNk.js",
+        "chunk-yomrTGn8.js",
+        "chunk-ziu7yilE.js",
+        "index.html",
+        "main-3FKE5A56.js",
+        "manifest.webmanifest",
+        "media/MaterialIcons-Regular-2G4ZMI5K.woff2",
+        "media/MaterialIcons-Regular-7JMLZOL7.ttf",
+        "media/MaterialIcons-Regular-CSYLW52G.woff",
+        "media/MaterialIcons-Regular-VFZ645RH.eot",
+        "media/inter-cyrillic-ext-wght-normal-IYF56FF6.woff2",
+        "media/inter-cyrillic-wght-normal-JEOLYBOO.woff2",
+        "media/inter-greek-ext-wght-normal-EOVOK2B5.woff2",
+        "media/inter-greek-wght-normal-IRE366VL.woff2",
+        "media/inter-latin-ext-wght-normal-HA22NDSG.woff2",
+        "media/inter-latin-wght-normal-NRMW37G5.woff2",
+        "media/inter-vietnamese-wght-normal-CE5GGD3W.woff2",
+        "media/jetbrains-mono-cyrillic-400-normal-C5JECUCT.woff2",
+        "media/jetbrains-mono-cyrillic-400-normal-FGCZYWMY.woff",
+        "media/jetbrains-mono-cyrillic-500-normal-ABSXDA7Y.woff",
+        "media/jetbrains-mono-cyrillic-500-normal-VZRFRX2D.woff2",
+        "media/jetbrains-mono-cyrillic-ext-400-normal-C7IFWGF6.woff2",
+        "media/jetbrains-mono-cyrillic-ext-400-normal-PWXUA557.woff",
+        "media/jetbrains-mono-cyrillic-ext-500-normal-3HPBCRGM.woff2",
+        "media/jetbrains-mono-cyrillic-ext-500-normal-ALWIYOP7.woff",
+        "media/jetbrains-mono-greek-400-normal-JJNQZMPZ.woff",
+        "media/jetbrains-mono-greek-400-normal-O7JTTR3P.woff2",
+        "media/jetbrains-mono-greek-500-normal-RHDMXKAE.woff2",
+        "media/jetbrains-mono-greek-500-normal-S2QQDTY6.woff",
+        "media/jetbrains-mono-latin-400-normal-3OOWLGQ2.woff2",
+        "media/jetbrains-mono-latin-400-normal-WDD34GPP.woff",
+        "media/jetbrains-mono-latin-500-normal-ETEQEOVZ.woff",
+        "media/jetbrains-mono-latin-500-normal-V4XIP5OW.woff2",
+        "media/jetbrains-mono-latin-ext-400-normal-55RNMRQS.woff",
+        "media/jetbrains-mono-latin-ext-400-normal-JVR3IR4Z.woff2",
+        "media/jetbrains-mono-latin-ext-500-normal-2BKZW4LT.woff",
+        "media/jetbrains-mono-latin-ext-500-normal-W67NWU5E.woff2",
+        "media/jetbrains-mono-vietnamese-400-normal-7ULXAK72.woff",
+        "media/jetbrains-mono-vietnamese-400-normal-KU7YLUPA.woff2",
+        "media/jetbrains-mono-vietnamese-500-normal-HO6446ON.woff2",
+        "media/jetbrains-mono-vietnamese-500-normal-LNSQLO7C.woff",
+        "ngsw-worker.js",
+        "ngsw.json",
+        "safety-worker.js",
+        "styles-NM2BH52W.css",
+        "worker-basic.min.js",
+        "craft-media.js",
+        "craft-media.css"
+      ]
+    },
+    "hosted-pwa": {
+      "files": 347,
+      "paths": [
+        "assets/app-config.js",
+        "assets/hls.worker.js",
+        "assets/i18n/ar.json",
+        "assets/i18n/ary.json",
+        "assets/i18n/by.json",
+        "assets/i18n/de.json",
+        "assets/i18n/el.json",
+        "assets/i18n/en.json",
+        "assets/i18n/es.json",
+        "assets/i18n/fr.json",
+        "assets/i18n/hu.json",
+        "assets/i18n/it.json",
+        "assets/i18n/ja.json",
+        "assets/i18n/ko.json",
+        "assets/i18n/nl.json",
+        "assets/i18n/pl.json",
+        "assets/i18n/pt-BR.json",
+        "assets/i18n/pt-PT.json",
+        "assets/i18n/ru.json",
+        "assets/i18n/tr.json",
+        "assets/i18n/uk.json",
+        "assets/i18n/zh.json",
+        "assets/i18n/zhtw.json",
+        "assets/icons/android-chrome-192x192.png",
+        "assets/icons/android-chrome-512x512.png",
+        "assets/icons/android-chrome-maskable-192x192.png",
+        "assets/icons/android-chrome-maskable-512x512.png",
+        "assets/icons/apple-touch-icon.png",
+        "assets/icons/favicon.256x256.png",
+        "assets/icons/favicon.512x512.png",
+        "assets/icons/favicon.icns",
+        "assets/icons/favicon.ico",
+        "assets/icons/favicon.png",
+        "assets/icons/github-light.png",
+        "assets/icons/icon-1024.png",
+        "assets/icons/icon-128.png",
+        "assets/icons/icon-16.png",
+        "assets/icons/icon-32.png",
+        "assets/icons/icon-48.png",
+        "assets/icons/icon-64.png",
+        "assets/icons/icon-tv-256.png",
+        "assets/icons/icon.png",
+        "assets/icons/twitter-light.png",
+        "assets/icons/wordmark.png",
+        "assets/images/default-poster.png",
+        "assets/images/iptvnator-1-mascot.png",
+        "assets/images/tmdb-logo.svg",
+        "chunk-0jr33Eqi.js",
+        "chunk-1bKO7lhG.js",
+        "chunk-2rtL3M58.js",
+        "chunk-557NRL8P.js",
+        "chunk-63dQHDZZ.js",
+        "chunk-874pWOoH.js",
+        "chunk-B-3k5ncU.js",
+        "chunk-B-MgZ2Pa.js",
+        "chunk-B2Vyru1N.js",
+        "chunk-B2XQxwXL.js",
+        "chunk-B3MveRu9.js",
+        "chunk-B45VVqoZ.js",
+        "chunk-B4C36mKu.js",
+        "chunk-B4eKcQdi.js",
+        "chunk-B7BO5w6a.js",
+        "chunk-B7bLvSFs.js",
+        "chunk-BC66gQuo.js",
+        "chunk-BDO-Ulw_.js",
+        "chunk-BDn4teG_.js",
+        "chunk-BEFNSOuW.js",
+        "chunk-BEZaWOQz.js",
+        "chunk-BHjSlZ-h.js",
+        "chunk-BIFobUuX.js",
+        "chunk-BK0hKlsu.js",
+        "chunk-BKHcAZAp.js",
+        "chunk-BKqAd20V.js",
+        "chunk-BLqL-9eX.js",
+        "chunk-BN8gtZWA.js",
+        "chunk-BPK-WKsC.js",
+        "chunk-BPpSl6Qq.js",
+        "chunk-BQ7VT355.js",
+        "chunk-BQdv_mx8.js",
+        "chunk-BQnGApjw.js",
+        "chunk-BTEAVu2x.js",
+        "chunk-BVIB2DHe.js",
+        "chunk-BWpEWtjK.js",
+        "chunk-BXaVHUuo.js",
+        "chunk-BXuMHyai.js",
+        "chunk-BYZsx25S.js",
+        "chunk-BYhFwRR6.js",
+        "chunk-BZJ8qrzL.js",
+        "chunk-BZXkgJm4.js",
+        "chunk-B_Md1uIK.js",
+        "chunk-BaToPGqx.js",
+        "chunk-BabVaO7g.js",
+        "chunk-BanYdQBB.js",
+        "chunk-BcXrYV0g.js",
+        "chunk-Bc_s7VHl.js",
+        "chunk-Bcd8oWp4.js",
+        "chunk-BcuYBzQk.js",
+        "chunk-BdMxyKK0.js",
+        "chunk-Be8xwjCA.js",
+        "chunk-BeSRFmtp.js",
+        "chunk-BiQ1d62g.js",
+        "chunk-BitkeeNA.js",
+        "chunk-Bj88dBFy.js",
+        "chunk-BkX2S6DH.js",
+        "chunk-BkfV7exv.js",
+        "chunk-BlJff3Wg.js",
+        "chunk-BmzzepM_.js",
+        "chunk-Bn8AlyMz.js",
+        "chunk-BnA84KaZ.js",
+        "chunk-BnW23sRp.js",
+        "chunk-BoBY8rVu.js",
+        "chunk-BoDAo24G.js",
+        "chunk-BoWnUhBM.js",
+        "chunk-Bq3y3Nc1.js",
+        "chunk-Bqcwlq0a.js",
+        "chunk-BqrQ7jp1.js",
+        "chunk-BrDG37E6.js",
+        "chunk-Brzb-Ra4.js",
+        "chunk-Bs22aGeh.js",
+        "chunk-BsCaLYt8.js",
+        "chunk-BtGWJVt0.js",
+        "chunk-BtHqHpyu.js",
+        "chunk-BtnyuoY8.js",
+        "chunk-Btw-S7Hi.js",
+        "chunk-BuQm_NTQ.js",
+        "chunk-Bunm88sO.js",
+        "chunk-Bv_J2DqN.js",
+        "chunk-BwPnKhCN.js",
+        "chunk-Bx6Q9QT0.js",
+        "chunk-C-ADj0kO.js",
+        "chunk-C0pQwhnH.js",
+        "chunk-C3HFubo_.js",
+        "chunk-C3K_2-0q.js",
+        "chunk-C7bhHdu-.js",
+        "chunk-C8dnM8oe.js",
+        "chunk-C8soAfAq.js",
+        "chunk-C90KSM2y.js",
+        "chunk-CB-TY1L6.js",
+        "chunk-CBHL4avL.js",
+        "chunk-CBZzNuvu.js",
+        "chunk-CBj-KWZJ.js",
+        "chunk-CEl7BiZu.js",
+        "chunk-CFzrrGzZ.js",
+        "chunk-CH_Pr19S.js",
+        "chunk-CHglMTGE.js",
+        "chunk-CIGs0sCy.js",
+        "chunk-CIOreEuS.js",
+        "chunk-CIqIM9NS.js",
+        "chunk-CK7PGqIO.js",
+        "chunk-CKKyHXuH.js",
+        "chunk-CMIjG2X_.js",
+        "chunk-CNHMeiPr.js",
+        "chunk-CR38FnAI.js",
+        "chunk-CRINUbbc.js",
+        "chunk-CTCCYcQx.js",
+        "chunk-CUP1bnDJ.js",
+        "chunk-CVbSyAKJ.js",
+        "chunk-CWPcZtWR.js",
+        "chunk-CX9t5WTP.js",
+        "chunk-CXEXnmwR.js",
+        "chunk-C_pex_3G.js",
+        "chunk-C_rtAX8q.js",
+        "chunk-CazLBtPx.js",
+        "chunk-Cc2Ys8UQ.js",
+        "chunk-Cd86CXtV.js",
+        "chunk-CfMyQ2ai.js",
+        "chunk-CfRYliO6.js",
+        "chunk-CfvvBGv1.js",
+        "chunk-CiPUZ9Kj.js",
+        "chunk-CiUnSBPV.js",
+        "chunk-CjqpjjtM.js",
+        "chunk-Ck192C4x.js",
+        "chunk-CkYlUSBt.js",
+        "chunk-ClIti15i.js",
+        "chunk-CmWOiqza.js",
+        "chunk-CntRY0vm.js",
+        "chunk-Co7EjWxK.js",
+        "chunk-CpNKzQ40.js",
+        "chunk-CqNA4EEw.js",
+        "chunk-CrgpT7yF.js",
+        "chunk-Csp-oiwM.js",
+        "chunk-CtTLBmDW.js",
+        "chunk-CuU-RnCK.js",
+        "chunk-Cv6IMjjo.js",
+        "chunk-Cv9cRWV5.js",
+        "chunk-Cw3yNd2s.js",
+        "chunk-Cw7Way-F.js",
+        "chunk-CwSwNV4v.js",
+        "chunk-CxTqzMf4.js",
+        "chunk-Cz5gyzxn.js",
+        "chunk-Czfz4Gpu.js",
+        "chunk-D16YBKoZ.js",
+        "chunk-D2pQHfvv.js",
+        "chunk-D2yrqhoF.js",
+        "chunk-D3DL0x58.js",
+        "chunk-D3NFlpGt.js",
+        "chunk-D42SfieH.js",
+        "chunk-D4p-kuHv.js",
+        "chunk-D92QmfsK.js",
+        "chunk-DA9Mpx5e.js",
+        "chunk-DAFlM8Mb.js",
+        "chunk-DBfAW_oC.js",
+        "chunk-DC72X4Om.js",
+        "chunk-DCmOn_Ul.js",
+        "chunk-DDGWvyXI.js",
+        "chunk-DDp9oH7u.js",
+        "chunk-DEIiOpIu.js",
+        "chunk-DGCCTnMT.js",
+        "chunk-DGXlx6jI.js",
+        "chunk-DHRNxIcz.js",
+        "chunk-DIj8gCNl.js",
+        "chunk-DJvXesLy.js",
+        "chunk-DKWKcoB3.js",
+        "chunk-DL2MGATM.js",
+        "chunk-DL70iF7d.js",
+        "chunk-DLQOtaob.js",
+        "chunk-DN_UO0QZ.js",
+        "chunk-DNtisWXi.js",
+        "chunk-DOwg8n67.js",
+        "chunk-DP3Sftj-.js",
+        "chunk-DR9X1zZK.js",
+        "chunk-DRAPq8ky.js",
+        "chunk-DRj7UDaq.js",
+        "chunk-DTl2pr24.js",
+        "chunk-DTo2LN3V.js",
+        "chunk-DVAphfLT.js",
+        "chunk-DW6_rP6j.js",
+        "chunk-DWQGFMpm.js",
+        "chunk-DWq1NUCK.js",
+        "chunk-DYuD2vjP.js",
+        "chunk-DZ1Vh7VZ.js",
+        "chunk-Db8VqBqq.js",
+        "chunk-DcNP1pWm.js",
+        "chunk-DcapI2Sl.js",
+        "chunk-DfIzmnJ9.js",
+        "chunk-DggHawmd.js",
+        "chunk-DhPZobN9.js",
+        "chunk-DhwWKc2a.js",
+        "chunk-Di6O7xqN.js",
+        "chunk-Di6SXLdT.js",
+        "chunk-DiEVdqlw.js",
+        "chunk-DiYEAkfo.js",
+        "chunk-Dlwq0y-Q.js",
+        "chunk-DnmyodeP.js",
+        "chunk-DoovD-HH.js",
+        "chunk-Dr292FC3.js",
+        "chunk-DsI_wSdo.js",
+        "chunk-DuU1xXmL.js",
+        "chunk-DwMLII_3.js",
+        "chunk-DyATgbaB.js",
+        "chunk-Dyy6dupP.js",
+        "chunk-Dz9NFZmT.js",
+        "chunk-DzMwUfTZ.js",
+        "chunk-IaGJyR5W.js",
+        "chunk-L0UyNfJX.js",
+        "chunk-L7wE3vvd.js",
+        "chunk-L_4lWPRo.js",
+        "chunk-LlWZmqWM.js",
+        "chunk-Lm1gLc3O.js",
+        "chunk-MtGsNAmP.js",
+        "chunk-O3bsik4r.js",
+        "chunk-O_i7B6pY.js",
+        "chunk-P9NX9kXk.js",
+        "chunk-PA6F-I5W.js",
+        "chunk-PPUd_Vf0.js",
+        "chunk-T5C69s9q.js",
+        "chunk-TBoz_DLE.js",
+        "chunk-TTjavtYK.js",
+        "chunk-TwB8zojg.js",
+        "chunk-UJUqcbyH.js",
+        "chunk-UejOtssL.js",
+        "chunk-VZ_Yfz4I.js",
+        "chunk-XQbkfx4A.js",
+        "chunk-YFUmHLfB.js",
+        "chunk-YqwPqk2f.js",
+        "chunk-YveyoF6w.js",
+        "chunk-ZGiQhcM9.js",
+        "chunk-Zo3ya6Sx.js",
+        "chunk-a2QO00VT.js",
+        "chunk-gCZ_HiXf.js",
+        "chunk-gVpCYcM8.js",
+        "chunk-kp_XsZZW.js",
+        "chunk-lUQFIxiz.js",
+        "chunk-l_Ki-OXd.js",
+        "chunk-loQqe_-B.js",
+        "chunk-maRuN63G.js",
+        "chunk-na0rMeHw.js",
+        "chunk-qIoz3pfQ.js",
+        "chunk-qPZ0ctyo.js",
+        "chunk-qPmL5sCa.js",
+        "chunk-t94VVaLP.js",
+        "chunk-tclWg75y.js",
+        "chunk-tgznBi6a.js",
+        "chunk-ut9HfAle.js",
+        "chunk-uuAVGuci.js",
+        "chunk-vDVqe4UA.js",
+        "chunk-vGIEkVXY.js",
+        "chunk-vR2CNK9f.js",
+        "chunk-w9s4wKzW.js",
+        "chunk-y7XxXeNk.js",
+        "chunk-yomrTGn8.js",
+        "chunk-ziu7yilE.js",
+        "index.html",
+        "main-3FKE5A56.js",
+        "manifest.webmanifest",
+        "media/MaterialIcons-Regular-2G4ZMI5K.woff2",
+        "media/MaterialIcons-Regular-7JMLZOL7.ttf",
+        "media/MaterialIcons-Regular-CSYLW52G.woff",
+        "media/MaterialIcons-Regular-VFZ645RH.eot",
+        "media/inter-cyrillic-ext-wght-normal-IYF56FF6.woff2",
+        "media/inter-cyrillic-wght-normal-JEOLYBOO.woff2",
+        "media/inter-greek-ext-wght-normal-EOVOK2B5.woff2",
+        "media/inter-greek-wght-normal-IRE366VL.woff2",
+        "media/inter-latin-ext-wght-normal-HA22NDSG.woff2",
+        "media/inter-latin-wght-normal-NRMW37G5.woff2",
+        "media/inter-vietnamese-wght-normal-CE5GGD3W.woff2",
+        "media/jetbrains-mono-cyrillic-400-normal-C5JECUCT.woff2",
+        "media/jetbrains-mono-cyrillic-400-normal-FGCZYWMY.woff",
+        "media/jetbrains-mono-cyrillic-500-normal-ABSXDA7Y.woff",
+        "media/jetbrains-mono-cyrillic-500-normal-VZRFRX2D.woff2",
+        "media/jetbrains-mono-cyrillic-ext-400-normal-C7IFWGF6.woff2",
+        "media/jetbrains-mono-cyrillic-ext-400-normal-PWXUA557.woff",
+        "media/jetbrains-mono-cyrillic-ext-500-normal-3HPBCRGM.woff2",
+        "media/jetbrains-mono-cyrillic-ext-500-normal-ALWIYOP7.woff",
+        "media/jetbrains-mono-greek-400-normal-JJNQZMPZ.woff",
+        "media/jetbrains-mono-greek-400-normal-O7JTTR3P.woff2",
+        "media/jetbrains-mono-greek-500-normal-RHDMXKAE.woff2",
+        "media/jetbrains-mono-greek-500-normal-S2QQDTY6.woff",
+        "media/jetbrains-mono-latin-400-normal-3OOWLGQ2.woff2",
+        "media/jetbrains-mono-latin-400-normal-WDD34GPP.woff",
+        "media/jetbrains-mono-latin-500-normal-ETEQEOVZ.woff",
+        "media/jetbrains-mono-latin-500-normal-V4XIP5OW.woff2",
+        "media/jetbrains-mono-latin-ext-400-normal-55RNMRQS.woff",
+        "media/jetbrains-mono-latin-ext-400-normal-JVR3IR4Z.woff2",
+        "media/jetbrains-mono-latin-ext-500-normal-2BKZW4LT.woff",
+        "media/jetbrains-mono-latin-ext-500-normal-W67NWU5E.woff2",
+        "media/jetbrains-mono-vietnamese-400-normal-7ULXAK72.woff",
+        "media/jetbrains-mono-vietnamese-400-normal-KU7YLUPA.woff2",
+        "media/jetbrains-mono-vietnamese-500-normal-HO6446ON.woff2",
+        "media/jetbrains-mono-vietnamese-500-normal-LNSQLO7C.woff",
+        "ngsw-worker.js",
+        "ngsw.json",
+        "safety-worker.js",
+        "styles-NM2BH52W.css",
+        "worker-basic.min.js",
+        "craft-media.js",
+        "craft-media.css"
+      ]
+    },
+    "remote-control-web": {
+      "files": 27,
+      "paths": [
+        "3rdpartylicenses.txt",
+        "browser/assets/i18n/ar.json",
+        "browser/assets/i18n/ary.json",
+        "browser/assets/i18n/by.json",
+        "browser/assets/i18n/de.json",
+        "browser/assets/i18n/el.json",
+        "browser/assets/i18n/en.json",
+        "browser/assets/i18n/es.json",
+        "browser/assets/i18n/fr.json",
+        "browser/assets/i18n/hu.json",
+        "browser/assets/i18n/it.json",
+        "browser/assets/i18n/ja.json",
+        "browser/assets/i18n/ko.json",
+        "browser/assets/i18n/nl.json",
+        "browser/assets/i18n/pl.json",
+        "browser/assets/i18n/pt-BR.json",
+        "browser/assets/i18n/pt-PT.json",
+        "browser/assets/i18n/ru.json",
+        "browser/assets/i18n/tr.json",
+        "browser/assets/i18n/uk.json",
+        "browser/assets/i18n/zh.json",
+        "browser/assets/i18n/zhtw.json",
+        "browser/favicon.ico",
+        "browser/index.html",
+        "browser/main-3BS2F5EQ.js",
+        "browser/polyfills-EBB6HFCX.js",
+        "browser/styles-DF77TBBY.css"
+      ]
+    },
+    "hosted-backend": {
+      "files": 4,
+      "paths": [
+        "main.cjs",
+        "tv-setup/index.html",
+        "tv-setup/setup.css",
+        "tv-setup/setup.js"
+      ]
+    },
+    "electron-backend": {
+      "files": 5,
+      "paths": [
+        "assets/gitkeep_tmpl_",
+        "deferred-events.js",
+        "main.app.js",
+        "main.js",
+        "main.preload.js"
+      ]
+    }
+  }
+}

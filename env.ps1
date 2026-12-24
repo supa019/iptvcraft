@@ -1,0 +1,12 @@
+$ErrorActionPreference='Stop'
+$msvc='C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231'
+$kit='C:\Program Files (x86)\Windows Kits\10'
+$v='10.0.26100.0'
+$env:LIB="$msvc\lib\x64;$kit\Lib\$v\um\x64;$kit\Lib\$v\ucrt\x64"
+$env:INCLUDE="$msvc\include;$kit\Include\$v\um;$kit\Include\$v\shared;$kit\Include\$v\ucrt"
+$env:Path="$PSScriptRoot\toolchain\node-v24.22.1-win-x64;$PSScriptRoot\toolchain\cargo-1.90.0-x86_64-pc-windows-msvc\cargo\bin;$PSScriptRoot\..\tools\rust\bin;$msvc\bin\Hostx64\x64;$kit\bin\$v\x64;$env:Path"
+$env:CARGO_HOME="$PSScriptRoot\toolchain\home"
+$env:CARGO_REGISTRIES_CRATES_IO_PROTOCOL='sparse'
+$env:CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS='fallback'
+$env:CARGO_NET_OFFLINE='true'
+$env:CARGO_TARGET_DIR="$PSScriptRoot\target"

@@ -1,0 +1,35 @@
+IPTVCraft @LABEL@    |    Windows x64
+
+IPTVCraft is under the MIT License. See IPTVCraft.txt.
+
+Based on 4gray/IPTVnator v0.26.0 (MIT). See IPTVnator.md and Angular.txt.
+https://github.com/4gray/iptvnator/releases/tag/v0.26.0
+
+Desktop shell in Rust with Tauri 2. See Rust.txt. Source for the MPL-2.0
+libraries is in Source. A .crate file is a gzip-compressed tar archive.
+WebView2 and SQLite are supplied by Windows and are not included.
+
+Player library libmpv-2.dll, mpv 0.42.0-269-gafd386480, by the mpv project. Built
+by zhongfly without the GPL parts (-Dgpl=false). mpv is under LGPL-2.1 or later,
+the FFmpeg N-129746-g840e827cc inside it under LGPL-3.0 according to the builder.
+The licenses of all libraries inside it were not checked one by one. See
+LGPL-2.1.txt, LGPL-3.0.txt, GPL-3.0.txt and libmpv-provenance.json. You may
+replace Runtime/MPV/libmpv-2.dll with your own build. See Read me.txt.
+https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-12-09-afd386480c
+
+mpv.exe is a small program of this project that plays through that library. Its
+source is in Notices/Source/mpv.rs.
+
+SOURCE CODE
+The source code of mpv, FFmpeg and the build scripts is offered with each
+version at https://github.com/supa019/iptvcraft/releases
+
+The application backend and the server for devices are part of IPTVCraft.exe.
+They follow the IPTVnator 0.26.0 backend and use WinHTTP, Schannel, CNG and
+SQLite of Windows. Node.js is no longer included.
+For the pages see JavaScript.txt, Angular.txt
+and Runtime/Hosted/remote-control-web/3rdpartylicenses.txt.
+FFmpeg 9.0.2 essentials from gyan.dev (GPLv3). See
+Runtime/FFmpeg/LICENSE and README.txt.
+
+Third-party licenses remain with their authors.

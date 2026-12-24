@@ -1,0 +1,32 @@
+IPTVCraft @LABEL@    |    Windows 10/11 x64
+
+START
+Extract the whole ZIP to a new, short, writable folder. Open IPTVCraft.exe and
+keep Runtime and Tools beside it.
+No installer or admin account is needed. No channels are supplied.
+The app uses the Microsoft Edge WebView2 Runtime, which is part of Windows 11
+and most Windows 10 systems. If IPTVCraft reports that it is unavailable,
+install the x64 WebView2 Runtime from Microsoft. An offline installer exists.
+
+ADD AND PLAY SOURCES
+Use Add source on the main screen: M3U address or file, Xtream, Stalker or text.
+A large Xtream account can take a short while to import the first time.
+Players, guide, downloads, hosted server and phone remote are in Settings.
+Ctrl+comma settings, F10 menu, F11 fullscreen
+
+OTHER PLAYERS
+Open in external player lists the players installed on this PC. MPV is included.
+VLC is not included. If it is installed, IPTVCraft finds and uses it.
+
+YOUR OWN MPV LIBRARY (OPTIONAL)
+The app accepts only the MPV library it came with. To use your own build:
+1. Exit IPTVCraft, also in its tray icon.
+2. Replace Runtime\MPV\libmpv-2.dll with your file (64-bit, same name).
+3. Run Tools\Use own MPV.cmd and answer y.
+Only that exact file is allowed. Repeat step 3 after each change of it. To go
+back, extract the original file again. An update also brings it back.
+
+PRIVACY
+Data holds your accounts and history. Treat a used folder as private and share
+only the original ZIP. Tools\Verify files.cmd checks the files. Notices holds
+the licenses.

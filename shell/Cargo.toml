@@ -1,0 +1,39 @@
+[package]
+name = "iptvcraft-shell"
+version = "0.0.1"
+edition = "2021"
+rust-version = "1.90"
+
+[dependencies]
+windows-sys = {version = "=0.61.2", features = ["Win32_Networking_WinHttp","Win32_UI_Controls_Dialogs","Win32_System_Pipes","Win32_System_LibraryLoader","Win32_UI_WindowsAndMessaging","Win32_UI_HiDpi","Win32_Security_Cryptography","Win32_System_Power","Win32_NetworkManagement_IpHelper","Win32_NetworkManagement_Ndis","Win32_System_Threading","Win32_Security","Win32_Security_Credentials","Win32_Security_Authentication_Identity","Win32_UI_Shell_Common","Win32_System_Com","Win32_System_Console","Win32_Globalization","Win32_UI_Controls","Win32_UI_Shell","Win32_Graphics_Gdi","Win32_System_Time","Win32_Networking_WinSock","Win32_Storage_FileSystem","Win32_System_Registry","Win32_System_SystemInformation"]}
+flate2 = "=1.1.11"
+sha2 = "=0.11.3"
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = { version = "=1.0.157", features = ["preserve_order","raw_value"] }
+regex = "=1.13.2"
+tauri = { version = "=2.12.7", features = ["custom-protocol","tray-icon"] }
+
+[build-dependencies]
+tauri-build = "=2.7.6"
+
+
+
+
+# Local comparison only. No installer, bundler or deployment.
+[profile.measure]
+inherits = "release"
+opt-level = "s"
+strip = "symbols"
+panic = "abort"
+
+# Shipped shell. Whole-program optimization for the smallest binary.
+[profile.candidate]
+# An error in one request of a device or page ends that request only, not the whole program.
+panic = "unwind"
+inherits = "measure"
+lto = "fat"
+codegen-units = 1
+
+# Exercise real runtime hashes within the desktop fixture timeouts.
+[profile.dev.package.sha2]
+opt-level = 3

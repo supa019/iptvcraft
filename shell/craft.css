@@ -1,0 +1,72 @@
+/* IPTVCraft changes to the original screens. */
+/* The glyphs reach the edge of their box. At 125 % scaling the clipped edge was the lower line. */
+app-window-controls svg{overflow:visible}
+app-settings-server-section .craft-sync mat-checkbox{margin-bottom:4px}
+/* Programme cards are solid, so nothing shows through them. */
+app-epg-timeline-track .epg-timeline__block.epg-timeline__block{--solid:var(--app-content-bg,Canvas)}
+app-epg-timeline-track .epg-timeline__block.is-past.epg-timeline__block{background:var(--solid);opacity:1}
+app-epg-timeline-track .epg-timeline__block.is-short.epg-timeline__block:not(.is-now):not(.is-playing){background:color-mix(in srgb,var(--app-status-warning) 8%,var(--solid))}
+app-epg-timeline-track .epg-timeline__block.is-now.epg-timeline__block{background:linear-gradient(var(--app-selection-surface),var(--app-selection-surface)),var(--solid)}
+app-epg-timeline-track .epg-timeline__block.is-playing.epg-timeline__block{background:linear-gradient(var(--app-selection-surface-strong),var(--app-selection-surface-strong)),var(--solid)}
+/* Rows for programmes that share a time. */
+app-epg-timeline-track [style*="--lane"].epg-timeline__block{padding:3px 8px!important;border-radius:7px}
+app-epg-timeline-track [style*="--lane"].epg-timeline__block:hover{transform:translateZ(0)}
+app-epg-timeline-track [style*="--lane"] .epg-timeline__block-desc,app-epg-timeline-track [style*="--lane"] .epg-timeline__block-foot{display:none}
+app-epg-timeline-track [style*="--lane"] .epg-timeline__block-title{writing-mode:horizontal-tb!important;transform:none!important;white-space:normal!important;display:-webkit-box!important;-webkit-line-clamp:2!important;line-clamp:2!important;-webkit-box-orient:vertical;min-width:0;line-height:1.25!important}
+app-epg-timeline-track [style*="--lane"][data-tier=narrow] .epg-timeline__block-top{justify-content:center;width:100%}
+app-epg-timeline-track [style*="--lane"] .epg-timeline__info{top:3px;right:3px;width:22px;height:22px}
+/* Three rows leave one line for the title, four leave one line in all. */
+@container epg-block (max-height:52px){
+ app-epg-timeline-track [style*="--lane"]:not([data-tier=narrow]) .epg-timeline__block-title{display:block!important;flex:0 0 auto!important;white-space:nowrap!important;text-overflow:ellipsis}
+ app-epg-timeline-track [style*="--lane"] .epg-timeline__block-top{gap:0!important;justify-content:center}
+ app-epg-timeline-track [style*="--lane"] .epg-timeline__tag{display:none!important}
+}
+@container epg-block (max-height:32px){
+ app-epg-timeline-track [style*="--lane"] .epg-timeline__block-top{flex-direction:row!important;align-items:center;justify-content:flex-start!important;gap:8px!important}
+ app-epg-timeline-track [style*="--lane"] .epg-timeline__block-title{display:block!important;flex:0 1 auto!important;white-space:nowrap!important;text-overflow:ellipsis}
+ app-epg-timeline-track [style*="--lane"] .epg-timeline__info{top:0;bottom:0;margin:auto 0;height:min(22px,100%)}
+}
+@container epg-block (max-height:32px) and (max-width:200px){
+ app-epg-timeline-track [style*="--lane"] .epg-timeline__block-meta{display:none}
+}
+/* A long programme keeps its time and name in view while the guide scrolls. */
+app-epg-timeline-track [style*="--lane:bar"].epg-timeline__block{overflow:clip;padding-block:0!important}
+app-epg-timeline-track [style*="--lane:bar"] .epg-timeline__block-top.epg-timeline__block-top{position:sticky;left:10px;align-self:flex-start;max-width:100%}
+/* The same rows in the full guide. */
+app-epg-guide-row{--guide-gap:7px;--guide-gap-small:7px}
+app-epg-guide-row.is-compact{--guide-gap:5px;--guide-gap-small:5px}
+app-epg-guide-row [style*="calc("].epg-guide-row__block.epg-guide-row__block{flex-direction:row;align-items:center;justify-content:flex-start;gap:8px;padding:0 8px;border-radius:5px}
+app-epg-guide-row [style*="calc("] .epg-guide-row__title{min-width:0;line-height:1.2}
+app-epg-guide-row [style*="calc("][style*="gap-small"] .epg-guide-row__title{font-size:11px;line-height:1}
+app-epg-guide-row [style*="calc("][style*="gap-small"] .epg-guide-row__meta{display:none}
+/* The server row holds two options beside the button. */
+.setting-item:has(>div>[data-test-id="hosted-server-stop"][data-test-id]){grid-template-columns:max-content minmax(0,1fr)}
+.setting-item__control:has(>[data-test-id="hosted-server-stop"][data-test-id]){flex-wrap:wrap;justify-content:flex-end}
+/* The player bar fits the player, not the window. Beside a channel list the buttons ran into the timeline. */
+.embedded-mpv-player{container:craft-player/inline-size}
+@container craft-player (max-width:820px){
+ .embedded-mpv-player__controls:not(.embedded-mpv-player__controls--panel){grid-template-columns:auto minmax(0,1fr) auto!important;column-gap:10px!important;padding-inline:10px!important}
+ .embedded-mpv-player__transport,.embedded-mpv-player__actions{gap:0!important;min-width:max-content!important}
+ .embedded-mpv-player__controls button.embedded-mpv-player__control-button,.embedded-mpv-player__actions>button.craft-cc{width:34px!important;height:34px!important;padding:5px!important}
+ .embedded-mpv-player__volume-inline .embedded-mpv-player__slider--volume{width:56px!important}
+ .embedded-mpv-player__volume-value{display:none}
+ .embedded-mpv-player__timeline{overflow:hidden}
+}
+@container craft-player (max-width:600px){
+ .embedded-mpv-player__controls button.embedded-mpv-player__control-button,.embedded-mpv-player__actions>button.craft-cc{width:30px!important;height:30px!important;padding:3px!important}
+ .embedded-mpv-player__transport button:disabled{display:none}
+ .embedded-mpv-player__live-badge{display:none!important}
+}
+@container craft-player (max-width:470px){
+ .embedded-mpv-player__timeline{visibility:hidden}
+ .embedded-mpv-player__volume-inline{display:none!important}
+}
+@container craft-player (max-width:400px){
+ .embedded-mpv-player__actions>button:not(.craft-cc):not(:last-of-type){display:none!important}
+}
+/* A very small player, as in the full guide: the picture fills it and a low bar lies over it while the mouse is there. */
+@container craft-player (max-width:320px){
+ .embedded-mpv-player__viewport.embedded-mpv-player__viewport.embedded-mpv-player__viewport{bottom:0!important}
+ .embedded-mpv-player__controls.embedded-mpv-player__controls:not(.embedded-mpv-player__controls--panel){--craft-over:1;display:flex!important;justify-content:space-between;gap:0!important;min-height:0!important;height:34px;padding:0 4px!important;box-sizing:border-box;transform:none!important}
+ .embedded-mpv-player__controls:not(.embedded-mpv-player__controls--panel) .embedded-mpv-player__timeline{display:none!important}
+}

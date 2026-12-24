@@ -1,0 +1,2027 @@
+[
+  {
+    "name": "onAppMenuAction",
+    "owner": "P13",
+    "kind": "adapter",
+    "channels": [],
+    "route": "desktop.onAppMenuAction"
+  },
+  {
+    "name": "sourceSyncConnection",
+    "owner": "P11",
+    "kind": "startup",
+    "channels": [
+      "SOURCE_SYNC:CONNECTION"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "sourceSyncSavedConnection",
+    "owner": "P11",
+    "kind": "startup",
+    "channels": [
+      "SOURCE_SYNC:SAVED_CONNECTION"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "historyLocalRequest",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_HISTORY_LOCAL"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "favoritesLocalRequest",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_FAVORITES_LOCAL"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "activityLocalRequest",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_ACTIVITY_LOCAL"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "sourceSyncRequest",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "SOURCE_SYNC:REQUEST"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "hostedCloudflareControl",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "hosted-cloudflare:control"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "hostedServerControl",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "hosted-server:control"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "hostedServerAccessCode",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "hosted-server:access-code"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "hostedDeviceControl",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "hosted-server:devices"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "sourceSyncConfigure",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "SOURCE_SYNC:CONFIGURE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "sourceSyncDisconnect",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "SOURCE_SYNC:DISCONNECT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "sourceSyncForget",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "SOURCE_SYNC:FORGET"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "sourceSyncLocalSources",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "DB_GET_STANDALONE_SOURCES"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onSourceSyncResume",
+    "owner": "P11",
+    "kind": "subscribe+unsubscribe",
+    "channels": [
+      "SOURCE_SYNC:RESUME",
+      "SOURCE_SYNC:RESUME"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onChannelChange",
+    "owner": "P04",
+    "kind": "subscribe",
+    "channels": [
+      "CHANNEL_CHANGE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onRemoteControlCommand",
+    "owner": "P11",
+    "kind": "subscribe",
+    "channels": [
+      "REMOTE_CONTROL_COMMAND"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "updateRemoteControlStatus",
+    "owner": "P11",
+    "kind": "notification",
+    "channels": [
+      "REMOTE_CONTROL_STATUS_UPDATE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onPlayerError",
+    "owner": "P04",
+    "kind": "subscribe",
+    "channels": [
+      "player-error"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onPortalDebugEvent",
+    "owner": "P06",
+    "kind": "subscribe",
+    "channels": [
+      "PORTAL_DEBUG_EVENT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onEpgProgress",
+    "owner": "P06",
+    "kind": "subscribe",
+    "channels": [
+      "EPG_PROGRESS_UPDATE"
+    ],
+    "route": "sources.subscribe"
+  },
+  {
+    "name": "onPlaybackPositionUpdate",
+    "owner": "P07",
+    "kind": "subscribe",
+    "channels": [
+      "playback-position-update"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onExternalPlayerSessionUpdate",
+    "owner": "P08",
+    "kind": "subscribe",
+    "channels": [
+      "EXTERNAL_PLAYER_SESSION_UPDATE"
+    ],
+    "route": "players.subscribe"
+  },
+  {
+    "name": "onEmbeddedMpvSessionUpdate",
+    "owner": "P09",
+    "kind": "subscribe",
+    "channels": [
+      "EMBEDDED_MPV_SESSION_UPDATE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onDbOperationEvent",
+    "owner": "P04",
+    "kind": "subscribe",
+    "channels": [
+      "DB_OPERATION_EVENT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onPlaylistRefreshEvent",
+    "owner": "P06",
+    "kind": "subscribe",
+    "channels": [
+      "PLAYLIST:REFRESH_EVENT"
+    ],
+    "route": "sources.subscribe"
+  },
+  {
+    "name": "onDbSaveContentProgress",
+    "owner": "P04",
+    "kind": "subscribe",
+    "channels": [
+      "DB_OPERATION_EVENT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "removeDbSaveContentProgress",
+    "owner": "P04",
+    "kind": "adapter",
+    "channels": [],
+    "route": "disabled"
+  },
+  {
+    "name": "craftMedia",
+    "owner": "P10",
+    "kind": "request",
+    "channels": [
+      "craft:media"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "getAppVersion",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "get-app-version"
+    ],
+    "route": "version"
+  },
+  {
+    "name": "platform",
+    "owner": "P13",
+    "kind": "string",
+    "channels": [],
+    "route": "desktop.platform"
+  },
+  {
+    "name": "xtreamStartupRefreshVersion",
+    "owner": "P06",
+    "kind": "number",
+    "channels": [],
+    "route": "disabled"
+  },
+  {
+    "name": "showApplicationMenu",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "APP:MENU_OPEN"
+    ],
+    "route": "desktop.showApplicationMenu"
+  },
+  {
+    "name": "minimizeWindow",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "WINDOW:MINIMIZE"
+    ],
+    "route": "desktop.minimizeWindow"
+  },
+  {
+    "name": "toggleMaximizeWindow",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "WINDOW:TOGGLE_MAXIMIZE"
+    ],
+    "route": "desktop.toggleMaximizeWindow"
+  },
+  {
+    "name": "toggleFullScreenWindow",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "WINDOW:TOGGLE_FULLSCREEN"
+    ],
+    "route": "desktop.toggleFullScreenWindow"
+  },
+  {
+    "name": "closeWindow",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "WINDOW:CLOSE"
+    ],
+    "route": "desktop.closeWindow"
+  },
+  {
+    "name": "adjustZoomLevel",
+    "owner": "P13",
+    "kind": "adapter",
+    "channels": [],
+    "route": "desktop.adjustZoomLevel"
+  },
+  {
+    "name": "getWindowState",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "WINDOW:GET_STATE"
+    ],
+    "route": "state"
+  },
+  {
+    "name": "onWindowStateChange",
+    "owner": "P13",
+    "kind": "subscribe",
+    "channels": [
+      "WINDOW:STATE_CHANGED"
+    ],
+    "route": "watch"
+  },
+  {
+    "name": "onWindowBackRequested",
+    "owner": "P13",
+    "kind": "subscribe",
+    "channels": [
+      "WINDOW:BACK_REQUESTED"
+    ],
+    "route": "desktop.onWindowBackRequested"
+  },
+  {
+    "name": "setWindowCloseGuard",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "WINDOW:SET_CLOSE_GUARD"
+    ],
+    "route": "desktop.setWindowCloseGuard"
+  },
+  {
+    "name": "confirmWindowClose",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "WINDOW:CONFIRM_CLOSE"
+    ],
+    "route": "desktop.confirmWindowClose"
+  },
+  {
+    "name": "cancelWindowClose",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "WINDOW:CANCEL_CLOSE"
+    ],
+    "route": "desktop.cancelWindowClose"
+  },
+  {
+    "name": "onWindowCloseRequested",
+    "owner": "P13",
+    "kind": "subscribe",
+    "channels": [
+      "WINDOW:CLOSE_REQUESTED"
+    ],
+    "route": "desktop.onWindowCloseRequested"
+  },
+  {
+    "name": "setPlaybackKeepAwake",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "PLAYBACK:SET_KEEP_AWAKE"
+    ],
+    "route": "desktop.setPlaybackKeepAwake"
+  },
+  {
+    "name": "setParentalLockState",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "PARENTAL_LOCK:SET_STATE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "fetchPlaylistByUrl",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "fetch-playlist-by-url"
+    ],
+    "route": "sources.run"
+  },
+  {
+    "name": "updatePlaylistFromFilePath",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "update-playlist-from-file-path"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "openPlaylistFromFile",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "open-playlist-from-file"
+    ],
+    "route": "sources.run"
+  },
+  {
+    "name": "onPlaylistOpenRequest",
+    "owner": "P13",
+    "kind": "subscribe",
+    "channels": [
+      "OPEN_FILE"
+    ],
+    "route": "desktop.onPlaylistOpenRequest"
+  },
+  {
+    "name": "announcePlaylistOpenListener",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "announce-playlist-open-listener"
+    ],
+    "route": "desktop.announcePlaylistOpenListener"
+  },
+  {
+    "name": "acknowledgePlaylistOpenRequest",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "acknowledge-playlist-open-request"
+    ],
+    "route": "desktop.acknowledgePlaylistOpenRequest"
+  },
+  {
+    "name": "getPathForFile",
+    "owner": "P13",
+    "kind": "adapter",
+    "channels": [],
+    "route": "desktop.getPathForFile"
+  },
+  {
+    "name": "saveFileDialog",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "save-file-dialog"
+    ],
+    "route": "desktop.saveFileDialog"
+  },
+  {
+    "name": "writeFile",
+    "owner": "P13",
+    "kind": "request",
+    "channels": [
+      "write-file"
+    ],
+    "route": "desktop.writeFile"
+  },
+  {
+    "name": "setUserAgent",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "set-user-agent"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "openInMpv",
+    "owner": "P08",
+    "kind": "request",
+    "channels": [
+      "OPEN_MPV_PLAYER"
+    ],
+    "route": "players.open"
+  },
+  {
+    "name": "openInVlc",
+    "owner": "P08",
+    "kind": "request",
+    "channels": [
+      "OPEN_VLC_PLAYER"
+    ],
+    "route": "players.open"
+  },
+  {
+    "name": "closeExternalPlayerSession",
+    "owner": "P08",
+    "kind": "request",
+    "channels": [
+      "CLOSE_EXTERNAL_PLAYER_SESSION"
+    ],
+    "route": "players.close"
+  },
+  {
+    "name": "listExternalPlayerSessions",
+    "owner": "P08",
+    "kind": "request",
+    "channels": [
+      "LIST_EXTERNAL_PLAYER_SESSIONS"
+    ],
+    "route": "players.list"
+  },
+  {
+    "name": "getEmbeddedMpvSupport",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SUPPORT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "prepareEmbeddedMpv",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_PREPARE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "createEmbeddedMpvSession",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_CREATE_SESSION"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "loadEmbeddedMpvPlayback",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_LOAD_PLAYBACK"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvBounds",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_BOUNDS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvPaused",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_PAUSED"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "seekEmbeddedMpv",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SEEK"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "seekEmbeddedMpvBy",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SEEK_BY"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvVolume",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_VOLUME"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvAudioTrack",
+    "owner": "P10",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_AUDIO_TRACK"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvSubtitleTrack",
+    "owner": "P10",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_SUBTITLE_TRACK"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "addEmbeddedMpvSubtitle",
+    "owner": "P10",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_ADD_SUBTITLE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvSubtitleDelay",
+    "owner": "P10",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_SUBTITLE_DELAY"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvSubtitleStyle",
+    "owner": "P10",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_SUBTITLE_STYLE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "selectEmbeddedMpvSubtitleFile",
+    "owner": "P10",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SELECT_SUBTITLE_FILE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvSpeed",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_SPEED"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvVideoFit",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_VIDEO_FIT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEmbeddedMpvAspect",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SET_ASPECT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "startEmbeddedMpvRecording",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_START_RECORDING"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "stopEmbeddedMpvRecording",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_STOP_RECORDING"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "getEmbeddedMpvDefaultRecordingFolder",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_GET_DEFAULT_RECORDING_FOLDER"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "selectEmbeddedMpvRecordingFolder",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_SELECT_RECORDING_FOLDER"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "disposeEmbeddedMpvSession",
+    "owner": "P09",
+    "kind": "request",
+    "channels": [
+      "EMBEDDED_MPV_DISPOSE_SESSION"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "attachEmbeddedMpvFrameView",
+    "owner": "P09",
+    "kind": "adapter",
+    "channels": [],
+    "route": "disabled"
+  },
+  {
+    "name": "detachEmbeddedMpvFrameView",
+    "owner": "P09",
+    "kind": "adapter",
+    "channels": [],
+    "route": "disabled"
+  },
+  {
+    "name": "autoUpdatePlaylists",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "AUTO_UPDATE"
+    ],
+    "route": "sources.schedule"
+  },
+  {
+    "name": "setEpgEnabled",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_SET_ENABLED"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "fetchEpg",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "FETCH_EPG"
+    ],
+    "route": "sources.run"
+  },
+  {
+    "name": "getChannelPrograms",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "GET_CHANNEL_PROGRAMS"
+    ],
+    "route": "sources.programs"
+  },
+  {
+    "name": "getCurrentProgramsBatch",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "GET_CURRENT_PROGRAMS_BATCH"
+    ],
+    "route": "sources.current"
+  },
+  {
+    "name": "getEpgChannelMetadata",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_GET_CHANNEL_METADATA"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "getEpgChannels",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_GET_CHANNELS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "getEpgProgramsForChannels",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_GET_PROGRAMS_FOR_CHANNELS"
+    ],
+    "route": "sources.programs"
+  },
+  {
+    "name": "getEpgProgramCoverage",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_GET_PROGRAM_COVERAGE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "forceFetchEpg",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_FORCE_FETCH"
+    ],
+    "route": "sources.refresh"
+  },
+  {
+    "name": "cancelEpgFetch",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_CANCEL_FETCH"
+    ],
+    "route": "sources.cancel"
+  },
+  {
+    "name": "openEpgFileDialog",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_OPEN_FILE_DIALOG"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "clearEpgData",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_CLEAR_ALL"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "reconcileEpgSources",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_RECONCILE_SOURCES"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "clearEpgDataForSource",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_CLEAR_SOURCE"
+    ],
+    "route": "sources.remove"
+  },
+  {
+    "name": "checkEpgFreshness",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_CHECK_FRESHNESS"
+    ],
+    "route": "sources.fresh"
+  },
+  {
+    "name": "searchEpgPrograms",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "DB_SEARCH_EPG_PROGRAMS"
+    ],
+    "route": "sources.programs"
+  },
+  {
+    "name": "getEpgMapping",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "EPG_MAPPING_GET"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "getEpgMappingsBatch",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "EPG_MAPPING_GET_BATCH"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setEpgMapping",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "EPG_MAPPING_SET"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "deleteEpgMapping",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "EPG_MAPPING_DELETE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "searchEpgChannels",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "EPG_CHANNEL_SEARCH"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "setMpvPlayerPath",
+    "owner": "P08",
+    "kind": "request",
+    "channels": [
+      "SET_MPV_PLAYER_PATH"
+    ],
+    "route": "players.pick"
+  },
+  {
+    "name": "getExternalPlayerAvailability",
+    "owner": "P08",
+    "kind": "request",
+    "channels": [
+      "GET_EXTERNAL_PLAYER_AVAILABILITY"
+    ],
+    "route": "players.available"
+  },
+  {
+    "name": "setVlcPlayerPath",
+    "owner": "P08",
+    "kind": "request",
+    "channels": [
+      "SET_VLC_PLAYER_PATH"
+    ],
+    "route": "players.pick"
+  },
+  {
+    "name": "updateSettings",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "SETTINGS_UPDATE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "getAiSettings",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "GET_AI_SETTINGS"
+    ],
+    "route": "excluded"
+  },
+  {
+    "name": "cancelSourceProbe",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "SOURCE_HEALTH_CANCEL"
+    ],
+    "route": "sources.cancel"
+  },
+  {
+    "name": "probeM3uSource",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "M3U_SOURCE_PROBE"
+    ],
+    "route": "sources.probe"
+  },
+  {
+    "name": "stalkerRequest",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "STALKER_REQUEST"
+    ],
+    "route": "sources.run"
+  },
+  {
+    "name": "resetHostConnectivityGuard",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "CONNECTIVITY_GUARD_RESET"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "xtreamRequest",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "XTREAM_REQUEST"
+    ],
+    "route": "sources.run"
+  },
+  {
+    "name": "xtreamCancelSession",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "XTREAM_CANCEL_SESSION"
+    ],
+    "route": "sources.cancel"
+  },
+  {
+    "name": "xtreamProbeUrl",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "XTREAM_PROBE_URL"
+    ],
+    "route": "sources.probe"
+  },
+  {
+    "name": "probeStreamUrl",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "STREAM_PROBE_URL"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "refreshPlaylist",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "PLAYLIST:REFRESH"
+    ],
+    "route": "sources.refresh"
+  },
+  {
+    "name": "cancelPlaylistRefresh",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "PLAYLIST:CANCEL_REFRESH"
+    ],
+    "route": "sources.cancel"
+  },
+  {
+    "name": "dbCreatePlaylist",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_CREATE_PLAYLIST"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetPlaylist",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GET_PLAYLIST"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbSetPlaylistServerTimezone",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_SET_PLAYLIST_SERVER_TIMEZONE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "compactM3uFavoritesEnabled",
+    "owner": "P07",
+    "kind": "boolean",
+    "channels": [],
+    "route": "disabled"
+  },
+  {
+    "name": "dbMutateM3uFavorites",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_MUTATE_M3U_FAVORITES"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "compactM3uHistoryEnabled",
+    "owner": "P07",
+    "kind": "boolean",
+    "channels": [],
+    "route": "disabled"
+  },
+  {
+    "name": "dbTouchM3uHistory",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_TOUCH_M3U_HISTORY"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbUpsertAppPlaylist",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_UPSERT_APP_PLAYLIST"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbMigrateAppPlaylists",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_MIGRATE_APP_PLAYLISTS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbRecoverLegacyPlaylists",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_RECOVER_LEGACY_PLAYLISTS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbUpsertAppPlaylists",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_UPSERT_APP_PLAYLISTS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetAppPlaylists",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GET_APP_PLAYLISTS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetAppPlaylistMetas",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GET_APP_PLAYLIST_METAS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetAppPlaylist",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GET_APP_PLAYLIST"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetAppPlaylistFavoriteChannels",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_APP_PLAYLIST_FAVORITE_CHANNELS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbUpdatePlaylist",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_UPDATE_PLAYLIST"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbDeletePlaylist",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_DELETE_PLAYLIST"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbDeleteXtreamContent",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "DB_DELETE_XTREAM_CONTENT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbRestoreXtreamFavorites",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_RESTORE_XTREAM_FAVORITES"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbRestoreXtreamUserData",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "DB_RESTORE_XTREAM_USER_DATA"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbHasCategories",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_HAS_CATEGORIES"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetCategories",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GET_CATEGORIES"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbSaveCategories",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_SAVE_CATEGORIES"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetAllCategories",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GET_ALL_CATEGORIES"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbUpdateCategoryVisibility",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_UPDATE_CATEGORY_VISIBILITY"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbSetCategoryLocks",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_SET_CATEGORY_LOCKS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbHasContent",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_HAS_CONTENT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetContent",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GET_CONTENT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbSaveContent",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_SAVE_CONTENT"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbClearXtreamImportCache",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_XTREAM_IMPORT_CACHE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbSearchContent",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_SEARCH_CONTENT"
+    ],
+    "route": "profile.search"
+  },
+  {
+    "name": "dbGlobalSearch",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GLOBAL_SEARCH",
+      "DB_GLOBAL_SEARCH"
+    ],
+    "route": "profile.search"
+  },
+  {
+    "name": "dbGetGlobalRecentlyAdded",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_GLOBAL_RECENTLY_ADDED"
+    ],
+    "route": "catalog.browse"
+  },
+  {
+    "name": "dbGetRecentlyViewed",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_RECENTLY_VIEWED"
+    ],
+    "route": "catalog.browse"
+  },
+  {
+    "name": "dbClearRecentlyViewed",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_RECENTLY_VIEWED"
+    ],
+    "route": "catalog.clearHistory"
+  },
+  {
+    "name": "dbAddFavorite",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_ADD_FAVORITE"
+    ],
+    "route": "catalog.favorites"
+  },
+  {
+    "name": "dbRemoveFavorite",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_REMOVE_FAVORITE"
+    ],
+    "route": "catalog.favorites"
+  },
+  {
+    "name": "dbIsFavorite",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_IS_FAVORITE"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetFavoritesForBackup",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_FAVORITES_FOR_BACKUP"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetFavorites",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_FAVORITES"
+    ],
+    "route": "catalog.browse"
+  },
+  {
+    "name": "dbGetGlobalFavorites",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_GLOBAL_FAVORITES"
+    ],
+    "route": "catalog.browse"
+  },
+  {
+    "name": "dbGetAllGlobalFavorites",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_ALL_GLOBAL_FAVORITES"
+    ],
+    "route": "catalog.browse"
+  },
+  {
+    "name": "dbReorderGlobalFavorites",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_REORDER_GLOBAL_FAVORITES"
+    ],
+    "route": "catalog.favorites"
+  },
+  {
+    "name": "dbGetRecentItems",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_RECENT_ITEMS"
+    ],
+    "route": "catalog.browse"
+  },
+  {
+    "name": "dbAddRecentItem",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_ADD_RECENT_ITEM"
+    ],
+    "route": "catalog.select"
+  },
+  {
+    "name": "dbDeferXtreamLiveHistory",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_ADD_RECENT_ITEM"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbClearPlaylistRecentItems",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_PLAYLIST_RECENT_ITEMS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbRemoveRecentItem",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_REMOVE_RECENT_ITEM"
+    ],
+    "route": "catalog.clearHistory"
+  },
+  {
+    "name": "dbRemoveRecentItemsBatch",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_REMOVE_RECENT_ITEMS_BATCH"
+    ],
+    "route": "catalog.clearHistory"
+  },
+  {
+    "name": "dbGetContentByXtreamId",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "DB_GET_CONTENT_BY_XTREAM_ID"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbSetContentMetadataIfMissing",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_SET_CONTENT_METADATA_IF_MISSING"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbDeleteAllPlaylists",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_DELETE_ALL_PLAYLISTS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbCancelOperation",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_CANCEL_OPERATION"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetAppState",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_GET_APP_STATE"
+    ],
+    "route": "profile.getState"
+  },
+  {
+    "name": "dbCheckXtreamCatalogConnection",
+    "owner": "P06",
+    "kind": "request",
+    "channels": [
+      "DB_CHECK_XTREAM_CATALOG_CONNECTION"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbSetAppState",
+    "owner": "P05",
+    "kind": "request",
+    "channels": [
+      "DB_SET_APP_STATE"
+    ],
+    "route": "profile.setState"
+  },
+  {
+    "name": "dbGetTmdbMetadata",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_TMDB_METADATA"
+    ],
+    "route": "catalog.metadata"
+  },
+  {
+    "name": "dbSetTmdbMetadata",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_SET_TMDB_METADATA"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetTmdbCacheStats",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_TMDB_CACHE_STATS"
+    ],
+    "route": "catalog.cacheSize"
+  },
+  {
+    "name": "dbClearTmdbMetadata",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_TMDB_METADATA"
+    ],
+    "route": "catalog.clearCache"
+  },
+  {
+    "name": "dbMatchTitles",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_MATCH_TITLES"
+    ],
+    "route": "catalog.alternatives"
+  },
+  {
+    "name": "dbFindTitleSources",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_FIND_TITLE_SOURCES"
+    ],
+    "route": "catalog.alternatives"
+  },
+  {
+    "name": "dbGetVodSourcePin",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_VOD_SOURCE_PIN"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbListVodSourcePins",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_LIST_VOD_SOURCE_PINS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbClearVodSourcePinsForPlaylist",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_VOD_SOURCE_PINS_FOR_PLAYLIST"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbSetVodSourcePin",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_SET_VOD_SOURCE_PIN"
+    ],
+    "route": "catalog.pin"
+  },
+  {
+    "name": "dbReplaceVodSourcePins",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_REPLACE_VOD_SOURCE_PINS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbClearVodSourcePin",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_VOD_SOURCE_PIN"
+    ],
+    "route": "catalog.pin"
+  },
+  {
+    "name": "dbSavePlaybackPosition",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_SAVE_PLAYBACK_POSITION"
+    ],
+    "route": "catalog.progress"
+  },
+  {
+    "name": "dbGetPlaybackPosition",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_PLAYBACK_POSITION"
+    ],
+    "route": "catalog.get"
+  },
+  {
+    "name": "dbGetSeriesPlaybackPositions",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_SERIES_PLAYBACK_POSITIONS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbGetRecentPlaybackPositions",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_RECENT_PLAYBACK_POSITIONS"
+    ],
+    "route": "catalog.browse"
+  },
+  {
+    "name": "dbGetAllPlaybackPositions",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_GET_ALL_PLAYBACK_POSITIONS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbReplaceAllPlaybackPositions",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_REPLACE_ALL_PLAYBACK_POSITIONS"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "dbClearAllPlaybackPositions",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_ALL_PLAYBACK_POSITIONS"
+    ],
+    "route": "catalog.clearProgress"
+  },
+  {
+    "name": "dbClearPlaybackPosition",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_PLAYBACK_POSITION"
+    ],
+    "route": "catalog.clearProgress"
+  },
+  {
+    "name": "dbSavePlaybackPositionsBatch",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_SAVE_PLAYBACK_POSITIONS_BATCH"
+    ],
+    "route": "catalog.progress"
+  },
+  {
+    "name": "dbClearPlaybackPositionsBatch",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DB_CLEAR_PLAYBACK_POSITIONS_BATCH"
+    ],
+    "route": "catalog.clearProgress"
+  },
+  {
+    "name": "getLocalIpAddresses",
+    "owner": "P11",
+    "kind": "request",
+    "channels": [
+      "get-local-ip-addresses"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "downloadsStart",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_START"
+    ],
+    "route": "catalog.capture"
+  },
+  {
+    "name": "downloadsCancel",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_CANCEL"
+    ],
+    "route": "catalog.files.remove"
+  },
+  {
+    "name": "downloadsPause",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_PAUSE"
+    ],
+    "route": "catalog.files.stop"
+  },
+  {
+    "name": "downloadsResume",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_RESUME"
+    ],
+    "route": "catalog.files.retry"
+  },
+  {
+    "name": "downloadsRetry",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_RETRY"
+    ],
+    "route": "catalog.files.retry"
+  },
+  {
+    "name": "downloadsRedownloadMissing",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_REDOWNLOAD_MISSING"
+    ],
+    "route": "catalog.files.retry"
+  },
+  {
+    "name": "downloadsRemove",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_REMOVE"
+    ],
+    "route": "catalog.files.remove"
+  },
+  {
+    "name": "downloadsGetList",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_GET_LIST"
+    ],
+    "route": "catalog.files.list"
+  },
+  {
+    "name": "downloadsGet",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_GET"
+    ],
+    "route": "catalog.files.get"
+  },
+  {
+    "name": "downloadsUpdateMetadata",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_UPDATE_METADATA"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "downloadsGetDefaultFolder",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_GET_DEFAULT_FOLDER"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "downloadsSelectFolder",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_SELECT_FOLDER"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "downloadsRevealFile",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_REVEAL_FILE"
+    ],
+    "route": "catalog.files.reveal"
+  },
+  {
+    "name": "downloadsPlayFile",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_PLAY_FILE"
+    ],
+    "route": "catalog.files.media"
+  },
+  {
+    "name": "downloadsClearCompleted",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "DOWNLOADS_CLEAR_COMPLETED"
+    ],
+    "route": "disabled"
+  },
+  {
+    "name": "onDownloadsUpdate",
+    "owner": "P07",
+    "kind": "subscribe",
+    "channels": [
+      "DOWNLOADS_UPDATE_EVENT"
+    ],
+    "route": "catalog.files.subscribe"
+  },
+  {
+    "name": "recordingsGetList",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "RECORDINGS_GET_LIST"
+    ],
+    "route": "catalog.files.list"
+  },
+  {
+    "name": "recordingsGet",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "RECORDINGS_GET"
+    ],
+    "route": "catalog.files.get"
+  },
+  {
+    "name": "recordingsStop",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "RECORDINGS_STOP"
+    ],
+    "route": "catalog.files.stop"
+  },
+  {
+    "name": "recordingsRemove",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "RECORDINGS_REMOVE"
+    ],
+    "route": "catalog.files.remove"
+  },
+  {
+    "name": "recordingsUpdatePrograms",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "RECORDINGS_UPDATE_PROGRAMS"
+    ],
+    "route": "catalog.files.update"
+  },
+  {
+    "name": "recordingsRevealFile",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "RECORDINGS_REVEAL_FILE"
+    ],
+    "route": "catalog.files.reveal"
+  },
+  {
+    "name": "recordingsPlayFile",
+    "owner": "P07",
+    "kind": "request",
+    "channels": [
+      "RECORDINGS_PLAY_FILE"
+    ],
+    "route": "catalog.files.media"
+  },
+  {
+    "name": "onRecordingsUpdate",
+    "owner": "P07",
+    "kind": "subscribe",
+    "channels": [
+      "RECORDINGS_UPDATE_EVENT"
+    ],
+    "route": "catalog.files.subscribe"
+  }
+]

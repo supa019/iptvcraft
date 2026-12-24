@@ -1,0 +1,23 @@
+# Built files and local tools
+target/
+toolchain/
+*.log
+*.zip
+*.exe
+*.dll
+*.pdb
+
+# Personal data. Never commit these.
+Data/
+**/Profiles/
+**/databases/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.pem
+*.key
+*.m3u
+*.m3u8
+IPTV_IDs*
+.env

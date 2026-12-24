@@ -1,0 +1,18 @@
+#craft-library{background:#101820;color:#e9f0f6;border:1px solid #435265;border-radius:14px;width:min(1100px,93vw);height:88vh;padding:0;font:14px "Segoe UI",sans-serif}
+#craft-library[open]{display:grid;grid-template-columns:155px minmax(0,1fr);grid-template-rows:auto 1fr}
+#craft-library::backdrop{background:#060911bb}
+#craft-library header,#craft-library .controls,#craft-library .tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#craft-library header{grid-column:1/-1;padding:14px;background:#182435}
+#craft-library header strong{font-size:20px;color:#60e2c7;margin-right:auto}
+#craft-library nav,#craft-library section{overflow:auto;padding:12px}
+#craft-library button,#craft-library select,#craft-library input[type=search]{font:inherit;color:inherit;background:#213248;border:0;border-radius:6px;padding:8px;max-width:210px}
+#craft-library button{cursor:pointer}
+#craft-library button:hover,#craft-library [aria-pressed=true]{background:#185f61}
+#craft-library nav button{width:100%;text-align:left;margin-bottom:4px}
+#craft-library .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:8px}
+#craft-library article,#craft-library aside:not(:empty){padding:10px;background:#182435;border-radius:8px;overflow-wrap:anywhere}
+#craft-library small{display:block;color:#acc0d2;margin-top:7px}
+#craft-library .tools,#craft-library aside{margin-top:10px}
+#craft-library aside{position:sticky;bottom:0;max-height:44vh;overflow:auto}
+#craft-library aside button,#craft-library article button{margin:2px}
+#craft-library video,#craft-library img{max-width:100%;max-height:38vh}

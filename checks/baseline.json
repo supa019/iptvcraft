@@ -1,0 +1,23 @@
+{
+  "digest": "44eddad0a8186c4af647652a4d1e2ae717374242274add7c13d887ffbd53d8a3",
+  "zipBytes": 426435229,
+  "extractedBytes": 1099733503,
+  "members": 714,
+  "runtimeHashes": 707,
+  "smoke": [
+    "All file hashes match in extracted folder",
+    "x64 SQLite FTS5, frame reader and embedded MPV loaded",
+    "Bundled MPV decoded local TS",
+    "Bundled VLC decoded local TS"
+  ],
+  "checks": [
+    "screen",
+    "stream",
+    "media",
+    "players",
+    "branding",
+    "picker",
+    "local-only"
+  ],
+  "verifiedUTC": "2026-12-20T17:54:54.205Z"
+}

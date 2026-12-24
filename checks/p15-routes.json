@@ -1,0 +1,749 @@
+{
+ "counts": {
+  "panel": 85,
+  "gap": 12,
+  "internal": 25
+ },
+ "otherGaps": [
+  "Angular screens cannot add or play online sources. They need these routes or a local gateway. Use the panels.",
+  "No automatic reconnect or custom mpv options in embedded playback.",
+  "Portal catalogs store the first 40 pages per type. Search portal reaches the rest.",
+  "Imported Electron Stalker rows need the portal added again before playback.",
+  "Saved downloads use generated file names.",
+  "TMDB needs an ID from the provider. No title search."
+ ],
+ "rows": [
+  {
+   "name": "hostedCloudflareControl",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Hosted server panel. Optional connector itself never executed."
+  },
+  {
+   "name": "hostedServerControl",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Hosted server panel. Optional connector itself never executed."
+  },
+  {
+   "name": "hostedServerAccessCode",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Hosted server panel. Optional connector itself never executed."
+  },
+  {
+   "name": "hostedDeviceControl",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Hosted server panel. Optional connector itself never executed."
+  },
+  {
+   "name": "onRemoteControlCommand",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Hosted server panel. Optional connector itself never executed."
+  },
+  {
+   "name": "updateRemoteControlStatus",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Hosted server panel. Optional connector itself never executed."
+  },
+  {
+   "name": "getLocalIpAddresses",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Hosted server panel. Optional connector itself never executed."
+  },
+  {
+   "name": "onChannelChange",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Hosted server panel. Optional connector itself never executed."
+  },
+  {
+   "name": "sourceSyncConnection",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Connect to another server. Pair or token, DPAPI storage, manual exchange."
+  },
+  {
+   "name": "sourceSyncSavedConnection",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Connect to another server. Pair or token, DPAPI storage, manual exchange."
+  },
+  {
+   "name": "sourceSyncRequest",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Connect to another server. Pair or token, DPAPI storage, manual exchange."
+  },
+  {
+   "name": "sourceSyncConfigure",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Connect to another server. Pair or token, DPAPI storage, manual exchange."
+  },
+  {
+   "name": "sourceSyncDisconnect",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Connect to another server. Pair or token, DPAPI storage, manual exchange."
+  },
+  {
+   "name": "sourceSyncForget",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Connect to another server. Pair or token, DPAPI storage, manual exchange."
+  },
+  {
+   "name": "sourceSyncLocalSources",
+   "verdict": "panel",
+   "suite": "hosted",
+   "note": "Connect to another server. Pair or token, DPAPI storage, manual exchange."
+  },
+  {
+   "name": "onSourceSyncResume",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No automatic background sync, offline journal or resync after sleep. Exchange is manual."
+  },
+  {
+   "name": "historyLocalRequest",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No automatic background sync, offline journal or resync after sleep. Exchange is manual."
+  },
+  {
+   "name": "favoritesLocalRequest",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No automatic background sync, offline journal or resync after sleep. Exchange is manual."
+  },
+  {
+   "name": "activityLocalRequest",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No automatic background sync, offline journal or resync after sleep. Exchange is manual."
+  },
+  {
+   "name": "onPlaybackPositionUpdate",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "startEmbeddedMpvRecording",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "stopEmbeddedMpvRecording",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "onEmbeddedMpvSessionUpdate",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "createEmbeddedMpvSession",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "loadEmbeddedMpvPlayback",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "setEmbeddedMpvBounds",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "setEmbeddedMpvPaused",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "seekEmbeddedMpv",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "seekEmbeddedMpvBy",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "setEmbeddedMpvVolume",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "setEmbeddedMpvSpeed",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "setEmbeddedMpvVideoFit",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "setEmbeddedMpvAspect",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "disposeEmbeddedMpvSession",
+   "verdict": "panel",
+   "suite": "embedded",
+   "note": "Embedded player controls, recording, relative steps and fit."
+  },
+  {
+   "name": "getEmbeddedMpvSupport",
+   "verdict": "internal",
+   "suite": "embedded",
+   "note": "Native child surface needs no renderer frame bridge or warm-up."
+  },
+  {
+   "name": "prepareEmbeddedMpv",
+   "verdict": "internal",
+   "suite": "embedded",
+   "note": "Native child surface needs no renderer frame bridge or warm-up."
+  },
+  {
+   "name": "attachEmbeddedMpvFrameView",
+   "verdict": "internal",
+   "suite": "embedded",
+   "note": "Native child surface needs no renderer frame bridge or warm-up."
+  },
+  {
+   "name": "detachEmbeddedMpvFrameView",
+   "verdict": "internal",
+   "suite": "embedded",
+   "note": "Native child surface needs no renderer frame bridge or warm-up."
+  },
+  {
+   "name": "craftMedia",
+   "verdict": "panel",
+   "suite": "embedded --captions",
+   "note": "CC panel. The interactive picker is bypassed by the fixture."
+  },
+  {
+   "name": "setEmbeddedMpvAudioTrack",
+   "verdict": "panel",
+   "suite": "embedded --captions",
+   "note": "CC panel. The interactive picker is bypassed by the fixture."
+  },
+  {
+   "name": "setEmbeddedMpvSubtitleTrack",
+   "verdict": "panel",
+   "suite": "embedded --captions",
+   "note": "CC panel. The interactive picker is bypassed by the fixture."
+  },
+  {
+   "name": "addEmbeddedMpvSubtitle",
+   "verdict": "panel",
+   "suite": "embedded --captions",
+   "note": "CC panel. The interactive picker is bypassed by the fixture."
+  },
+  {
+   "name": "setEmbeddedMpvSubtitleDelay",
+   "verdict": "panel",
+   "suite": "embedded --captions",
+   "note": "CC panel. The interactive picker is bypassed by the fixture."
+  },
+  {
+   "name": "setEmbeddedMpvSubtitleStyle",
+   "verdict": "panel",
+   "suite": "embedded --captions",
+   "note": "CC panel. The interactive picker is bypassed by the fixture."
+  },
+  {
+   "name": "selectEmbeddedMpvSubtitleFile",
+   "verdict": "panel",
+   "suite": "embedded --captions",
+   "note": "CC panel. The interactive picker is bypassed by the fixture."
+  },
+  {
+   "name": "getEmbeddedMpvDefaultRecordingFolder",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library Files view. The folder dialog is bypassed by the fixture."
+  },
+  {
+   "name": "selectEmbeddedMpvRecordingFolder",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library Files view. The folder dialog is bypassed by the fixture."
+  },
+  {
+   "name": "downloadsGetDefaultFolder",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library Files view. The folder dialog is bypassed by the fixture."
+  },
+  {
+   "name": "downloadsSelectFolder",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library Files view. The folder dialog is bypassed by the fixture."
+  },
+  {
+   "name": "downloadsClearCompleted",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library Files view. The folder dialog is bypassed by the fixture."
+  },
+  {
+   "name": "downloadsUpdateMetadata",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library Files view. The folder dialog is bypassed by the fixture."
+  },
+  {
+   "name": "getEpgMapping",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "getEpgMappingsBatch",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "setEpgMapping",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "deleteEpgMapping",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "xtreamStartupRefreshVersion",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "getEpgChannelMetadata",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "getEpgChannels",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "searchEpgChannels",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "openEpgFileDialog",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "clearEpgData",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "reconcileEpgSources",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "probeStreamUrl",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "setUserAgent",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbCreatePlaylist",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbGetPlaylist",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbUpsertAppPlaylist",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbUpsertAppPlaylists",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbGetAppPlaylists",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbGetAppPlaylistMetas",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbGetAppPlaylist",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbUpdatePlaylist",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbDeletePlaylist",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbDeleteAllPlaylists",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbSetPlaylistServerTimezone",
+   "verdict": "panel",
+   "suite": "sources",
+   "note": "Playlists and guide panel."
+  },
+  {
+   "name": "dbMutateM3uFavorites",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbTouchM3uHistory",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbGetAppPlaylistFavoriteChannels",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbIsFavorite",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbClearPlaylistRecentItems",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbSetTmdbMetadata",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbGetVodSourcePin",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbGetSeriesPlaybackPositions",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "setParentalLockState",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbGetCategories",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbGetAllCategories",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbUpdateCategoryVisibility",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbSetCategoryLocks",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbGetContent",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbSetContentMetadataIfMissing",
+   "verdict": "panel",
+   "suite": "catalog",
+   "note": "Library favorites, history, pins, progress, details, groups and locks."
+  },
+  {
+   "name": "dbMigrateAppPlaylists",
+   "verdict": "panel",
+   "suite": "profile",
+   "note": "Profile import, storage and rollback."
+  },
+  {
+   "name": "dbRecoverLegacyPlaylists",
+   "verdict": "panel",
+   "suite": "profile",
+   "note": "Profile import, storage and rollback."
+  },
+  {
+   "name": "updateSettings",
+   "verdict": "panel",
+   "suite": "profile",
+   "note": "Profile import, storage and rollback."
+  },
+  {
+   "name": "dbHasCategories",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbSaveCategories",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbHasContent",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbSaveContent",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbCancelOperation",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "onDbOperationEvent",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "onDbSaveContentProgress",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "removeDbSaveContentProgress",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbDeleteXtreamContent",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbClearXtreamImportCache",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbGetContentByXtreamId",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbCheckXtreamCatalogConnection",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbRestoreXtreamUserData",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbRestoreXtreamFavorites",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbDeferXtreamLiveHistory",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "compactM3uFavoritesEnabled",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "compactM3uHistoryEnabled",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbClearVodSourcePinsForPlaylist",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "resetHostConnectivityGuard",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "getEpgProgramCoverage",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "onPlayerError",
+   "verdict": "internal",
+   "suite": "sources",
+   "note": "Atomic snapshots replace row writes, import caches and progress events."
+  },
+  {
+   "name": "dbGetFavoritesForBackup",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No import or export of the Electron JSON backup. Whole-profile backup is command line only."
+  },
+  {
+   "name": "dbGetAllPlaybackPositions",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No import or export of the Electron JSON backup. Whole-profile backup is command line only."
+  },
+  {
+   "name": "dbReplaceAllPlaybackPositions",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No import or export of the Electron JSON backup. Whole-profile backup is command line only."
+  },
+  {
+   "name": "dbListVodSourcePins",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No import or export of the Electron JSON backup. Whole-profile backup is command line only."
+  },
+  {
+   "name": "dbReplaceVodSourcePins",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No import or export of the Electron JSON backup. Whole-profile backup is command line only."
+  },
+  {
+   "name": "updatePlaylistFromFilePath",
+   "verdict": "gap",
+   "suite": "",
+   "note": "Local playlists must be selected again. No automatic update from a file path."
+  },
+  {
+   "name": "setEpgEnabled",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No single switch for all guides. Automatic refresh is set per guide."
+  },
+  {
+   "name": "onPortalDebugEvent",
+   "verdict": "gap",
+   "suite": "",
+   "note": "No portal debug event view."
+  }
+ ]
+}

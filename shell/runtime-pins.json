@@ -1,0 +1,30 @@
+{
+  "MPV": [
+    4,
+    "2266aee37198a3dd3fee422c1ac93d9f9f87f7ac23f8bb940eb1e68d08e47dca"
+  ],
+  "VLC": [
+    575,
+    "d31083462ac713cf2a1263ee0f2cb418a38b57f6d59086738c5592dbb3f8128c"
+  ],
+  "Hosted": [
+    52,
+    "15e5dd8a38f084a6da0467b911fa31739cc39a8da36adb6edb4d49ccbb785996"
+  ],
+  "FFmpeg": [
+    3,
+    "697279e5de4683c211bd0c2416e829eac82eb1c20844675e524ac39140e9fa3e"
+  ],
+  "Embedded": [
+    1,
+    "90dd5bd4a223893bfb1ce22bb7869251d8659c67eb4d5ac030d257622a0ecdd0"
+  ],
+  "import-runtime": [
+    75,
+    "c9ae19aa0ff1ecfbc37943cb67eb3d844eb94dccc095d84349eb4de8e5568e90"
+  ],
+  "import-compact": [
+    21,
+    "cf07bff5473bcbd4a859358718acd676d3623b5b3ae7d6594b326400d50ad94a"
+  ]
+}
