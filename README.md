@@ -2,7 +2,7 @@
   <img src="docs/images/icon.png" width="128" height="128" alt="IPTVCraft icon: an engraved peacock on a teal tile">
 </p>
 
-<h1 align="center">IPTVCraft</h1>
+<h1 align="center">IPTVCraft: free IPTV player for Windows 10 and 11</h1>
 
 <p align="center">
   <b>A light, fast IPTV player for Windows that also streams to the other screens in your home.</b><br>
