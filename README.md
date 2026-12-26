@@ -5,9 +5,9 @@
 <h1 align="center">IPTVCraft: free IPTV player for Windows 10 and 11</h1>
 
 <p align="center">
-  <b>A light, fast IPTV player for Windows that also streams to the other screens in your home.</b><br>
-  Bring your own M3U playlist, Xtream Codes account or Stalker portal. Watch on the PC,<br>
-  or open your library in the browser of a phone, tablet or TV.
+  <b>A light, fast IPTV player for M3U playlists, Xtream Codes and Stalker portals.</b><br>
+  Live TV with an EPG guide, films, series, recording and downloads. Watch on your PC,<br>
+  or in the browser of your phone, tablet or TV.
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   <a href="https://github.com/supa019/iptvcraft/releases/latest"><b>Download</b></a> ·
   <a href="#is-it-for-you">Is it for you?</a> ·
   <a href="#features">Features</a> ·
-  <a href="#why-an-app-and-not-just-a-server">Why an app?</a> ·
+  <a href="#compared-with-other-iptv-players">Comparison</a> ·
   <a href="#watch-on-your-other-devices">Other devices</a> ·
   <a href="#light-and-fast">Speed</a> ·
   <a href="#questions">Questions</a> ·
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/movies.webp" width="100%" alt="Movies page of IPTVCraft with categories on the left and posters with ratings and progress bars">
+  <img src="docs/images/movies.webp" width="100%" alt="IPTVCraft, an IPTV player for Windows: movies page with categories on the left and posters with ratings and progress bars">
   <br>
   <sub>All pictures on this page show invented demo content.</sub>
 </p>
@@ -65,7 +65,7 @@
 - want a server that runs all day on a NAS or in Docker
 - are looking for channels. None are included
 
-## Download
+## Download IPTVCraft for Windows
 
 Get the latest version from [Releases](https://github.com/supa019/iptvcraft/releases/latest).
 
@@ -95,7 +95,7 @@ and most Windows 10 PCs.
 - **Sources:** M3U and M3U8 playlists (address, file or pasted text), Xtream Codes, Stalker / Ministra portals
 - **Live TV and radio:** channel groups, channel numbers, search and favorites
 - **Films and series:** posters, seasons, episodes, watched marks and automatic next episode
-- **Programme guide:** timeline for one channel or a full grid for many, from XMLTV or your provider
+- **TV guide (EPG):** timeline for one channel or a full grid for many, from XMLTV or your provider
 - **Carry on watching:** history and resume positions for films and episodes
 - **Subtitles and audio tracks:** choose a track, load your own subtitle file, change size, colour and timing
 - **Your look:** light, dark, black OLED and high contrast themes, accent colours and 21 languages
@@ -103,11 +103,11 @@ and most Windows 10 PCs.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/images/guide.webp" width="100%" alt="Programme guide with ten channels and a line at the current time"><br>
-      <sub><b>Guide:</b> every channel in one grid, with programme search.</sub>
+      <img src="docs/images/guide.webp" width="100%" alt="EPG TV guide in IPTVCraft with ten channels and a line at the current time"><br>
+      <sub><b>TV guide (EPG):</b> every channel in one grid, with programme search.</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/images/live.webp" width="100%" alt="Live TV with a channel list, the running programme of each channel and the player"><br>
+      <img src="docs/images/live.webp" width="100%" alt="Live IPTV channels on Windows with a channel list, the running programme of each channel and the player"><br>
       <sub><b>Live TV:</b> see what is on before you switch.</sub>
     </td>
   </tr>
@@ -150,6 +150,36 @@ and most Windows 10 PCs.
 - **Conversion for browsers:** formats that a browser cannot play are converted on the PC while you watch
 - **Self-check:** the app verifies its own player and server files when it starts
 
+## Compared with other IPTV players
+
+Other good players exist, and one of them may suit you better. This is what their own pages say, read on
+**26 December 2026**. "–" means it was not found there, not that it is missing.
+
+| | IPTVCraft | [IPTVnator][iptvnator] | [MyIPTV Player][myiptv] |
+| --- | --- | --- | --- |
+| **Price** | Free | Free | Free, offers in-app purchases |
+| **Runs on** | Windows 10 and 11 | Windows, macOS, Linux, browser, experimental TV apps | Windows |
+| **M3U and Xtream Codes** | ✅ | ✅ | ✅ |
+| **Stalker / Ministra portals** | ✅ | ✅ | – |
+| **TV guide (EPG)** | ✅ | ✅ | ✅ |
+| **Catch-up TV** | ✅ | ✅ | ✅ Xtream |
+| **Film and series downloads** | ✅ | ✅ | ✅ |
+| **Record live TV** | ✅ | – | "Streaming channels can be saved" |
+| **Two streams side by side** | ✅ | – | – |
+| **Playback on the PC** | Built-in MPV | Web players, external MPV or VLC, built-in MPV (experimental) | VLC library or Windows media player |
+| **Watch in a phone or TV browser** | ✅ From your PC | ✅ From your PC or Docker | – |
+| **Runs all day without a PC app** | ❌ | ✅ Docker | – |
+| **Automatic updates** | ❌ | ✅ | – |
+
+Choose **IPTVCraft** for a small Windows app with recording and sharing in one place. Choose **IPTVnator** for
+macOS, Linux or a Docker server. Parts of IPTVCraft are based on IPTVnator, see [License](#license).
+
+<sub>IPTVCraft is not affiliated with these projects, and their names belong to their owners. Is something wrong
+or out of date? Please open an issue and it will be corrected.</sub>
+
+[iptvnator]: https://github.com/4gray/iptvnator
+[myiptv]: https://apps.microsoft.com/detail/9pjj2nmbf0tr
+
 ## Why an app and not just a server?
 
 A web server can only send video to a browser, and a browser plays only some formats. An app on your
@@ -185,8 +215,8 @@ internet. HTTPS works with your own certificate.
 
 <table>
   <tr>
-    <td width="72%" valign="top"><img src="docs/images/tablet-home.webp" width="100%" alt="Start page on a tablet with Continue watching"></td>
-    <td width="28%" valign="top"><img src="docs/images/phone-movies.webp" width="100%" alt="Movies page on a phone"></td>
+    <td width="72%" valign="top"><img src="docs/images/tablet-home.webp" width="100%" alt="IPTV library in a tablet browser with Continue watching"></td>
+    <td width="28%" valign="top"><img src="docs/images/phone-movies.webp" width="100%" alt="IPTV movie library in a phone browser"></td>
   </tr>
 </table>
 
@@ -194,15 +224,8 @@ internet. HTTPS works with your own certificate.
 
 ## Light and fast
 
-The first versions of this project used Electron and Node.js. Everything behind the screens was then
-rewritten in Rust, and the difference is easy to see:
-
-| | First version (Electron) | Now (Rust) |
-| --- | --- | --- |
-| Portable ZIP | 426 MB | 92 MB |
-| Extracted | 1,100 MB | 231 MB |
-
-*The first version also contained VLC. IPTVCraft now uses the VLC you have installed.*
+Everything behind the screens is written in Rust, and the window uses the WebView2 engine that Windows already
+has. The portable ZIP is 92 MB, down from 426 MB for the first version, which used Electron.
 
 | Measured | Result |
 | --- | --- |
@@ -216,18 +239,7 @@ rewritten in Rust, and the difference is easy to see:
 *Measured on one development PC with a local test library. Your provider and your PC change the
 numbers.*
 
-**What it is built with, and why**
-
-| Part | Technology | Reason |
-| --- | --- | --- |
-| App, library, guide, downloads, server | **Rust** | Small and quick, and needs no separate runtime |
-| Window | **Tauri 2** with **WebView2** | Uses the browser engine Windows already has, so none is shipped |
-| Database, network, encryption | **Windows** itself (SQLite, WinHTTP, Schannel) | Nothing extra to download |
-| Screens | **Angular** and TypeScript | One interface for the PC and for the browser |
-| Playback | **MPV** (libmpv) | Plays nearly every format, with hardware decoding |
-| Conversion for browsers | **FFmpeg** | Runs only while a device needs it |
-
-The app itself is one 17 MB file. Nearly all the rest is MPV and FFmpeg.
+[What it is built with, and why](docs/BUILDING.md#what-it-is-built-with-and-why)
 
 ## Privacy and safety
 
@@ -263,6 +275,33 @@ Version 0.0.1 is an early release of a personal, non-commercial hobby project.
 **Ideas for later, without a date:** an Android app that connects to your PC, Linux, macOS.
 
 ## Questions
+
+<details>
+<summary><b>How do I play an M3U playlist on Windows?</b></summary>
+
+Open IPTVCraft, choose **Add source** and enter the address of the M3U or M3U8 playlist. You can also choose a
+file or paste the text. Your channels appear when the import is done.
+</details>
+
+<details>
+<summary><b>How do I use an Xtream Codes login on a PC?</b></summary>
+
+Choose **Add source**, then Xtream, and enter the server address, user name and password from your provider.
+Live TV, films and series are imported together.
+</details>
+
+<details>
+<summary><b>Can I watch IPTV from my PC on my phone or TV?</b></summary>
+
+Yes. Turn on **Share on home network** and open the link in the browser of the other device. The PC must stay on.
+See [Watch on your other devices](#watch-on-your-other-devices).
+</details>
+
+<details>
+<summary><b>Is IPTVCraft free?</b></summary>
+
+Yes. There are no ads, subscriptions or paid features.
+</details>
 
 <details>
 <summary><b>Does it include channels?</b></summary>

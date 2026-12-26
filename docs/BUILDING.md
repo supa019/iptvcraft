@@ -15,6 +15,19 @@
 | `backend` | The former Node.js backend. Not shipped, only the reference for `checks/compare.cjs` |
 | `probe` | A small test of the build tools |
 
+## What it is built with, and why
+
+| Part | Technology | Reason |
+| --- | --- | --- |
+| App, library, guide, downloads, server | **Rust** | Small and quick, and needs no separate runtime |
+| Window | **Tauri 2** with **WebView2** | Uses the browser engine Windows already has, so none is shipped |
+| Database, network, encryption | **Windows** itself (SQLite, WinHTTP, Schannel) | Nothing extra to download |
+| Screens | **Angular** and TypeScript | One interface for the PC and for the browser |
+| Playback | **MPV** (libmpv) | Plays nearly every format, with hardware decoding |
+| Conversion for browsers | **FFmpeg** | Runs only while a device needs it |
+
+The app itself is one 17 MB file. Nearly all the rest is MPV and FFmpeg.
+
 ## Can I build it myself?
 
 **Not completely from this repository yet.** The screens are not compiled here. The build takes the
