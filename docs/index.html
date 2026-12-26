@@ -39,7 +39,7 @@
 <style>
 :root { color-scheme: dark; --ink: #08211f; --deep: #051716; --line: #1d423e; --text: #e9f3ef; --soft: #a3bfb8; --teal: #35d0b4; --amber: #f2b25c; }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
 body { margin: 0; background: var(--ink); color: var(--text); font: 18px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
 .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
 h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.12; text-wrap: balance; margin: 0; }
@@ -51,13 +51,21 @@ a { color: var(--teal); text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
 img { display: block; max-width: 100%; height: auto; }
 .shot { border-radius: 10px; border: 1px solid var(--line); width: 100%; }
-header { display: flex; align-items: center; gap: 12px 28px; flex-wrap: wrap; padding-block: 22px; }
-.brand { display: flex; align-items: center; gap: 12px; margin-right: auto; color: var(--text); font-size: 20px; font-weight: 600; text-decoration: none; }
-.brand img { border-radius: 9px; }
-header nav { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 16px; }
-header nav a { color: var(--soft); text-decoration: none; }
-header nav a:hover { color: var(--text); text-decoration: underline; }
-.hero { padding: 58px 0 0; }
+body { padding-top: 96px; }
+header { position: fixed; inset: 0 0 auto; z-index: 50; padding-block: 12px; border-bottom: 1px solid var(--line);
+  background: #08211fd9; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); transition: padding .3s, background-color .3s, border-color .3s; }
+header.clear { padding-block: 24px; background: #08211f00; border-color: #1d423e00; -webkit-backdrop-filter: none; backdrop-filter: none; }
+header .wrap { width: min(1500px, 100% - 40px); display: flex; align-items: center; gap: 28px; }
+.brand { display: flex; align-items: center; gap: 12px; margin-right: auto; color: var(--text); font-size: 19px; font-weight: 600; text-decoration: none; }
+.brand img { border-radius: 50%; }
+header nav { display: flex; align-items: center; gap: 28px; }
+header nav a { color: var(--soft); font-size: 12px; font-weight: 500; letter-spacing: .15em; text-transform: uppercase; text-decoration: none; padding-block: 8px; transition: color .2s, background-color .2s, border-color .2s; }
+header nav a:hover { color: var(--teal); }
+header nav .pill { color: var(--text); font-size: 11.5px; font-weight: 600; letter-spacing: .06em; padding: 7px 17px; border: 1px solid #2f5a54; border-radius: 99px; }
+header nav .pill:hover { background: var(--text); border-color: var(--text); color: var(--ink); }
+header nav .first { margin-left: 2px; position: relative; } header nav .first::before { content: ""; position: absolute; left: -17px; top: 8px; bottom: 8px; width: 1px; background: #2f5a54; }
+header nav .pill + .pill { margin-left: -14px; }
+.hero { padding: 52px 0 0; }
 .hero p { font-size: clamp(19px, 2vw, 22px); color: var(--soft); margin: 24px 0 32px; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
 .button { display: inline-block; background: var(--teal); color: #04201c; font-weight: 650; padding: 14px 26px; border-radius: 8px; text-decoration: none; }
@@ -101,13 +109,14 @@ html.custom-cursor, html.custom-cursor * { cursor: none !important; }
 .cursor.ring { width: 32px; height: 32px; border: 1px solid #fff9; }
 @media print { .cursor { display: none; } }
 @media (max-width: 800px) {
-  header nav { width: 100%; }
+  header .text-link, header nav .first::before { display: none; } body { padding-top: 78px; } header.clear { padding-block: 16px; }
   .hero { padding-top: 30px; } section { padding-top: 76px; } .home { margin-top: 76px; padding: 60px 0; }
   .sources, .pair, .pair:nth-of-type(even) { grid-template-columns: 1fr; }
   .pair { gap: 22px; } .pair:nth-of-type(even) figure { order: 0; }
   .sources div, .sources div + div { border-left: 0; padding: 20px 0; border-bottom: 1px solid var(--line); }
   .also { columns: 1; } .screens { gap: 12px; }
 }
+@media (max-width: 420px) { header .pill + .pill { display: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 /* Calm motion that follows the scroll. Browsers without support, and people who prefer less motion, get the still page. */
 @supports (animation-timeline: view()) {
@@ -130,13 +139,13 @@ html.custom-cursor, html.custom-cursor * { cursor: none !important; }
 @keyframes handoff { from { opacity: 0; transform: translateX(-78%) scale(.9); } to { opacity: 1; transform: none; } }
 </style>
 </head>
-<body>
-<header class="wrap">
-  <a class="brand" href="#top"><img src="images/icon.png" width="42" height="42" alt="">IPTVCraft</a>
-  <nav aria-label="Main"><a href="#features">Features</a><a href="#download">Download</a><a href="#questions">Questions</a><a href="https://github.com/supa019/iptvcraft">GitHub</a></nav>
-</header>
+<body id="top">
+<header><div class="wrap">
+  <a class="brand" href="#top"><img src="images/icon.png" width="40" height="40" alt="">IPTVCraft</a>
+  <nav aria-label="Main"><a class="text-link" href="#features">Features</a><a class="text-link" href="#devices">Devices</a><a class="text-link" href="#questions">Questions</a><a class="pill first" href="#download">Download</a><a class="pill" href="https://github.com/supa019/iptvcraft">GitHub</a></nav>
+</div></header>
 
-<main id="top">
+<main>
 <div class="wrap hero">
   <h1>A free IPTV player for Windows</h1>
   <p>Bring your own M3U playlist, Xtream Codes login or Stalker portal. Watch live TV, films and series on your PC, or in the browser of your phone, tablet or TV.</p>
@@ -181,7 +190,7 @@ html.custom-cursor, html.custom-cursor * { cursor: none !important; }
   </ul>
 </div></section>
 
-<div class="home"><div class="wrap">
+<div class="home" id="devices"><div class="wrap">
   <h2>Start on the PC, continue on the sofa</h2>
   <p class="text">Your PC can share the library with other screens at home. They only need a browser.</p>
   <ol class="steps">
@@ -237,6 +246,11 @@ html.custom-cursor, html.custom-cursor * { cursor: none !important; }
 <div class="cursor dot" aria-hidden="true"></div>
 <div class="cursor ring" aria-hidden="true"></div>
 <script>
+{
+  // The header is see-through at the top of the page and gets its background once you scroll.
+  const header = document.querySelector('header'), clear = () => header.classList.toggle('clear', scrollY < 12);
+  addEventListener('scroll', clear, { passive: true }); clear();
+}
 {
   const root = document.documentElement, dot = document.querySelector('.cursor.dot'), ring = document.querySelector('.cursor.ring');
   let x = 0, y = 0, rx = 0, ry = 0, s = 1, ts = 1, raf = 0, shown = false, last = 0;
