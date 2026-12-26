@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPTVCraft: Free IPTV Player for Windows (M3U, Xtream, Stalker)</title>
+<meta name="description" content="Free IPTV player for Windows 10 and 11. Play M3U playlists, Xtream Codes and Stalker portals with an EPG TV guide, recording and downloads. No channels included.">
+<link rel="canonical" href="https://supa019.github.io/iptvcraft/">
+<link rel="icon" type="image/png" href="images/icon.png">
+<meta name="theme-color" content="#08211f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IPTVCraft">
+<meta property="og:title" content="IPTVCraft: free IPTV player for Windows">
+<meta property="og:description" content="Your M3U, Xtream Codes or Stalker source in one light, fast app. Watch on the PC or in the browser of a phone, tablet or TV.">
+<meta property="og:url" content="https://supa019.github.io/iptvcraft/">
+<meta property="og:image" content="https://supa019.github.io/iptvcraft/images/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IPTVCraft, a free IPTV player for Windows, showing a movie library">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "IPTVCraft",
+  "description": "Free IPTV player for Windows that plays M3U playlists, Xtream Codes and Stalker portals. No channels included.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "softwareVersion": "0.0.1",
+  "url": "https://supa019.github.io/iptvcraft/",
+  "downloadUrl": "https://github.com/supa019/iptvcraft/releases/latest",
+  "image": "https://supa019.github.io/iptvcraft/images/icon.png",
+  "screenshot": "https://supa019.github.io/iptvcraft/images/movies.webp",
+  "license": "https://github.com/supa019/iptvcraft/blob/main/LICENSE",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<style>
+:root { color-scheme: dark; --ink: #08211f; --deep: #051716; --line: #1d423e; --text: #e9f3ef; --soft: #a3bfb8; --teal: #35d0b4; --amber: #f2b25c; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { margin: 0; background: var(--ink); color: var(--text); font: 18px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+.wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.12; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(42px, 6.6vw, 78px); letter-spacing: -.02em; }
+h2 { font-size: clamp(31px, 4.2vw, 48px); letter-spacing: -.012em; }
+h3 { font-size: 25px; }
+p { margin: 0; max-width: 62ch; }
+a { color: var(--teal); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
+img { display: block; max-width: 100%; height: auto; }
+.shot { border-radius: 10px; border: 1px solid var(--line); width: 100%; }
+header { display: flex; align-items: center; gap: 12px 28px; flex-wrap: wrap; padding-block: 22px; }
+.brand { display: flex; align-items: center; gap: 12px; margin-right: auto; color: var(--text); font-size: 20px; font-weight: 600; text-decoration: none; }
+.brand img { border-radius: 9px; }
+header nav { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 16px; }
+header nav a { color: var(--soft); text-decoration: none; }
+header nav a:hover { color: var(--text); text-decoration: underline; }
+.hero { padding: 58px 0 0; }
+.hero p { font-size: clamp(19px, 2vw, 22px); color: var(--soft); margin: 24px 0 32px; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
+.button { display: inline-block; background: var(--teal); color: #04201c; font-weight: 650; padding: 14px 26px; border-radius: 8px; text-decoration: none; }
+.button:hover { background: #5fe0c8; }
+.hero small { display: block; color: var(--soft); font-size: 15px; margin: 16px 0 48px; }
+.notice { border-left: 3px solid var(--amber); padding: 4px 0 4px 20px; margin: 44px 0 0; }
+section { padding-top: 104px; }
+section > .wrap > p { color: var(--soft); margin-top: 16px; }
+.sources { display: grid; grid-template-columns: repeat(3, 1fr); margin: 40px 0 0; border-top: 1px solid var(--line); }
+.sources div { padding: 24px 28px 0 0; }
+.sources div + div { border-left: 1px solid var(--line); padding-left: 28px; }
+.sources dt { font-size: 21px; font-weight: 600; line-height: 1.3; }
+.sources dd, .text { color: var(--soft); margin: 8px 0 0; }
+.pair { display: grid; grid-template-columns: 1.65fr 1fr; gap: 48px; align-items: center; margin-top: 56px; }
+.pair:nth-of-type(even) { grid-template-columns: 1fr 1.65fr; }
+.pair:nth-of-type(even) figure { order: 2; }
+figure { margin: 0; }
+.home { background: var(--deep); margin-top: 104px; padding: 84px 0; }
+.screens { display: grid; grid-template-columns: 2.62fr 1fr; gap: 22px; margin-top: 44px; align-items: start; }
+.steps { padding-left: 1.3em; margin: 26px 0 0; } .steps li { padding-left: 6px; margin-top: 8px; }
+.also { columns: 2; column-gap: 48px; padding: 0; margin: 34px 0 0; list-style: none; }
+.also li { break-inside: avoid; padding: 13px 0; border-bottom: 1px solid var(--line); color: var(--soft); }
+.also b { color: var(--text); font-weight: 600; }
+table { border-collapse: collapse; width: 100%; margin-top: 32px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 13px 16px 13px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td { color: var(--soft); } th { font-weight: 600; }
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; padding: 18px 0; font-size: 20px; } summary:hover { color: var(--teal); }
+details p { color: var(--soft); padding-bottom: 20px; }
+.faq { margin-top: 28px; }
+.note { font-size: 16px; }
+footer { margin-top: 110px; border-top: 1px solid var(--line); padding: 34px 0 48px; color: var(--soft); font-size: 15px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; }
+@media (max-width: 800px) {
+  header nav { width: 100%; }
+  .hero { padding-top: 30px; } section { padding-top: 76px; } .home { margin-top: 76px; padding: 60px 0; }
+  .sources, .pair, .pair:nth-of-type(even) { grid-template-columns: 1fr; }
+  .pair { gap: 22px; } .pair:nth-of-type(even) figure { order: 0; }
+  .sources div, .sources div + div { border-left: 0; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .also { columns: 1; } .screens { gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#top"><img src="images/icon.png" width="42" height="42" alt="">IPTVCraft</a>
+  <nav aria-label="Main"><a href="#features">Features</a><a href="#download">Download</a><a href="#questions">Questions</a><a href="https://github.com/supa019/iptvcraft">GitHub</a></nav>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+  <h1>A free IPTV player for Windows</h1>
+  <p>Bring your own M3U playlist, Xtream Codes login or Stalker portal. Watch live TV, films and series on your PC, or in the browser of your phone, tablet or TV.</p>
+  <div class="actions">
+    <a class="button" href="https://github.com/supa019/iptvcraft/releases/latest">Download for Windows</a>
+    <a href="https://github.com/supa019/iptvcraft">See the code on GitHub</a>
+  </div>
+  <small>Windows 10 or 11, 64-bit. 71 MB. No account, ads or tracking.</small>
+  <img class="shot" src="images/movies.webp" width="1583" height="950" alt="IPTVCraft on Windows with movie categories, posters, ratings and progress bars" fetchpriority="high">
+  <p class="notice note"><b>No channels are included.</b> IPTVCraft is only a player. Add only sources that you are allowed to use. The pictures on this page show invented content.</p>
+</div>
+
+<section id="features"><div class="wrap">
+  <h2>Your sources in one library</h2>
+  <p>Add one or several, and search all of them at once.</p>
+  <dl class="sources">
+    <div><dt>M3U and M3U8</dt><dd>From a web address, a file or pasted text.</dd></div>
+    <div><dt>Xtream Codes</dt><dd>Live TV, films and series from your provider's login.</dd></div>
+    <div><dt>Stalker / Ministra</dt><dd>Connect to your provider's portal.</dd></div>
+  </dl>
+
+  <div class="pair">
+    <figure><img class="shot" src="images/guide.webp" width="1582" height="950" loading="lazy" alt="EPG TV guide with ten channels and a line at the current time"></figure>
+    <div><h3>A TV guide for every channel</h3><p class="text">See the EPG as one full grid or a timeline for a single channel, from XMLTV or your provider. Watch earlier programmes if your provider offers catch-up.</p></div>
+  </div>
+  <div class="pair">
+    <figure><img class="shot" src="images/live.webp" width="1582" height="950" loading="lazy" alt="Live TV channel list with running programmes beside the player"></figure>
+    <div><h3>Record live TV</h3><p class="text">Check what is on before you switch, record to a folder you choose, or open a second stream beside the first.</p></div>
+  </div>
+  <div class="pair">
+    <figure><img class="shot" src="images/details.webp" width="1583" height="950" loading="lazy" alt="Film page with plot, cast, Continue and download buttons"></figure>
+    <div><h3>Films and series, online or offline</h3><p class="text">Continue where you stopped. Download a film, an episode or a whole season and watch it later.</p></div>
+  </div>
+
+  <ul class="also">
+    <li><b>Built-in MPV player</b> that plays most formats</li>
+    <li><b>Subtitles and audio tracks</b> with your own files</li>
+    <li><b>Family profiles</b>, with a PIN for categories</li>
+    <li><b>Connection guard</b> for accounts with few streams</li>
+    <li><b>Backup and restore</b> of sources and history</li>
+    <li><b>21 languages</b>, light, dark and OLED themes</li>
+  </ul>
+</div></section>
+
+<div class="home"><div class="wrap">
+  <h2>Start on the PC, continue on the sofa</h2>
+  <p class="text">Your PC can share the library with other screens at home. They only need a browser.</p>
+  <ol class="steps">
+    <li>Turn on <b>Share on home network</b> in the settings.</li>
+    <li>Scan the code with your phone or tablet, or open the link on your TV.</li>
+    <li>Approve the device on the PC and press play.</li>
+  </ol>
+  <div class="screens">
+    <img class="shot" src="images/tablet-home.webp" width="1180" height="820" loading="lazy" alt="IPTVCraft library in a tablet browser with Continue watching">
+    <img class="shot" src="images/phone-movies.webp" width="590" height="1279" loading="lazy" alt="IPTVCraft movie library in a phone browser">
+  </div>
+  <p class="text note">Sharing is off until you start it, and works while the PC is on.</p>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Quick, even with a huge library</h2>
+  <table>
+    <tr><th scope="row">Main screen ready</th><td>0.5 seconds</td></tr>
+    <tr><th scope="row">Movies page with 67,000 films</th><td>0.8 seconds</td></tr>
+    <tr><th scope="row">First import of 100,000 titles</th><td>9 seconds</td></tr>
+  </table>
+  <p class="note">Measured on one PC with a local test library. Your PC and provider change the numbers.</p>
+</div></section>
+
+<section id="download"><div class="wrap">
+  <h2>Download IPTVCraft</h2>
+  <p>Both versions are free and need 64-bit Windows 10 or 11.</p>
+  <table>
+    <tr><th scope="row">Installer</th><td>71 MB. Adds a Start menu entry and needs no administrator rights.</td></tr>
+    <tr><th scope="row">Portable ZIP</th><td>92 MB. Extract it to a folder and open IPTVCraft.exe.</td></tr>
+  </table>
+  <div class="actions" style="margin-top:30px"><a class="button" href="https://github.com/supa019/iptvcraft/releases/latest">Go to the latest version</a></div>
+  <p class="note">This is an early release, tested on Windows 11 but not yet on Windows 10. The files are not signed, so Windows may show "Windows protected your PC". Compare your download with SHA256SUMS.txt, then choose More info and Run anyway.</p>
+</div></section>
+
+<section id="questions"><div class="wrap">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>How do I play an M3U playlist on Windows?</summary><p>Open IPTVCraft, choose Add source and enter the address of the M3U or M3U8 playlist. You can also choose a file or paste the text.</p></details>
+    <details><summary>How do I use an Xtream Codes login on a PC?</summary><p>Choose Add source, then Xtream, and enter the server address, user name and password from your provider.</p></details>
+    <details><summary>Does IPTVCraft include channels?</summary><p>No. You need your own playlist or account, and you should only use sources you are allowed to use.</p></details>
+    <details><summary>Can I watch on my phone or TV?</summary><p>Yes, in the browser of the other device while your PC is on. There is no separate phone or TV app.</p></details>
+    <details><summary>Is it really free?</summary><p>Yes. There are no ads, subscriptions or paid features. If you enjoy it, you can <a href="https://ko-fi.com/supa019">tip a coffee</a>.</p></details>
+    <details><summary>How does it compare with other IPTV players?</summary><p>The project page has a <a href="https://github.com/supa019/iptvcraft#compared-with-other-iptv-players">comparison with IPTVnator and MyIPTV Player</a>.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer"><a href="https://github.com/supa019/iptvcraft">Source code</a><a href="https://github.com/supa019/iptvcraft/releases">All versions</a><a href="https://github.com/supa019/iptvcraft/issues">Report a problem</a><a href="https://ko-fi.com/supa019">Tip a coffee</a></nav>
+  <p>MIT License. Based in part on <a href="https://github.com/4gray/iptvnator">IPTVnator</a>. IPTVCraft is an independent project and is not affiliated with or endorsed by it. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+</div></footer>
+</body>
+</html>
