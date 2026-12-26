@@ -19,6 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/supa019/iptvcraft/releases/latest"><b>Download</b></a> ·
+  <a href="https://supa019.github.io/iptvcraft/">Website</a> ·
   <a href="#is-it-for-you">Is it for you?</a> ·
   <a href="#features">Features</a> ·
   <a href="#compared-with-other-iptv-players">Comparison</a> ·
