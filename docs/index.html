@@ -94,6 +94,12 @@ details p { color: var(--soft); padding-bottom: 20px; }
 .note { font-size: 16px; }
 footer { margin-top: 110px; border-top: 1px solid var(--line); padding: 34px 0 48px; color: var(--soft); font-size: 15px; }
 footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px; }
+/* The custom cursor replaces the system one everywhere, for mouse users only. */
+html.custom-cursor, html.custom-cursor * { cursor: none !important; }
+.cursor { position: fixed; top: 0; left: 0; z-index: 9999; border-radius: 50%; pointer-events: none; opacity: 0; mix-blend-mode: difference; }
+.cursor.dot { width: 8px; height: 8px; background: #fff; }
+.cursor.ring { width: 32px; height: 32px; border: 1px solid #fff9; }
+@media print { .cursor { display: none; } }
 @media (max-width: 800px) {
   header nav { width: 100%; }
   .hero { padding-top: 30px; } section { padding-top: 76px; } .home { margin-top: 76px; padding: 60px 0; }
@@ -228,5 +234,33 @@ footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 16px;
   <nav aria-label="Footer"><a href="https://github.com/supa019/iptvcraft">Source code</a><a href="https://github.com/supa019/iptvcraft/releases">All versions</a><a href="https://github.com/supa019/iptvcraft/issues">Report a problem</a><a href="https://ko-fi.com/supa019">Tip a coffee</a></nav>
   <p>MIT License. Based in part on <a href="https://github.com/4gray/iptvnator">IPTVnator</a>. IPTVCraft is an independent project and is not affiliated with or endorsed by it. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
 </div></footer>
+<div class="cursor dot" aria-hidden="true"></div>
+<div class="cursor ring" aria-hidden="true"></div>
+<script>
+{
+  const root = document.documentElement, dot = document.querySelector('.cursor.dot'), ring = document.querySelector('.cursor.ring');
+  let x = 0, y = 0, rx = 0, ry = 0, s = 1, ts = 1, raf = 0, shown = false, last = 0;
+  const draw = (now) => {
+    // Time-based easing, so the trail feels the same on 60Hz and 144Hz screens.
+    const dt = last ? Math.min(now - last, 50) : 16.7; last = now;
+    const k = 1 - Math.exp(-dt / 60), ks = 1 - Math.exp(-dt / 80);
+    rx += (x - rx) * k; ry += (y - ry) * k; s += (ts - s) * ks;
+    ring.style.transform = `translate3d(${rx - 16}px,${ry - 16}px,0) scale(${s})`;
+    raf = Math.abs(x - rx) + Math.abs(y - ry) + Math.abs(ts - s) > 0.05 ? requestAnimationFrame(draw) : 0;
+    if (!raf) last = 0;
+  };
+  const vis = (v) => { shown = v; root.classList.toggle('custom-cursor', v); dot.style.opacity = ring.style.opacity = v ? 1 : 0; };
+  const move = (e) => {
+    if (e.pointerType === 'touch') { if (shown) vis(false); return; }
+    x = e.clientX; y = e.clientY;
+    dot.style.transform = `translate3d(${x - 4}px,${y - 4}px,0)`; // the dot never lags
+    if (!shown) { rx = x; ry = y; vis(true); }
+    ts = e.target.closest?.('a,button,summary') ? 1.5 : 1;
+    if (!raf) raf = requestAnimationFrame(draw);
+  };
+  ['pointermove', 'pointerover', 'pointerdown'].forEach((n) => addEventListener(n, move, { passive: true }));
+  root.addEventListener('mouseleave', () => vis(false));
+}
+</script>
 </body>
 </html>
