@@ -114,11 +114,11 @@ and most Windows 10 PCs.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/images/details.webp" width="100%" alt="Page of a film with plot, cast, a Continue button and a download button"><br>
+      <img src="docs/images/details.webp" width="100%" alt="Film page in IPTVCraft with plot, cast, a Continue button and a download button"><br>
       <sub><b>Films:</b> continue where you stopped, or download for later.</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/images/player.webp" width="100%" alt="Player with the Picture and sound panel open"><br>
+      <img src="docs/images/player.webp" width="100%" alt="IPTVCraft video player with the Picture and sound panel open"><br>
       <sub><b>Player:</b> picture and sound options while the film runs.</sub>
     </td>
   </tr>
