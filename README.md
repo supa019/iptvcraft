@@ -68,7 +68,8 @@
 
 ## Download IPTVCraft for Windows
 
-Get the latest version from [Releases](https://github.com/supa019/iptvcraft/releases/latest).
+Get the latest version from [Releases](https://github.com/supa019/iptvcraft/releases/latest). For a quick look first, visit the
+[IPTVCraft website](https://supa019.github.io/iptvcraft/).
 
 | File | Size | Choose it when |
 | --- | --- | --- |
