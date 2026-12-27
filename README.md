@@ -300,6 +300,12 @@ See [Watch on your other devices](#watch-on-your-other-devices).
 </details>
 
 <details>
+<summary><b>Can I record live TV on my PC?</b></summary>
+
+Yes. IPTVCraft can record live TV to a folder you choose. Record only what you are allowed to.
+</details>
+
+<details>
 <summary><b>Is IPTVCraft free?</b></summary>
 
 Yes. There are no ads, subscriptions or paid features.
